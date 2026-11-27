@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Fix 에이전트 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/fix-agent/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Fix 에이전트 | Deep Platform"><meta data-rh="true" name="description" content="Fix 에이전트는 에이전트 편집 화면 오른쪽에 있는 수정 도우미입니다. 지침 문장을 직접 고치지 않아도 &quot;이렇게 바꿔 주세요&quot;라고 적으면 Fix 에이전트가 지침과 구성을 대신 고칩니다. 이 페이지는 김그루 사원이 에이전트 만들기에서 직접 만든 &quot;이메일 초안 도우미&quot;에 서명 규칙을 더하고 지침을 압축하는 과정을 따라 합니다. 이 페이지의 그림은 원래 에이전트를 그대로 두려고 복제로 만든 사본에서 찍었기 때문에, 화면의 에이전트 이름이 &quot;이메일 초안 도우미 사본&quot;으로 보입니다."><meta data-rh="true" property="og:description" content="Fix 에이전트는 에이전트 편집 화면 오른쪽에 있는 수정 도우미입니다. 지침 문장을 직접 고치지 않아도 &quot;이렇게 바꿔 주세요&quot;라고 적으면 Fix 에이전트가 지침과 구성을 대신 고칩니다. 이 페이지는 김그루 사원이 에이전트 만들기에서 직접 만든 &quot;이메일 초안 도우미&quot;에 서명 규칙을 더하고 지침을 압축하는 과정을 따라 합니다. 이 페이지의 그림은 원래 에이전트를 그대로 두려고 복제로 만든 사본에서 찍었기 때문에, 화면의 에이전트 이름이 &quot;이메일 초안 도우미 사본&quot;으로 보입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/fix-agent/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/fix-agent/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/fix-agent/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Fix 에이전트","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/fix-agent"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.80cdd8b9.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.d043a887.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -103,9 +103,9 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3단계-fix-에이전트-탭-열기">3단계: Fix 에이전트 탭 열기<a href="#3단계-fix-에이전트-탭-열기" class="hash-link" aria-label="3단계: Fix 에이전트 탭 열기에 대한 직접 링크" title="3단계: Fix 에이전트 탭 열기에 대한 직접 링크" translate="no">​</a></h2>
 <p>에이전트 편집 화면을 열면 오른쪽에 <strong>Fix 에이전트</strong> 탭이 먼저 선택되어 있습니다. 처음에는 대화가 비어 있고, &quot;이메일 초안 도우미 수정&quot;처럼 에이전트 이름 뒤에 &quot;수정&quot;이 붙은 제목과 &quot;자연어로 에이전트를 수정하세요&quot; 안내 아래에 요청 예시 세 문장이 보입니다.</p>
 <ul>
-<li class="">&quot;tavily 검색 도구 추가해줘&quot;</li>
-<li class="">&quot;todo로 작업 관리할 수 있는 기능 추가해줘&quot;</li>
-<li class="">&quot;시스템 프롬프트를 구조화된 프롬프트로 압축해 개선해줘&quot;</li>
+<li class="">&quot;등록된 지식을 우선 검색해서 답변하도록 설정해줘&quot;</li>
+<li class="">&quot;이 에이전트에 적합한 업무 도구를 추천해줘&quot;</li>
+<li class="">&quot;답변을 요약, 상세 내용, 참고자료 순서로 제공하도록 설계해줘&quot;</li>
 </ul>
 <p>예시는 눌러서 쓰는 버튼이 아니므로, 참고해서 입력란에 직접 적습니다. 요청은 &quot;에이전트를 어떻게 수정할지 설명하세요...&quot; 입력란에 적고 Enter나 <strong>전송</strong>으로 보내며, Shift + Enter로 줄을 바꿉니다. 입력란이 비어 있으면 <strong>전송</strong>을 누를 수 없습니다. 앞선 요청과 관계없는 다른 수정을 시작할 때는 <strong>새 대화</strong>(마우스를 올리면 &quot;새 수정 스레드&quot;)를 누릅니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="Fix 에이전트 탭 시작 화면 위쪽"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/fix-agent-start-2d3d309638a175114625a8760ff5959c.png" target="_blank" rel="noopener"><img width="1200" height="920" src="/deep-agent-platform/assets/images/fix-agent-start-2d3d309638a175114625a8760ff5959c.png" alt="Fix 에이전트 탭 시작 화면 위쪽에서 탭, 새 대화, 즉시 반영 안내, 제목에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">Fix 에이전트 탭 시작 화면 위쪽</span></span></p>
@@ -176,8 +176,8 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>예시 요청</td><td>&quot;tavily 검색 도구 추가해줘&quot;, &quot;todo로 작업 관리할 수 있는 기능 추가해줘&quot;, &quot;시스템 프롬프트를 구조화된 프롬프트로 압축해 개선해줘&quot; 세 문장입니다. 눌러서 쓰는 버튼은 아니므로 참고해 직접 적습니다.</td><td>요청 문장의 형태를 참고할 때</td></tr><tr><td>2</td><td>수정 요청 입력란</td><td>&quot;에이전트를 어떻게 수정할지 설명하세요...&quot; 자리에 요청을 적습니다. Enter로 보내고 Shift + Enter로 줄을 바꿉니다.</td><td>고칠 내용과 바뀐 뒤 기대하는 결과를 함께 적을 때</td></tr><tr><td>3</td><td><strong>전송</strong></td><td>요청을 보냅니다. 입력란이 비어 있으면 누를 수 없습니다.</td><td>요청을 다 적었을 때</td></tr></tbody></table>
-<p>첫 번째와 두 번째 예시(&quot;tavily 검색 도구 추가해줘&quot;, &quot;todo로 작업 관리할 수 있는 기능 추가해줘&quot;)에서 보듯 Fix 에이전트는 지침 문장뿐 아니라 도구 추가 같은 구성 변경도 요청받을 수 있습니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>예시 요청</td><td>요청 예시 세 문장입니다. 눌러서 쓰는 버튼은 아니므로 참고해 직접 적습니다. 그림은 예전 예시 문장이 보이던 때의 화면이며, 지금은 위 목록의 세 문장이 보입니다.</td><td>요청 문장의 형태를 참고할 때</td></tr><tr><td>2</td><td>수정 요청 입력란</td><td>&quot;에이전트를 어떻게 수정할지 설명하세요...&quot; 자리에 요청을 적습니다. Enter로 보내고 Shift + Enter로 줄을 바꿉니다.</td><td>고칠 내용과 바뀐 뒤 기대하는 결과를 함께 적을 때</td></tr><tr><td>3</td><td><strong>전송</strong></td><td>요청을 보냅니다. 입력란이 비어 있으면 누를 수 없습니다.</td><td>요청을 다 적었을 때</td></tr></tbody></table>
+<p>예시(&quot;등록된 지식을 우선 검색해서 답변하도록 설정해줘&quot;, &quot;이 에이전트에 적합한 업무 도구를 추천해줘&quot;)에서 보듯 Fix 에이전트는 지침 문장뿐 아니라 지식 검색 방식이나 도구 같은 구성 변경도 요청받을 수 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="4단계-서명-규칙-추가-요청하기">4단계: 서명 규칙 추가 요청하기<a href="#4단계-서명-규칙-추가-요청하기" class="hash-link" aria-label="4단계: 서명 규칙 추가 요청하기에 대한 직접 링크" title="4단계: 서명 규칙 추가 요청하기에 대한 직접 링크" translate="no">​</a></h2>
 <p>요청에는 무엇이 문제였는지와 바뀐 뒤 어떻게 동작해야 하는지를 함께 씁니다. &quot;메일을 더 좋게&quot;처럼 막연하게 쓰면 Fix 에이전트가 무엇을 바꿔야 할지 알기 어렵습니다.</p>
 <blockquote>
@@ -295,7 +295,7 @@
 <p>팁: 질문 없이 바로 고쳐진 결과가 의도와 다르면, 가운데 지침에서 더해진 문장을 직접 지우거나 고친 뒤 <strong>저장</strong>합니다.</p>
 </blockquote>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="6단계-지침을-압축해-다듬기">6단계: 지침을 압축해 다듬기<a href="#6단계-지침을-압축해-다듬기" class="hash-link" aria-label="6단계: 지침을 압축해 다듬기에 대한 직접 링크" title="6단계: 지침을 압축해 다듬기에 대한 직접 링크" translate="no">​</a></h2>
-<p>규칙을 여러 번 덧붙이다 보면 지침이 길어지고 문장이 겹칩니다. 이때는 Fix 에이전트 탭의 세 번째 예시 &quot;시스템 프롬프트를 구조화된 프롬프트로 압축해 개선해줘&quot;처럼 지침 전체를 정리해 달라고 요청합니다.</p>
+<p>규칙을 여러 번 덧붙이다 보면 지침이 길어지고 문장이 겹칩니다. 이때는 지침 전체를 소제목으로 나눠 정리해 달라고 요청합니다. 답변 구성을 정하고 싶을 때는 세 번째 예시 &quot;답변을 요약, 상세 내용, 참고자료 순서로 제공하도록 설계해줘&quot;처럼 원하는 순서를 함께 적습니다.</p>
 <blockquote>
 <p>프롬프트: 시스템 프롬프트를 구조화된 프롬프트로 압축해 개선해줘. 역할, 입력, 작성 순서, 서명 규칙, 금지 사항을 소제목으로 나누고, 지금 들어 있는 규칙은 하나도 빼지 말아 줘.</p>
 </blockquote>
