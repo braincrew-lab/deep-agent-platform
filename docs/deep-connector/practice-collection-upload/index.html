@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 실습 1: 컬렉션 만들고 여러 형식 문서 올리기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-collection-upload/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 실습 1: 컬렉션 만들고 여러 형식 문서 올리기 | Deep Platform"><meta data-rh="true" name="description" content="이 실습은 김그루 사원이 주간 업무 보고에 자주 꺼내 보는 팀 자료를 &quot;AI혁신팀 업무 자료&quot; 컬렉션 하나에 모으는 과정입니다. 형식이 다른 파일 12개를 한 번에 올리고, 어떤 파일이 들어가고 어떤 파일이 빠지는지, 빠진 파일은 어디서 이유를 보는지 확인합니다. 화면 각 부분의 자세한 설명은 컬렉션과 폴더와 문서 올리기에 있으므로, 이 페이지는 손동작과 결과에 집중합니다."><meta data-rh="true" property="og:description" content="이 실습은 김그루 사원이 주간 업무 보고에 자주 꺼내 보는 팀 자료를 &quot;AI혁신팀 업무 자료&quot; 컬렉션 하나에 모으는 과정입니다. 형식이 다른 파일 12개를 한 번에 올리고, 어떤 파일이 들어가고 어떤 파일이 빠지는지, 빠진 파일은 어디서 이유를 보는지 확인합니다. 화면 각 부분의 자세한 설명은 컬렉션과 폴더와 문서 올리기에 있으므로, 이 페이지는 손동작과 결과에 집중합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-collection-upload/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-collection-upload/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-collection-upload/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 1: 컬렉션 만들고 여러 형식 문서 올리기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-collection-upload"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.d043a887.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.e8394d67.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -110,7 +110,7 @@
 
 
 <table><thead><tr><th>파일</th><th>형식</th><th>이 실습에서 확인할 것</th></tr></thead><tbody><tr><td>회의록_AI업무혁신_20261110</td><td>.html</td><td>웹 문서로 저장한 회의록이 처리되는지</td></tr><tr><td>회의록_AI업무혁신_20261110</td><td>.txt</td><td>지원하지 않는 형식이 어떻게 빠지는지</td></tr><tr><td>3분기_영업실적_보고서_초안</td><td>.docx, .doc</td><td>새 형식과 옛 형식 워드가 모두 처리되는지</td></tr><tr><td>AI업무혁신_추진현황</td><td>.pptx</td><td>슬라이드가 쪽 단위로 읽히는지</td></tr><tr><td>브레인크루_판매데이터_2026</td><td>.xlsx, .xls</td><td>엑셀 표가 처리되는지, 옛 형식 엑셀은 어떻게 되는지</td></tr><tr><td>서비스이용계약서_샘플</td><td>.pdf</td><td>PDF 조항이 처리되는지</td></tr><tr><td>계약서_스캔본</td><td>.png</td><td>이미지 속 글자가 읽히는지</td></tr><tr><td>제품소개서_사진</td><td>.jpg</td><td>사진 속 글자가 읽히는지</td></tr><tr><td>시장조사_메모</td><td>.md</td><td>짧은 메모가 처리되는지</td></tr><tr><td>고객만족도_설문_2026Q4</td><td>.csv</td><td>지원하지 않는 형식이 어떻게 빠지는지</td></tr></tbody></table>
-<p>Deep Connector가 받는 확장자는 .pdf, .png, .jpg, .jpeg, .webp, .tiff, .tif, .bmp, .doc, .docx, .pptx, .md, .html, .htm, .xlsx, .xls, .hwp, .hwpx의 18가지입니다. .txt, .csv, .ppt는 받지 않습니다.</p>
+<p>Deep Connector가 받는 확장자는 .pdf, .png, .jpg, .jpeg, .webp, .tiff, .tif, .bmp, .doc, .docx, .pptx, .md, .html, .htm, .xlsx, .xlsm, .xlsb, .xls, .hwp, .hwpx의 20가지입니다. .txt, .csv, .ppt는 받지 않습니다. 확장자가 맞아도 파일 내용이 그 형식이 아니면(보안 프로그램으로 암호화된 파일이나 확장자만 바꾼 파일) 올라가지 않을 수 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1단계-새-컬렉션-만들기">1단계. 새 컬렉션 만들기<a href="#1단계-새-컬렉션-만들기" class="hash-link" aria-label="1단계. 새 컬렉션 만들기에 대한 직접 링크" title="1단계. 새 컬렉션 만들기에 대한 직접 링크" translate="no">​</a></h2>
 <p>사이드바 <strong>컬렉션</strong>을 누르고 오른쪽 위 <strong>새 컬렉션</strong>을 누릅니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="새 컬렉션 화면"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/practice-collection-new-d987b15fd9a59b1fccf16b68760c8387.png" target="_blank" rel="noopener"><img width="2079" height="1508" src="/deep-agent-platform/assets/images/practice-collection-new-d987b15fd9a59b1fccf16b68760c8387.png" alt="컬렉션 이름, 설명, 기본 파이프라인, 새 컬렉션 만들기 버튼에 번호를 붙인 새 컬렉션 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">새 컬렉션 화면</span></span></p>
@@ -255,7 +255,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td>문서 수</td><td>12개 중 10개만 목록에 들어왔습니다(&quot;총 10개&quot;).</td></tr><tr><td>2</td><td><strong>업로드 실패 (2건)</strong></td><td>화면 오른쪽 아래 <strong>문서 업로드 대기열</strong> 창입니다. 접혀 있으면 <strong>펼치기</strong>를 누릅니다. <strong>실패 목록 지우기</strong>로 기록을 비웁니다.</td></tr><tr><td>3</td><td>실패한 파일과 사유</td><td>.txt는 &quot;unsupported file type (mime=text/plain)&quot;, .csv는 &quot;unsupported file type (mime=text/csv)&quot;입니다. 서버가 처리할 수 없는 형식이라 받지 않았다는 뜻입니다.</td></tr><tr><td>4</td><td>처리 실패 표시</td><td>목록에는 들어왔지만 처리에 실패한 문서입니다. 4단계에서 봅니다.</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td>문서 수</td><td>12개 중 10개만 목록에 들어왔습니다(&quot;총 10개&quot;).</td></tr><tr><td>2</td><td><strong>업로드 실패 (2건)</strong></td><td>화면 오른쪽 아래 <strong>문서 업로드 대기열</strong> 창입니다. 접혀 있으면 <strong>펼치기</strong>를 누릅니다. <strong>실패 목록 지우기</strong>로 기록을 비웁니다.</td></tr><tr><td>3</td><td>실패한 파일과 사유</td><td>사유는 &quot;.txt 형식은 지원하지 않습니다.&quot;, &quot;.csv 형식은 지원하지 않습니다.&quot;처럼 파일 이름 뒤에 확장자와 함께 나옵니다. 서버가 처리할 수 없는 형식이라 받지 않았다는 뜻입니다. 그림은 이전 버전 화면이라 사유가 영어(&quot;unsupported file type&quot;)로 보입니다.</td></tr><tr><td>4</td><td>처리 실패 표시</td><td>목록에는 들어왔지만 처리에 실패한 문서입니다. 4단계에서 봅니다.</td></tr></tbody></table>
 <p>.txt와 .csv가 문서 목록에 보이지 않는 이유가 이것입니다. 내용이 필요하면 형식을 바꿔 다시 올립니다.</p>
 
 
@@ -398,7 +398,7 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="결과">결과<a href="#결과" class="hash-link" aria-label="결과에 대한 직접 링크" title="결과에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class="">컬렉션 &quot;AI혁신팀 업무 자료&quot;에 문서 9개, 청크 36개가 들어갔습니다.</li>
-<li class="">.txt와 .csv는 업로드 대기열에서 &quot;unsupported file type&quot;으로 빠졌고, .xls는 목록에 들어왔지만 처리에 실패했습니다.</li>
+<li class="">.txt와 .csv는 업로드 대기열에서 &quot;지원하지 않습니다&quot;라는 사유로 빠졌고, .xls는 목록에 들어왔지만 처리에 실패했습니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="흔한-실수">흔한 실수<a href="#흔한-실수" class="hash-link" aria-label="흔한 실수에 대한 직접 링크" title="흔한 실수에 대한 직접 링크" translate="no">​</a></h2>
 
@@ -431,7 +431,12 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>올린 .txt 파일이 문서 목록에 없음</td><td>Deep Connector가 처리하지 않는 형식입니다. 업로드 화면에서 &quot;확인됨&quot;으로 보였어도 서버가 받지 않습니다.</td><td>업로드 대기열의 실패 사유를 확인하고 .md나 .html로 바꿔 올립니다.</td></tr><tr><td><strong>문서 업로드</strong> 버튼이 눌리지 않음</td><td>파일 확인이 아직 끝나지 않았거나 사용량 한도에 닿았습니다.</td><td>&quot;확인이 끝났습니다&quot;가 나올 때까지 기다립니다. 한도는 <a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a>을 봅니다.</td></tr><tr><td>업로드 직후 다른 메뉴로 가자 경고가 나옴</td><td>파일 전송이 끝나지 않았습니다.</td><td>큰 파일은 대기열의 업로드 중 건수가 0이 될 때까지 화면을 그대로 둡니다.</td></tr><tr><td>같은 표가 검색 결과에 두 번 나옴</td><td>.xls와 .xlsx, .doc와 .docx처럼 같은 내용을 두 형식으로 올렸습니다.</td><td>한 형식만 남기고 지웁니다.</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>올린 .txt 파일이 문서 목록에 없음</td><td>Deep Connector가 처리하지 않는 형식입니다. 업로드 화면에서 &quot;확인됨&quot;으로 보였어도 서버가 받지 않습니다.</td><td>업로드 대기열의 실패 사유를 확인하고 .md나 .html로 바꿔 올립니다.</td></tr><tr><td><strong>문서 업로드</strong> 버튼이 눌리지 않음</td><td>파일 확인이 아직 끝나지 않았거나 사용량 한도에 닿았습니다.</td><td>&quot;확인이 끝났습니다&quot;가 나올 때까지 기다립니다. 한도는 <a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a>을 봅니다.</td></tr><tr><td>업로드 직후 다른 메뉴로 가자 경고가 나옴</td><td>파일 전송이 끝나지 않았습니다.</td><td>큰 파일은 대기열의 업로드 중 건수가 0이 될 때까지 화면을 그대로 둡니다.</td></tr><tr><td>대기열 사유가 &quot;파일 내용이 .docx 형식이 아닙니다. DRM으로 암호화됐거나 확장자를 바꾼 파일일 수 있습니다.&quot;</td><td>보안 프로그램으로 암호화된 파일이거나, 다른 형식의 파일에 확장자만 바꿔 붙였습니다. 서버가 파일 앞부분을 읽어 실제 형식을 확인합니다.</td><td>암호화를 푼 파일을 올리거나, 원래 프로그램에서 그 형식으로 다시 저장해 올립니다.</td></tr><tr><td>같은 표가 검색 결과에 두 번 나옴</td><td>.xls와 .xlsx, .doc와 .docx처럼 같은 내용을 두 형식으로 올렸습니다.</td><td>한 형식만 남기고 지웁니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class="">회의록 .txt를 .md로 바꿔 올려 보고, 이미 있는 .html 회의록과 내용이 같을 때 확인 결과가 어떻게 나오는지 봅니다.</li>
