@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 에이전트로 플로우 만들기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/agent-chat/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 에이전트로 플로우 만들기 | Deep Platform"><meta data-rh="true" name="description" content="편집기 오른쪽 아래 로봇 버튼을 누르면 에이전트 창이 열립니다. 하고 싶은 일을 문장으로 적거나 문서를 끌어 놓으면, 에이전트가 노드를 놓고 연결하고 옵션을 바꾼 뒤 실행해 결과까지 설명합니다. 이 페이지는 에이전트 창의 메뉴와 요청하는 요령, 에이전트가 바꾼 내용을 확인하는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="편집기 오른쪽 아래 로봇 버튼을 누르면 에이전트 창이 열립니다. 하고 싶은 일을 문장으로 적거나 문서를 끌어 놓으면, 에이전트가 노드를 놓고 연결하고 옵션을 바꾼 뒤 실행해 결과까지 설명합니다. 이 페이지는 에이전트 창의 메뉴와 요청하는 요령, 에이전트가 바꾼 내용을 확인하는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/agent-chat/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/agent-chat/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/agent-chat/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트로 플로우 만들기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/agent-chat"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.b7b42af7.js" defer="defer"></script>
-<script src="/deep-agent-platform/assets/js/main.2400ed9b.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.80cdd8b9.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -50,9 +50,9 @@
 
 
 <table><thead><tr><th>할 수 있는 일</th><th>예시 요청</th></tr></thead><tbody><tr><td>노드를 놓고 연결하고 지우기</td><td>청킹 다음에 메타데이터 노드를 붙여 주세요.</td></tr><tr><td>노드 옵션 바꾸기</td><td>청킹 노드의 최대 청크 길이를 800으로 바꿔 주세요.</td></tr><tr><td>플로우 점검과 실행</td><td>지금 플로우가 실행 가능한지 점검하고 실행해 주세요.</td></tr><tr><td>결과 읽고 설명하기</td><td>청크 결과에서 조항이 중간에 잘린 곳이 있는지 알려 주세요.</td></tr><tr><td>첨부 문서 읽기</td><td>첨부한 계약서의 조항 구조를 보고 알맞은 청킹 전략을 골라 주세요.</td></tr></tbody></table>
-<p>에이전트는 여러 단계가 필요한 요청을 받으면 먼저 계획을 보여 주고, 승인하면 구성과 실행, 결과 분석까지 이어서 진행합니다. 노드 하나 추가처럼 단순한 요청은 바로 처리할 수 있습니다. 문서만 끌어 놓고 요청을 적지 않으면 계획 확인 없이 그 문서에 알맞은 플로우를 스스로 구성합니다. 답변은 한국어로 합니다. 사용하는 모델은 운영 담당자가 정하며 창에서 고르지 않습니다.</p>
+<p>에이전트는 여러 단계가 필요한 요청을 받으면 지금 플로우와 이전 실행 결과를 먼저 살펴본 뒤 계획을 보여 주고, 승인하면 구성과 실행, 결과 분석까지 이어서 진행합니다. 계획에서 고칠 점이 있으면 답장으로 알려 주세요. 에이전트는 고친 계획을 다시 보여 주도록 되어 있으며, 고쳐 달라는 답을 실행 승인으로 받아들이지 않습니다. 계획대로 진행해도 되면 &quot;진행&quot;처럼 분명하게 답합니다. 노드 하나 추가처럼 단순한 요청은 바로 처리할 수 있습니다. 문서만 끌어 놓고 요청을 적지 않으면 계획 확인 없이 그 문서에 알맞은 플로우를 스스로 구성합니다. 답변은 한국어로 합니다. 사용하는 모델은 운영 담당자가 정하며 창에서 고르지 않습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="에이전트-창-메뉴">에이전트 창 메뉴<a href="#에이전트-창-메뉴" class="hash-link" aria-label="에이전트 창 메뉴에 대한 직접 링크" title="에이전트 창 메뉴에 대한 직접 링크" translate="no">​</a></h2>
-<p>편집기 오른쪽 아래 로봇 버튼(Agent Chat 열기)을 누르면 아래 창이 열립니다. 그림은 입력란에 요청을 적고 보내기 전의 모습입니다. 보낸 뒤 입력 파일이 없어 실행하지 못한 모습은 <a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a>에 있습니다.</p>
+<p>편집기 오른쪽 아래 로봇 버튼(Agent Chat 열기)을 누르면 아래 창이 열립니다. 그림은 입력란에 요청을 적고 보내기 전의 모습입니다. 입력 파일 없이 실행까지 맡겼을 때 보이는 안내는 <a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a>에 있습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="편집기 에이전트 창"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/agent-chat-panel-b6770eefd7b8a4898a3bcf6c2dc6e4a4.png" target="_blank" rel="noopener"><img width="1200" height="740" src="/deep-agent-platform/assets/images/agent-chat-panel-b6770eefd7b8a4898a3bcf6c2dc6e4a4.png" alt="에이전트 머리글, 대화, 입력란, 첨부와 보내기 버튼이 보이는 에이전트 창" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">편집기 에이전트 창</span></span></p>
 
 
@@ -89,7 +89,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>머리글과 상태</td><td>준비됨, 대기, 분석 중..., 구성 중..., 입력 대기 같은 상태가 보입니다. 누르면 대화를 펼치거나 접습니다.</td><td>에이전트가 일을 마쳤는지 볼 때</td></tr><tr><td>2</td><td>입력란</td><td>&quot;무엇을 변경하거나 만들고 싶으신가요?&quot;에 요청을 적습니다.</td><td>요청을 보낼 때</td></tr><tr><td>3</td><td><strong>문서 첨부</strong></td><td>파일 첨부와 같은 파일 선택 창을 엽니다. 두 버튼 모두 입력 노드와 같은 20가지 형식을 받습니다.</td><td>문서를 골라 첨부할 때</td></tr><tr><td>4</td><td><strong>보내기</strong></td><td>요청을 보냅니다. Enter로도 보냅니다.</td><td>요청을 다 적었을 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>머리글과 상태</td><td>준비됨, 대기, 분석 중..., 구성 중..., 입력 대기 같은 상태가 보입니다. 누르면 대화를 펼치거나 접습니다.</td><td>에이전트가 일을 마쳤는지 볼 때</td></tr><tr><td>2</td><td>입력란</td><td>&quot;무엇을 변경하거나 만들고 싶으신가요?&quot;에 요청을 적습니다.</td><td>요청을 보낼 때</td></tr><tr><td>3</td><td><strong>문서 첨부</strong></td><td>파일 첨부와 같은 파일 선택 창을 엽니다. 두 버튼 모두 입력 노드와 같은 22가지 형식을 받습니다.</td><td>문서를 골라 첨부할 때</td></tr><tr><td>4</td><td><strong>보내기</strong></td><td>요청을 보냅니다. Enter로도 보냅니다.</td><td>요청을 다 적었을 때</td></tr></tbody></table>
 <p>화면에 번호를 붙이지 않은 그 밖의 메뉴는 다음과 같습니다.</p>
 
 
