@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 실습 4: RAG 평가로 한꺼번에 점검하기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-rag-eval/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 실습 4: RAG 평가로 한꺼번에 점검하기 | Deep Platform"><meta data-rh="true" name="description" content="검색 화면에서 질문을 하나씩 넣어 보는 것만으로는 컬렉션이 자주 묻는 질문에 모두 잘 답하는지 알기 어렵습니다. 이 실습은 &quot;AI혁신팀 업무 자료&quot; 컬렉션에서 자주 찾는 사실 6개를 CSV 파일 하나로 묶어 평가 데이터셋을 만들고, 한 번에 실행해 채점한 뒤 결과 파일을 내려받습니다. RAG 평가 화면의 모든 버튼과 CSV 열 설명은 실험: RAG 평가에 있습니다."><meta data-rh="true" property="og:description" content="검색 화면에서 질문을 하나씩 넣어 보는 것만으로는 컬렉션이 자주 묻는 질문에 모두 잘 답하는지 알기 어렵습니다. 이 실습은 &quot;AI혁신팀 업무 자료&quot; 컬렉션에서 자주 찾는 사실 6개를 CSV 파일 하나로 묶어 평가 데이터셋을 만들고, 한 번에 실행해 채점한 뒤 결과 파일을 내려받습니다. RAG 평가 화면의 모든 버튼과 CSV 열 설명은 실험: RAG 평가에 있습니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-rag-eval/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-rag-eval/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-rag-eval/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 4: RAG 평가","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice-rag-eval"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.95480f5d.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.0c98c60d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -63,7 +63,7 @@
 
 
 <table><thead><tr><th>파일</th><th>내용</th><th>형식</th></tr></thead><tbody><tr><td>AI혁신팀_업무자료_점검질문</td><td>question(질문), expected_answer(기대 답), expected_source(기대 근거 문서) 세 열과 질문 6행</td><td>.csv</td></tr></tbody></table>
-<p>데이터셋으로 올릴 수 있는 형식은 .csv 하나입니다. 엑셀에서 작성했다면 &quot;CSV UTF-8(쉼표로 분리)&quot;로 저장합니다. 첫 줄의 열 이름은 영문으로 적습니다. 한 데이터셋은 2,000행, 파일 5 MiB까지입니다.</p>
+<p>데이터셋으로 올릴 수 있는 형식은 .csv 하나입니다. 엑셀에서 작성했다면 화면 안내대로 &quot;CSV UTF-8(쉼표로 분리)&quot;로 저장합니다. 엑셀 기본값인 &quot;CSV(쉼표로 분리)&quot;로 저장한 파일도 한글이 깨지지 않고 읽힙니다. 첫 줄의 열 이름은 영문으로 적고, 열 순서는 상관없습니다. 한 데이터셋은 2,000행, 파일 5 MiB까지입니다.</p>
 
 
 
@@ -172,10 +172,10 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td><strong>CSV 파일</strong></td><td>고른 파일 이름이 보입니다.</td></tr><tr><td>2</td><td>읽은 결과</td><td>&quot;6개 행을 읽었습니다.&quot; 행 수가 파일과 같은지 봅니다.</td></tr><tr><td>3</td><td>expected_source 열</td><td>기대 근거 문서 이름이 제 열에 들어갔는지 봅니다. 한글이 깨졌다면 CSV UTF-8로 다시 저장합니다.</td></tr><tr><td>4</td><td><strong>업로드</strong></td><td>미리보기를 확인했으면 누릅니다. 이미 항목이 있는 데이터셋이면 <strong>전량 교체</strong>로 바뀝니다.</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td><strong>CSV 파일</strong></td><td>고른 파일 이름이 보입니다.</td></tr><tr><td>2</td><td>읽은 결과</td><td>&quot;6개 행을 읽었습니다.&quot; 행 수가 파일과 같은지 봅니다.</td></tr><tr><td>3</td><td>expected_source 열</td><td>기대 근거 문서 이름이 제 열에 들어갔는지 봅니다.</td></tr><tr><td>4</td><td><strong>업로드</strong></td><td>미리보기를 확인했으면 누릅니다. 이미 항목이 있는 데이터셋이면 <strong>전량 교체</strong>로 바뀝니다.</td></tr></tbody></table>
 <ol>
 <li class=""><strong>CSV 파일</strong> 칸을 눌러 파일을 고릅니다.</li>
-<li class="">미리보기 표에서 질문, 기대 답, 기대 근거 문서가 각자 열에 들어갔는지 봅니다. 쓰지 않은 열(expected_chunk, evidence_mode, note)은 &quot;—&quot;로 보입니다.</li>
+<li class="">미리보기 표에서 질문, 기대 답, 기대 근거 문서가 각자 열에 들어갔는지 봅니다. 쓰지 않은 열(expected_chunk, 근거 개수, evidence_mode, note)은 &quot;—&quot;로 보입니다.</li>
 <li class=""><strong>업로드</strong>를 누릅니다. &quot;6개 항목으로 교체했습니다.&quot;가 나오고 목록의 항목 수가 6으로 바뀝니다.</li>
 </ol>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3단계-컬렉션에-실행하기">3단계. 컬렉션에 실행하기<a href="#3단계-컬렉션에-실행하기" class="hash-link" aria-label="3단계. 컬렉션에 실행하기에 대한 직접 링크" title="3단계. 컬렉션에 실행하기에 대한 직접 링크" translate="no">​</a></h2>
@@ -339,7 +339,7 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>미리보기의 한글이 깨짐</td><td>CSV가 UTF-8이 아닙니다.</td><td>엑셀에서 &quot;CSV UTF-8(쉼표로 분리)&quot;로 다시 저장합니다.</td></tr><tr><td>실행 버튼이 눌리지 않고 &quot;먼저 데이터셋을 고르세요.&quot;</td><td>왼쪽 목록에서 데이터셋을 고르지 않았습니다.</td><td>데이터셋 이름을 누른 뒤 실행합니다.</td></tr><tr><td>&quot;항목이 없습니다. CSV를 먼저 올리세요.&quot;</td><td>파일만 고르고 <strong>업로드</strong>를 누르지 않았습니다.</td><td>2단계의 <strong>업로드</strong>를 누릅니다.</td></tr><tr><td>hit@5가 낮음</td><td>expected_source의 파일 이름이 문서 목록과 다르거나, 같은 내용이 다른 문서에도 있습니다.</td><td>파일 이름을 확장자까지 맞추고, 겹치는 문서(.doc와 .docx 등)를 정리합니다.</td></tr><tr><td><strong>채점</strong>을 눌러도 정답 점수가 없음</td><td>컬렉션에 LLM 커넥션이 없습니다.</td><td><strong>검색만 채점</strong>을 쓰거나 실습 3의 1단계를 합니다.</td></tr></tbody></table>
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>파일을 고르자 &quot;CSV 인코딩을 읽을 수 없습니다. UTF-8 또는 CP949(엑셀 기본 CSV)로 저장해 올리세요.&quot;가 나옴</td><td>UTF-8도, 엑셀 기본 CSV 인코딩(CP949)도 아닌 방식으로 저장된 파일입니다.</td><td>엑셀에서 &quot;CSV UTF-8(쉼표로 분리)&quot;로 다시 저장합니다.</td></tr><tr><td>실행 버튼이 눌리지 않고 &quot;먼저 데이터셋을 고르세요.&quot;</td><td>왼쪽 목록에서 데이터셋을 고르지 않았습니다.</td><td>데이터셋 이름을 누른 뒤 실행합니다.</td></tr><tr><td>&quot;항목이 없습니다. CSV를 먼저 올리세요.&quot;</td><td>파일만 고르고 <strong>업로드</strong>를 누르지 않았습니다.</td><td>2단계의 <strong>업로드</strong>를 누릅니다.</td></tr><tr><td>hit@5가 낮음</td><td>expected_source의 파일 이름이 문서 목록과 다르거나, 같은 내용이 다른 문서에도 있습니다.</td><td>파일 이름을 확장자까지 맞추고, 겹치는 문서(.doc와 .docx 등)를 정리합니다.</td></tr><tr><td><strong>채점</strong>을 눌러도 정답 점수가 없음</td><td>컬렉션에 LLM 커넥션이 없습니다.</td><td><strong>검색만 채점</strong>을 쓰거나 실습 3의 1단계를 합니다.</td></tr></tbody></table>
 <p>데이터셋과 실행 결과는 실험 공간의 다른 사용자에게도 공개됩니다. 실제 고객 문의나 개인정보를 질문에 넣지 마세요.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>

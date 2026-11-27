@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 실험: RAG 평가 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-eval/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 실험: RAG 평가 | Deep Platform"><meta data-rh="true" name="description" content="사이드바 실험 &gt; RAG 평가는 질문과 기대 답을 모은 데이터셋(CSV)을 컬렉션에 한꺼번에 돌려 결과를 Excel·CSV로 받는 화면입니다. 규정이 바뀔 때마다 같은 질문 묶음으로 점검하면 품질이 떨어졌는지 바로 알 수 있습니다."><meta data-rh="true" property="og:description" content="사이드바 실험 &gt; RAG 평가는 질문과 기대 답을 모은 데이터셋(CSV)을 컬렉션에 한꺼번에 돌려 결과를 Excel·CSV로 받는 화면입니다. 규정이 바뀔 때마다 같은 질문 묶음으로 점검하면 품질이 떨어졌는지 바로 알 수 있습니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-eval/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-eval/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-eval/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실험: RAG 평가","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-eval"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.95480f5d.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.0c98c60d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -50,7 +50,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>새로 만들기</strong></td><td>새 평가 데이터셋을 만듭니다. 이름과 설명을 적습니다.</td><td>자주 묻는 질문 묶음을 만들 때</td></tr><tr><td>2</td><td>데이터셋 목록</td><td>만든 데이터셋이 쌓입니다. 다른 사람의 데이터셋은 <strong>내 데이터셋으로 복사</strong>로 가져옵니다.</td><td>지난 데이터셋을 고를 때</td></tr><tr><td>3</td><td>데이터셋 내용</td><td>데이터셋을 고르면 CSV 형식 안내, 항목, CSV 업로드가 나옵니다. <strong>템플릿 받기</strong>로 CSV 양식을 받습니다. 목록의 복사·삭제 버튼으로 데이터셋을 복사하거나 지웁니다.</td><td>질문 목록을 올릴 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>새로 만들기</strong></td><td>새 평가 데이터셋을 만듭니다. 이름과 설명을 적습니다.</td><td>자주 묻는 질문 묶음을 만들 때</td></tr><tr><td>2</td><td>데이터셋 목록</td><td>만든 데이터셋이 이름과 항목 수로 쌓입니다. 다른 사람의 데이터셋에는 &quot;읽기 전용&quot;이 붙고, 옆 복사 아이콘(마우스를 올리면 &quot;내 데이터셋으로 복사&quot;)으로 내 것으로 가져옵니다.</td><td>지난 데이터셋을 고를 때</td></tr><tr><td>3</td><td>데이터셋 내용</td><td>데이터셋을 고르면 CSV 형식 안내, 항목, CSV 업로드가 나옵니다. <strong>템플릿 받기</strong>로 CSV 양식을 받습니다. 목록의 복사·삭제 버튼으로 데이터셋을 복사하거나 지웁니다.</td><td>질문 목록을 올릴 때</td></tr></tbody></table>
 <p>데이터셋을 고르고 CSV 파일을 고르면 읽은 내용이 미리 보입니다. 확인한 뒤 올립니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="데이터셋 CSV 올리기"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/rag-eval-upload-d8d777dd08ff6e6fe1198624a31afd6d.png" target="_blank" rel="noopener"><img width="1727" height="1061" src="/deep-agent-platform/assets/images/rag-eval-upload-d8d777dd08ff6e6fe1198624a31afd6d.png" alt="CSV 파일 선택, 읽은 행 수 안내, 전량 교체 버튼에 번호를 붙인 데이터셋 업로드 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">데이터셋 CSV 올리기</span></span></p>
 
@@ -82,7 +82,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>CSV 파일</td><td>올릴 CSV 파일을 고릅니다. 한 데이터셋에 최대 2,000행, 파일 5 MiB까지입니다. 엑셀에서는 CSV UTF-8로 저장합니다.</td><td>질문 목록을 준비했을 때</td></tr><tr><td>2</td><td>읽은 결과</td><td>읽은 행 수와, 기존 항목이 교체되는지 알려 줍니다. 아래 표에서 질문, 기대 답, 근거 문서를 미리 봅니다.</td><td>열 이름이 맞게 읽혔는지 확인할 때</td></tr><tr><td>3</td><td><strong>업로드</strong>·<strong>전량 교체</strong></td><td>항목을 저장합니다. 이미 항목이 있는 데이터셋이면 <strong>전량 교체</strong>로 바뀌고, 기존 항목이 모두 새 파일 내용으로 바뀝니다.</td><td>미리보기를 확인했을 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>CSV 파일</td><td>올릴 CSV 파일을 고릅니다. 한 데이터셋에 최대 2,000행, 파일 5 MiB까지입니다. 화면은 엑셀에서 CSV UTF-8로 저장하라고 안내하지만, 엑셀 기본 CSV(CP949)도 한글이 깨지지 않고 읽힙니다. 둘 다 아니면 &quot;CSV 인코딩을 읽을 수 없습니다. UTF-8 또는 CP949(엑셀 기본 CSV)로 저장해 올리세요.&quot;가 나옵니다.</td><td>질문 목록을 준비했을 때</td></tr><tr><td>2</td><td>읽은 결과</td><td>읽은 행 수와, 기존 항목이 교체되는지 알려 줍니다. 아래 표에서 질문, 기대 답, 근거 문서를 미리 봅니다.</td><td>열 이름이 맞게 읽혔는지 확인할 때</td></tr><tr><td>3</td><td><strong>업로드</strong>·<strong>전량 교체</strong></td><td>항목을 저장합니다. 이미 항목이 있는 데이터셋이면 <strong>전량 교체</strong>로 바뀌고, 기존 항목이 모두 새 파일 내용으로 바뀝니다.</td><td>미리보기를 확인했을 때</td></tr></tbody></table>
 <p><span class="manual-shot" role="figure" aria-label="평가 실행 설정"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/search-and-rag-eval-2-8797828279abe862b49129084dbab263.png" target="_blank" rel="noopener"><img width="2591" height="1001" src="/deep-agent-platform/assets/images/search-and-rag-eval-2-8797828279abe862b49129084dbab263.png" alt="실행 대상 컬렉션, 검색 파라미터, 실행 버튼에 번호를 붙인 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">평가 실행 설정</span></span></p>
 
 
@@ -119,7 +119,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>실행 대상 컬렉션</strong></td><td>평가를 돌릴 컬렉션입니다.</td><td>개정 전·후 컬렉션을 같은 질문으로 비교할 때</td></tr><tr><td>2</td><td><strong>검색 파라미터</strong></td><td>누르면 아래 설정을 펼치거나 접습니다. 옆에 지금 고른 검색 방식이 요약으로 보입니다.</td><td>평가 조건을 확인할 때</td></tr><tr><td>3</td><td>검색 방식·결과 수·점수 컷·리랭킹</td><td>검색 방식, 결과 수, 점수 컷, 리랭킹을 정합니다.</td><td>조건별로 결과를 비교할 때</td></tr><tr><td>4</td><td><strong>실행</strong></td><td>평가를 실행합니다. 데이터셋을 고르기 전에는 누를 수 없습니다.</td><td>데이터셋과 컬렉션을 정했을 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>실행 대상 컬렉션</strong></td><td>평가를 돌릴 컬렉션입니다.</td><td>개정 전·후 컬렉션을 같은 질문으로 비교할 때</td></tr><tr><td>2</td><td><strong>검색 파라미터</strong></td><td>누르면 아래 설정을 펼치거나 접습니다. 옆에 지금 고른 검색 방식이 요약으로 보입니다.</td><td>평가 조건을 확인할 때</td></tr><tr><td>3</td><td>검색 방식·결과 수·점수 컷·리랭킹</td><td>검색 방식, 결과 수, 점수 컷, 리랭킹을 정합니다.</td><td>조건별로 결과를 비교할 때</td></tr><tr><td>4</td><td><strong>실행</strong></td><td>평가를 실행합니다. 버튼에 항목 수가 붙어 &quot;6건 실행&quot;처럼 보입니다. 데이터셋과 컬렉션을 고르고 데이터셋에 항목이 있어야 누를 수 있고, 다른 평가가 시작되거나 실행 중일 때는 누를 수 없습니다. 데이터셋을 고르지 않았으면 &quot;먼저 데이터셋을 고르세요.&quot;, 항목이 없으면 &quot;항목이 없습니다. CSV를 먼저 올리세요.&quot;가 옆에 나옵니다.</td><td>데이터셋과 컬렉션을 정했을 때</td></tr></tbody></table>
 <p><span class="manual-shot" role="figure" aria-label="실행 이력"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/search-and-rag-eval-3-83fc7bc1564026613c0bdba2d2c8c5d1.png" target="_blank" rel="noopener"><img width="2591" height="815" src="/deep-agent-platform/assets/images/search-and-rag-eval-3-83fc7bc1564026613c0bdba2d2c8c5d1.png" alt="성공 5건이 기록된 실행 이력 표" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">실행 이력</span></span></p>
 
 
@@ -177,7 +177,7 @@
 
 
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>점수</td><td>채점 결과입니다. 그림은 <strong>검색만 채점</strong>으로 기대 근거 문서가 상위 5개 안에 모두 들어온 결과(hit@5 100%)입니다.</td><td>근거 문서가 검색되는지 한눈에 볼 때</td></tr><tr><td>2</td><td><strong>채점</strong>·<strong>검색만 채점</strong></td><td><strong>채점</strong>은 검색 점수와 LLM 판정을 함께 매기고, <strong>검색만 채점</strong>은 LLM 판정 없이 hit@k·MRR·어휘 점수만 매깁니다. 검색만 매긴 실행에는 판정을 더하는 <strong>채점</strong>만 남습니다.</td><td>LLM 커넥션 없이 검색 품질만 볼 때</td></tr><tr><td>3</td><td><strong>xlsx</strong>·<strong>csv</strong></td><td>질문별 답변, 근거, 소요시간을 파일로 받습니다.</td><td>결과를 팀에 공유할 때</td></tr><tr><td>4</td><td><strong>복사해서 실행</strong></td><td>데이터셋을 내 것으로 복사하고 같은 조건으로 실행 폼을 채웁니다.</td><td>다른 사람의 평가를 내 컬렉션에 다시 돌릴 때</td></tr></tbody></table>
-<p>데이터셋 CSV는 question 열이 필수이고, expected_answer(기대 답), expected_source(기대 근거 문서) 같은 열을 함께 적을 수 있습니다. 근거 문장으로 적중을 재려면 expected_chunk, 근거가 여럿이면 expected_chunks와 evidence_mode(all 또는 any, 기본 all)를 씁니다. 화면의 <strong>템플릿 받기</strong>로 전체 양식을 받습니다. 예시는 다음과 같습니다(첫 줄은 이 매뉴얼에서 제품 매뉴얼 컬렉션에 실제로 돌린 &quot;제품 매뉴얼 자주 묻는 질문&quot; 데이터셋의 항목입니다).</p>
+<p>데이터셋 CSV는 question 열만 필수이고, 첫 줄은 열 이름이어야 합니다. 열 순서는 상관없고 question 외의 열은 없어도 됩니다. expected_answer(기대 답), expected_source(기대 근거 문서)를 함께 적을 수 있습니다. 근거 문장으로 적중을 재려면 expected_chunk, 근거 문장이 여럿이면 expected_chunks와 evidence_mode(all 또는 any, 기본 all)를 씁니다. 근거 청크를 직접 지정하는 expected_chunk_ids 열도 있습니다. note는 사람이 볼 메모이고 채점에 쓰이지 않습니다. 화면의 <strong>템플릿 받기</strong>로 전체 양식을 받습니다. 예시는 다음과 같습니다(첫 줄은 이 매뉴얼에서 제품 매뉴얼 컬렉션에 실제로 돌린 &quot;제품 매뉴얼 자주 묻는 질문&quot; 데이터셋의 항목입니다).</p>
 
 
 
@@ -261,7 +261,17 @@
 
 
 
-<table><thead><tr><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>실행 대상 컬렉션</td><td>평가를 돌릴 컬렉션</td><td>직접 고름</td></tr><tr><td>검색 방식</td><td>semantic(의미), keyword, hybrid</td><td>semantic</td></tr><tr><td>결과 수</td><td>질문마다 가져올 청크 수</td><td>5</td></tr><tr><td>점수 컷</td><td>이보다 낮은 점수의 결과를 뺌</td><td>0</td></tr><tr><td>리랭킹</td><td>결과 순서를 다시 매길지</td><td>꺼짐</td></tr><tr><td>프롬프트(관리자만)</td><td>답변을 만들 때 쓰는 system 프롬프트와 user 템플릿</td><td>서버 기본값(<a class="" href="/deep-agent-platform/docs/deep-connector/rag-lab/">RAG 진단</a>의 프롬프트 편집과 같음)</td></tr><tr><td>데이터셋 크기</td><td>한 데이터셋의 행 수와 파일 크기</td><td>최대 2,000행, 5 MiB</td></tr><tr><td>evidence_mode</td><td>근거가 여럿일 때 적중 기준</td><td>all(모두 찾아야 적중)</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>실행 대상 컬렉션</td><td>평가를 돌릴 컬렉션</td><td>직접 고름</td></tr><tr><td>검색 방식</td><td>semantic(의미), keyword, hybrid</td><td>semantic</td></tr><tr><td>결과 수</td><td>질문마다 가져올 청크 수</td><td>5</td></tr><tr><td>점수 컷</td><td>이보다 낮은 점수의 결과를 뺌</td><td>0</td></tr><tr><td>리랭킹</td><td>결과 순서를 다시 매길지</td><td>꺼짐</td></tr><tr><td>프롬프트(관리자만)</td><td>답변을 만들 때 쓰는 system 프롬프트와 user 템플릿</td><td>서버 기본값(<a class="" href="/deep-agent-platform/docs/deep-connector/rag-lab/">RAG 진단</a>의 프롬프트 편집과 같음)</td></tr><tr><td>데이터셋 크기</td><td>한 데이터셋의 행 수와 파일 크기</td><td>최대 2,000행, 5 MiB</td></tr><tr><td>열 길이</td><td>열마다 넣을 수 있는 글자 수</td><td>expected_source 1,024자, expected_chunk 50,000자, note 2,048자</td></tr><tr><td>행당 근거 수</td><td>expected_chunk, expected_chunks, expected_chunk_ids를 합친 근거 개수</td><td>최대 20개</td></tr><tr><td>evidence_mode</td><td>근거가 여럿일 때 적중 기준</td><td>all(모두 찾아야 적중)</td></tr></tbody></table>
 <p>실행 폼의 검색 파라미터는 컬렉션을 골라도 컬렉션의 검색 설정으로 바뀌지 않고 위 값에서 시작합니다. 화면의 &quot;컬렉션을 고르면 그 컬렉션의 검색 프로필로 채워집니다.&quot; 안내와 달리, 컬렉션에 리랭커나 하이브리드를 설정해 두었다면 실행 전에 <strong>검색 파라미터</strong>를 펼쳐 같은 값으로 맞춥니다. 사전 확장 선택은 RAG 평가에는 없습니다.</p>
 <p>채점 뒤 점수 칸은 &quot;정답 X% · hit@5 Y%&quot;(<strong>채점</strong>) 또는 &quot;hit@5 Y%&quot;(<strong>검색만 채점</strong>)로 보입니다. 기대 근거 문장(expected_chunk 등)을 적은 데이터셋이면 &quot;근거 X% 찾음 · Y% 덮음&quot;이 한 줄 더 나오고, 마우스를 올리면 &quot;기대근거를 못 찾은 항목이 X%입니다. 색인·청킹·질의 재작성을 먼저 보세요.&quot;처럼 어느 단계를 먼저 볼지 알려 줍니다. 처음부터 끝까지 한 번에 해 보는 손동작은 <a class="" href="/deep-agent-platform/docs/deep-connector/practice-rag-eval/">실습 4</a>에 있습니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 고객센터에서 녹음기 사용법 문의가 늘자 김그루 사원은 자주 묻는 질문 5개로 &quot;제품 매뉴얼 자주 묻는 질문&quot; 데이터셋을 만들어 제품 매뉴얼 컬렉션에 돌렸고, 검색만 채점에서 hit@5 100%를 확인했습니다. 사내 규정은 매월 첫 주에 &quot;규정 Q&amp;A 월간 점검&quot; 데이터셋을 같은 방법으로 돌립니다. 지난달보다 점수가 떨어진 질문이 있으면 그 질문을 <a class="" href="/deep-agent-platform/docs/deep-connector/rag-lab/">RAG 진단</a>에 넣어 원인을 봅니다.</p>
