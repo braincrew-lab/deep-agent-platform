@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 운영 설정 (관리자) | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 운영 설정 (관리자) | Deep Platform"><meta data-rh="true" name="description" content="운영 설정은 Deep Docurator의 모든 서비스에 함께 적용되는 서버 값을 바꾸는 관리자 화면입니다. 동시 처리 수, 모델 연결, 파싱 대기 시간, 청크 크기 기본값, 데이터 보존기간 같은 값이 여기 있습니다. 일반 사용자는 이 화면을 쓰지 않지만, 처리 속도나 모델 연결 문제를 운영 담당자에게 요청할 때 어떤 값이 어디 있는지 알아 두면 대화가 빨라집니다."><meta data-rh="true" property="og:description" content="운영 설정은 Deep Docurator의 모든 서비스에 함께 적용되는 서버 값을 바꾸는 관리자 화면입니다. 동시 처리 수, 모델 연결, 파싱 대기 시간, 청크 크기 기본값, 데이터 보존기간 같은 값이 여기 있습니다. 일반 사용자는 이 화면을 쓰지 않지만, 처리 속도나 모델 연결 문제를 운영 담당자에게 요청할 때 어떤 값이 어디 있는지 알아 두면 대화가 빨라집니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"운영 설정 (관리자)","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.52a8e385.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.608272f0.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -57,7 +57,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>화면에 보이는 내용</th></tr></thead><tbody><tr><td>1</td><td>탭 8개</td><td>실행, LLM, 파싱, 청킹, 메타데이터, 보존·캐시, 연결·로그, 고급</td></tr><tr><td>2</td><td><strong>설정 검색</strong></td><td>&quot;설정 이름 또는 환경변수 검색&quot;. 아래에 지금 탭의 설정 수(실행 탭은 설정 25개)가 보입니다.</td></tr><tr><td>3</td><td>항목 값 칸</td><td>작업 동시 실행 수 5. 이름 옆 ⓘ(<strong>자세히</strong>)로 설명과 허용 범위를 봅니다.</td></tr><tr><td>4</td><td><strong>적용 상태 보기</strong></td><td>왼쪽의 &quot;서비스 N/N개 적용됨&quot;을 펼쳐 서비스별 적용 여부를 봅니다.</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>화면에 보이는 내용</th></tr></thead><tbody><tr><td>1</td><td>탭 8개</td><td>실행, LLM, 파싱, 청킹, 메타데이터, 보존·캐시, 연결·로그, 고급</td></tr><tr><td>2</td><td><strong>설정 검색</strong></td><td>&quot;설정 이름 또는 환경변수 검색&quot;. 아래에 지금 탭의 설정 수가 &quot;설정 N개&quot;로 보입니다. 화면은 실행 탭이 설정 25개일 때의 모습이며, 서버 버전에 따라 설정이 늘어 수가 다를 수 있습니다.</td></tr><tr><td>3</td><td>항목 값 칸</td><td>작업 동시 실행 수 5. 이름 아래에 항목 설명이 보이고, 이름 옆 ⓘ(<strong>자세히</strong>)에 마우스를 올리면 적용 시점과 허용 범위가 보입니다.</td></tr><tr><td>4</td><td><strong>적용 상태 보기</strong></td><td>왼쪽의 &quot;서비스 N/N개 적용됨&quot;을 펼쳐 서비스별 적용 여부를 봅니다.</td></tr></tbody></table>
 <p>위 화면은 강혁신 팀장(관리자) 계정으로 연 모습입니다. 그 밖의 메뉴는 다음과 같습니다.</p>
 
 
@@ -114,7 +114,7 @@
 
 
 
-<table><thead><tr><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>탭 8개</td><td>실행, LLM, 파싱, 청킹, 메타데이터, 보존·캐시, 연결·로그, 고급 중 하나를 엽니다.</td><td>바꿀 값의 분야를 고를 때</td></tr><tr><td><strong>설정 분류</strong></td><td>탭 안의 묶음(예: 작업 동시 처리, 작업 대기열) 하나만 보거나 <strong>전체 설정</strong>을 봅니다.</td><td>묶음 하나에 집중할 때</td></tr><tr><td><strong>설정 검색</strong></td><td>설정 이름이나 환경변수 이름으로 모든 탭에서 찾습니다. 결과 수가 &quot;설정 N개&quot;로 보입니다.</td><td>이름 일부만 알 때</td></tr><tr><td><strong>변경한 항목만</strong></td><td>저장값으로 바꾼 항목만 남깁니다.</td><td>기본값과 다른 값을 점검할 때</td></tr><tr><td>항목 값 칸</td><td>숫자, 사용/사용 안 함, 선택 값을 바꿉니다. 옆에 단위(초, MB, 일 등)와 <strong>허용 범위</strong>가 보입니다.</td><td>값을 바꿀 때</td></tr><tr><td><strong>자세히</strong></td><td>항목 설명, 적용 시점(신규 진입부터, 새 실행부터, 새 데이터부터), 지금 값의 출처(저장값, 환경변수 / 기본값)를 보여 줍니다.</td><td>바꾸면 언제부터 적용되는지 볼 때</td></tr><tr><td><strong>환경변수로 복원</strong></td><td>저장값을 지우고 서버 환경변수 값으로 되돌립니다. 저장해야 반영됩니다.</td><td>시험 삼아 바꾼 값을 되돌릴 때</td></tr><tr><td><strong>묶음 이름 저장</strong>, <strong>취소</strong></td><td>묶음 단위로 바꾼 값을 저장하거나 버립니다. 저장하지 않은 변경이 있으면 &quot;변경 N개&quot;가 보입니다.</td><td>값을 확정할 때</td></tr><tr><td><strong>적용 상태 보기</strong>, <strong>적용 상태 새로고침</strong></td><td>서비스마다 새 값을 적용했는지(적용됨, 적용 대기, 응답 지연)와 &quot;서비스 N/N개 적용됨&quot;을 보여 줍니다. 최종 수정자와 최종 수정 시각도 보입니다.</td><td>저장 뒤 실제로 반영됐는지 확인할 때</td></tr></tbody></table>
+<table><thead><tr><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>탭 8개</td><td>실행, LLM, 파싱, 청킹, 메타데이터, 보존·캐시, 연결·로그, 고급 중 하나를 엽니다.</td><td>바꿀 값의 분야를 고를 때</td></tr><tr><td><strong>설정 분류</strong></td><td>탭 안의 묶음(예: 작업 동시 처리, 작업 대기열) 하나만 보거나 <strong>전체 설정</strong>을 봅니다.</td><td>묶음 하나에 집중할 때</td></tr><tr><td><strong>설정 검색</strong></td><td>설정 이름이나 환경변수 이름으로 모든 탭에서 찾습니다. 결과 수가 &quot;설정 N개&quot;로 보입니다.</td><td>이름 일부만 알 때</td></tr><tr><td><strong>변경한 항목만</strong></td><td>저장값으로 바꾼 항목만 남깁니다.</td><td>기본값과 다른 값을 점검할 때</td></tr><tr><td>항목 값 칸</td><td>숫자, 사용/사용 안 함, 선택 값을 바꿉니다. 옆에 단위(초, MB, 일 등)와 <strong>허용 범위</strong>가 보입니다.</td><td>값을 바꿀 때</td></tr><tr><td><strong>자세히</strong></td><td>이름 옆 ⓘ에 마우스를 올리면 적용 시점(신규 진입부터, 새 실행부터, 새 데이터부터)과 허용 범위를 보여 줍니다. 저장값으로 바꾼 항목은 값 칸 아래에 &quot;저장값 사용 중.&quot;이 함께 보입니다.</td><td>바꾸면 언제부터 적용되는지 볼 때</td></tr><tr><td><strong>환경변수로 복원</strong></td><td>저장값을 지우고 서버 환경변수 값으로 되돌립니다. 저장해야 반영됩니다.</td><td>시험 삼아 바꾼 값을 되돌릴 때</td></tr><tr><td><strong>묶음 이름 저장</strong>, <strong>취소</strong></td><td>묶음 단위로 바꾼 값을 저장하거나 버립니다. 저장하지 않은 변경이 있으면 &quot;변경 N개&quot;가 보입니다.</td><td>값을 확정할 때</td></tr><tr><td><strong>적용 상태 보기</strong>, <strong>적용 상태 새로고침</strong></td><td>서비스마다 새 값을 적용했는지(적용됨, 적용 대기, 응답 지연)와 &quot;서비스 N/N개 적용됨&quot;을 보여 줍니다. 최종 수정자와 최종 수정 시각도 보입니다.</td><td>저장 뒤 실제로 반영됐는지 확인할 때</td></tr></tbody></table>
 <p>저장하면 서버를 다시 시작하지 않아도 적용됩니다. 이미 진행 중인 작업은 기존 값을 그대로 쓰고, 보존기간 변경은 새 데이터부터 적용됩니다. 저장은 됐지만 서비스 적용이 늦어지면 &quot;저장은 완료됐으나 서비스 적용이 지연되고 있습니다.&quot;가 보입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="탭과-설정-묶음">탭과 설정 묶음<a href="#탭과-설정-묶음" class="hash-link" aria-label="탭과 설정 묶음에 대한 직접 링크" title="탭과 설정 묶음에 대한 직접 링크" translate="no">​</a></h2>
 
@@ -198,8 +198,71 @@
 
 
 
-<table><thead><tr><th>사용자가 겪는 일</th><th>운영 담당자가 볼 탭</th></tr></thead><tbody><tr><td>실행 버튼을 눌러도 오래 대기에 머뭅니다.</td><td>실행 탭의 작업 동시 처리, 작업 대기열</td></tr><tr><td>큰 PDF가 파싱 중 시간 초과로 실패합니다.</td><td>파싱 탭의 파서 상태 확인, 파서 복구</td></tr><tr><td>메타데이터·평가 노드가 모델 오류로 실패합니다.</td><td>LLM 탭의 모델 연결, LLM 재시도. 고급 탭의 결과 평가</td></tr><tr><td>업로드할 수 있는 파일 크기를 바꾸고 싶습니다.</td><td>고급 탭의 기타 설정</td></tr><tr><td>지난 실행 결과가 사라졌습니다.</td><td>보존·캐시 탭의 데이터 보존</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>사용자가 겪는 일</th><th>운영 담당자가 볼 탭</th></tr></thead><tbody><tr><td>실행 버튼을 눌러도 오래 대기에 머뭅니다.</td><td>실행 탭의 작업 동시 처리, 작업 대기열</td></tr><tr><td>큰 PDF가 파싱 중 시간 초과로 실패합니다.</td><td>파싱 탭의 파서 상태 확인, 파서 복구</td></tr><tr><td>메타데이터·평가 노드가 모델 오류로 실패합니다.</td><td>LLM 탭의 모델 연결, LLM 재시도. 고급 탭의 결과 평가</td></tr><tr><td>업로드할 수 있는 파일 크기를 바꾸고 싶습니다.</td><td>고급 탭의 기타 설정</td></tr><tr><td>지난 실행 결과가 사라졌습니다.</td><td>보존·캐시 탭의 데이터 보존</td></tr><tr><td>같은 플로우를 다시 열었는데 지난 실행 결과가 노드에 보이지 않습니다.</td><td>보존·캐시 탭의 데이터 보존(결과 데이터 보존기간)</td></tr><tr><td>파일을 올리자 &quot;파일 업로드 실패: 504&quot; 뒤 괄호에 &quot;오브젝트 스토리지 응답 시간 초과&quot;가 보입니다.</td><td>연결·로그 탭의 스토리지 연결(스토리지 작업 전체 제한 시간)</td></tr><tr><td>PII 노드를 NER 모델 방식으로 쓰는데 처리에 쓰는 CPU를 늘리거나 줄이고 싶습니다.</td><td>고급 탭의 기타 설정(PII NER 추론 스레드 수)</td></tr></tbody></table>
 <p>이 매뉴얼의 연습 환경에서 김그루 사원(일반 사용자) 계정으로 열면 권한 안내만 보였고, 관리자 계정으로 열었을 때 위 화면이 나왔습니다. 서버에서 운영 설정 기능이 꺼져 있으면 관리자 계정이어도 &quot;운영 설정을 불러오지 못했습니다. 잠시 후 다시 시도하세요.&quot;가 보이므로, 이때는 서버 설정 담당자에게 기능 사용 여부를 확인합니다. 값은 운영 환경마다 다르므로, 바꾸기 전에 <strong>자세히</strong>의 허용 범위와 적용 시점을 먼저 확인하세요.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="처음-값을-알아-두면-좋은-항목">처음 값을 알아 두면 좋은 항목<a href="#처음-값을-알아-두면-좋은-항목" class="hash-link" aria-label="처음 값을 알아 두면 좋은 항목에 대한 직접 링크" title="처음 값을 알아 두면 좋은 항목에 대한 직접 링크" translate="no">​</a></h2>
+<p>운영 담당자가 따로 정하지 않았을 때 쓰이는 값입니다. 서버에서 다른 값을 정해 두었다면 그 값이 보입니다. 위 화면의 작업 동시 실행 수 5도 연습 환경에서 정한 값입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>탭과 설정 묶음</th><th>따로 정하지 않았을 때</th><th>적용 시점</th></tr></thead><tbody><tr><td><strong>작업 동시 실행 수</strong></td><td>실행 › 작업 동시 처리</td><td>4</td><td>신규 진입부터</td></tr><tr><td><strong>결과 데이터 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>604800초(7일)</td><td>새 데이터부터</td></tr><tr><td><strong>복구 데이터 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>자동. 결과 데이터 보존기간을 따릅니다.</td><td>새 데이터부터</td></tr><tr><td><strong>실행 기록 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>90일. 0이면 기간 제한 없이 보관합니다.</td><td>새 데이터부터</td></tr><tr><td><strong>스토리지 작업 전체 제한 시간</strong></td><td>연결·로그 › 스토리지 연결</td><td>300초. 업로드, 다운로드, 삭제, 조회, 목록 작업 한 건을 재시도까지 포함해 기다리는 최대 시간이며, 0이면 제한하지 않습니다.</td><td>새 실행부터</td></tr><tr><td><strong>PII NER 추론 스레드 수</strong></td><td>고급 › 기타 설정</td><td>1(최소 1). PII 노드의 NER 모델 방식이 쓰는 CPU 스레드 수입니다.</td><td>새 실행부터</td></tr></tbody></table>
+<p>보존기간을 줄여도 이미 만들어진 데이터의 만료 시점은 그대로이고, 바꾼 뒤 새로 만들어지는 데이터부터 새 기간이 적용됩니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="이럴-때-쓰세요">이럴 때 쓰세요<a href="#이럴-때-쓰세요" class="hash-link" aria-label="이럴 때 쓰세요에 대한 직접 링크" title="이럴 때 쓰세요에 대한 직접 링크" translate="no">​</a></h2>
 <p>브레인크루 AI혁신팀 김그루 사원이 실제로 이 화면을 여는 순간들입니다.</p>
 
@@ -228,6 +291,6 @@
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/presets/">프리셋과 템플릿 플로우</a> — 같은 설정 화면의 프리셋 관리</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a> — 실행 실패 문구와 조치</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/presets/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">프리셋과 템플릿 플로우</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/practice/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">흐름 만들기 실습</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#들어가는-방법과-권한" class="table-of-contents__link toc-highlight">들어가는 방법과 권한</a></li><li><a href="#화면-구성" class="table-of-contents__link toc-highlight">화면 구성</a></li><li><a href="#탭과-설정-묶음" class="table-of-contents__link toc-highlight">탭과 설정 묶음</a></li><li><a href="#사용자가-요청할-때-참고할-값" class="table-of-contents__link toc-highlight">사용자가 요청할 때 참고할 값</a></li><li><a href="#이럴-때-쓰세요" class="table-of-contents__link toc-highlight">이럴 때 쓰세요</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/presets/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">프리셋과 템플릿 플로우</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/practice/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">흐름 만들기 실습</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#들어가는-방법과-권한" class="table-of-contents__link toc-highlight">들어가는 방법과 권한</a></li><li><a href="#화면-구성" class="table-of-contents__link toc-highlight">화면 구성</a></li><li><a href="#탭과-설정-묶음" class="table-of-contents__link toc-highlight">탭과 설정 묶음</a></li><li><a href="#사용자가-요청할-때-참고할-값" class="table-of-contents__link toc-highlight">사용자가 요청할 때 참고할 값</a></li><li><a href="#처음-값을-알아-두면-좋은-항목" class="table-of-contents__link toc-highlight">처음 값을 알아 두면 좋은 항목</a></li><li><a href="#이럴-때-쓰세요" class="table-of-contents__link toc-highlight">이럴 때 쓰세요</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

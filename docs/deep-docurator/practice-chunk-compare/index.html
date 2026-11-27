@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 실습 2: 청킹 전략 비교 흐름 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-chunk-compare/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 실습 2: 청킹 전략 비교 흐름 | Deep Platform"><meta data-rh="true" name="description" content="같은 문서라도 나누는 방식에 따라 검색 근거의 모양이 달라집니다. 이 실습은 출장비 규정 한 개를 세 가지 청킹 전략으로 동시에 나누고, 평가 노드가 매긴 점수를 전략 선택 노드에서 비교해 가장 높은 점수의 결과를 자동으로 고르는 흐름을 만듭니다. 한 노드에서 여러 노드로 갈라지는 연결과, 여러 노드가 한 노드로 모이는 연결을 함께 익힙니다."><meta data-rh="true" property="og:description" content="같은 문서라도 나누는 방식에 따라 검색 근거의 모양이 달라집니다. 이 실습은 출장비 규정 한 개를 세 가지 청킹 전략으로 동시에 나누고, 평가 노드가 매긴 점수를 전략 선택 노드에서 비교해 가장 높은 점수의 결과를 자동으로 고르는 흐름을 만듭니다. 한 노드에서 여러 노드로 갈라지는 연결과, 여러 노드가 한 노드로 모이는 연결을 함께 익힙니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-chunk-compare/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-chunk-compare/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-chunk-compare/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 2: 청킹 전략 비교","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-chunk-compare"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.52a8e385.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.608272f0.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -148,7 +148,7 @@
 
 
 
-<table><thead><tr><th>노드</th><th>설정</th><th>값</th></tr></thead><tbody><tr><td>청킹(위)</td><td><strong>전략</strong> / <strong>최대 청크 크기 (글자 수)</strong> / <strong>최대 목표 겹침 (글자 수)</strong></td><td>재귀 (마크다운 인식) / 400 / 50</td></tr><tr><td>청킹(가운데)</td><td><strong>전략</strong></td><td>마크다운(나머지는 처음 값: 헤더 깊이 3)</td></tr><tr><td>청킹(아래)</td><td><strong>전략</strong> / <strong>최대 문장 수</strong></td><td>문장 / 3</td></tr><tr><td>평가 세 개</td><td><strong>평가 메트릭</strong></td><td>처음 값(원문 보존, Structure, 의미 기반, Statistics, Preservation)</td></tr><tr><td>평가 세 개</td><td><strong>의미 판정 최대 호출 수</strong> / <strong>의미 판정 입력·출력 추정 토큰</strong></td><td>20 / 60000</td></tr><tr><td>전략 선택</td><td><strong>평가 메트릭</strong> / <strong>동점 우선순위</strong></td><td>비워 둠 / 비워 둠</td></tr></tbody></table>
+<table><thead><tr><th>노드</th><th>설정</th><th>값</th></tr></thead><tbody><tr><td>청킹(위)</td><td><strong>전략</strong> / <strong>최대 청크 크기 (글자 수)</strong> / <strong>최대 목표 겹침 (글자 수)</strong></td><td>재귀 (마크다운 인식) / 400 / 50</td></tr><tr><td>청킹(가운데)</td><td><strong>전략</strong></td><td>마크다운(나머지는 처음 값: 헤더 깊이 3)</td></tr><tr><td>청킹(아래)</td><td><strong>전략</strong> / <strong>최대 문장 수</strong></td><td>문장 / 3</td></tr><tr><td>평가 세 개</td><td><strong>평가 메트릭</strong></td><td>처음 값(원문 보존, Structure, 의미 기반, Statistics, Preservation)</td></tr><tr><td>평가 세 개</td><td><strong>의미 판정 최대 호출 수</strong> / <strong>의미 판정 입력·출력 추정 토큰</strong></td><td>20 / 60000(비워 둬도 실행됩니다)</td></tr><tr><td>전략 선택</td><td><strong>평가 메트릭</strong> / <strong>동점 우선순위</strong></td><td>비워 둠 / 비워 둠</td></tr></tbody></table>
 <p>청킹 노드는 노드를 누르고 <strong>설정</strong> 탭의 <strong>전략</strong>을 바꾼 뒤 <strong>고급 설정</strong>을 펼쳐 크기를 바꿉니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="평가 노드의 표본 평가 예산"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/practice-chunk-compare-eval-budget-e22b976dacc106502d69b695f79937a5.png" target="_blank" rel="noopener"><img width="2592" height="1620" src="/deep-agent-platform/assets/images/practice-chunk-compare-eval-budget-e22b976dacc106502d69b695f79937a5.png" alt="평가 노드 고급 설정의 의미 판정 최대 호출 수와 추정 토큰 칸에 번호를 붙인 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">평가 노드의 표본 평가 예산</span></span></p>
 
@@ -172,7 +172,7 @@
 
 
 <table><thead><tr><th>번호</th><th>항목</th><th>넣을 값</th></tr></thead><tbody><tr><td>1</td><td><strong>의미 판정 최대 호출 수</strong></td><td>20</td></tr><tr><td>2</td><td><strong>의미 판정 입력·출력 추정 토큰</strong></td><td>60000</td></tr></tbody></table>
-<p>평가 노드를 누르고 <strong>설정</strong> 탭 아래 <strong>고급 설정</strong>을 펼치면 표본 평가 묶음이 보입니다. 두 칸을 비워 두면 실행할 때 평가 노드가 실패하므로 세 평가 노드 모두에 값을 넣습니다.</p>
+<p>평가 노드를 누르고 <strong>설정</strong> 탭 아래 <strong>고급 설정</strong>을 펼치면 표본 평가 묶음이 보입니다. 두 칸은 비워 둬도 실행됩니다. 비워 두면 따로 상한 없이 <strong>원문 위치 표본 수</strong>(처음 값 20)만큼 의미 판정을 하고, 숫자를 넣으면 그 호출 수와 토큰 안에서만 판정하며 넘치는 표본은 건너뜁니다. 이 실습은 모델 사용량을 미리 가늠하고 세 후보를 같은 조건으로 비교하려고 세 평가 노드 모두에 같은 값(20과 60000)을 넣습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3단계-실행하고-점수-비교하기">3단계. 실행하고 점수 비교하기<a href="#3단계-실행하고-점수-비교하기" class="hash-link" aria-label="3단계. 실행하고 점수 비교하기에 대한 직접 링크" title="3단계. 실행하고 점수 비교하기에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class="">입력 노드에 출장비규정-2026.pdf를 넣고 ▶(<strong>파이프라인 실행</strong>)을 누릅니다. 예시는 20초 안팎에 아홉 노드가 모두 완료되었습니다.</li>
@@ -272,12 +272,7 @@
 
 
 
-
-
-
-
-
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>평가 노드 세 개가 모두 실행 실패, 전략 선택은 UpstreamFailed</td><td>의미 판정 최대 호출 수와 추정 토큰이 비어 있습니다.</td><td>2단계 그림처럼 두 칸에 숫자를 넣고 다시 실행합니다.</td></tr><tr><td>전략 선택에 후보가 하나만 보입니다.</td><td>평가 노드 일부가 전략 선택에 연결되지 않았습니다.</td><td>상태 표시줄의 연결 수가 10인지 확인합니다.</td></tr><tr><td>청킹 노드를 평가 없이 전략 선택에 바로 이었습니다.</td><td>전략 선택은 평가 결과만 받습니다.</td><td>청킹 → 평가 → 전략 선택 순서로 다시 잇습니다.</td></tr><tr><td>세 청킹 노드의 청크 수가 같습니다.</td><td>전략을 바꾸지 않고 처음 값(재귀)으로 두었습니다.</td><td>각 청킹 노드의 <strong>전략</strong>을 다시 확인합니다.</td></tr></tbody></table>
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>전략 선택에 후보가 하나만 보입니다.</td><td>평가 노드 일부가 전략 선택에 연결되지 않았습니다.</td><td>상태 표시줄의 연결 수가 10인지 확인합니다.</td></tr><tr><td>청킹 노드를 평가 없이 전략 선택에 바로 이었습니다.</td><td>전략 선택은 평가 결과만 받습니다.</td><td>청킹 → 평가 → 전략 선택 순서로 다시 잇습니다.</td></tr><tr><td>세 청킹 노드의 청크 수가 같습니다.</td><td>전략을 바꾸지 않고 처음 값(재귀)으로 두었습니다.</td><td>각 청킹 노드의 <strong>전략</strong>을 다시 확인합니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class="">전략 선택 뒤에 <strong>메타데이터</strong> 노드를 이어 붙이면, 골라진 전략의 청크에만 요약·키워드가 붙습니다. 내장 프리셋 Select 파이프라인 (기본)과 같은 모양이 됩니다.</li>
