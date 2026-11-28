@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 권한·공유·접근 요청 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/permissions/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 권한·공유·접근 요청 | Deep Platform"><meta data-rh="true" name="description" content="컬렉션에는 누가 보고, 누가 올리고, 누가 지울 수 있는지가 따로 정해집니다. 이 페이지는 컬렉션의 공유/권한 탭에서 접근 수준과 공유 등급을 정하는 방법과, 사이드바 권한 묶음의 접근 요청 메뉴로 다른 직원이 접근을 요청하는 흐름을 설명합니다."><meta data-rh="true" property="og:description" content="컬렉션에는 누가 보고, 누가 올리고, 누가 지울 수 있는지가 따로 정해집니다. 이 페이지는 컬렉션의 공유/권한 탭에서 접근 수준과 공유 등급을 정하는 방법과, 사이드바 권한 묶음의 접근 요청 메뉴로 다른 직원이 접근을 요청하는 흐름을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/permissions/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/permissions/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/permissions/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"권한·공유·접근 요청","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/permissions"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.2c2de4c0.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.3bf43545.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -71,7 +71,7 @@
 
 
 
-<table><thead><tr><th>접근 수준</th><th>뜻</th><th>이런 컬렉션에</th></tr></thead><tbody><tr><td>공개</td><td>승인된 모든 사용자가 바로 조회·검색할 수 있습니다.</td><td>전 직원이 보는 사내 규정, 복리후생 안내</td></tr><tr><td>제한</td><td>목록에는 모두에게 보이지만, 문서는 공유 멤버만 볼 수 있습니다. 멤버가 아닌 사람은 접근 요청을 보내 승인을 받아야 합니다.</td><td>영업 제안서처럼 정해진 사람이 쓰고, 다른 사람은 요청해서 보는 자료</td></tr><tr><td>비공개</td><td>소유자만 접근합니다. 공유 멤버로 추가해도 열리지 않습니다. 팀 워크스페이스가 소유한 컬렉션이면 그 워크스페이스의 Owner와 Admin도 접근합니다. 새 컬렉션은 기본으로 비공개로 만들어집니다.</td><td>검토 중인 개정안, 개인 연습용 컬렉션</td></tr></tbody></table>
+<table><thead><tr><th>접근 수준</th><th>뜻</th><th>이런 컬렉션에</th></tr></thead><tbody><tr><td>공개</td><td>승인된 모든 사용자가 바로 조회·검색할 수 있습니다.</td><td>전 직원이 보는 사내 규정, 복리후생 안내</td></tr><tr><td>제한</td><td>목록에는 모두에게 보이지만, 문서는 공유 멤버만 볼 수 있습니다. 멤버가 아닌 사람은 접근 요청을 보내 승인을 받아야 합니다.</td><td>영업 제안서처럼 정해진 사람이 쓰고, 다른 사람은 요청해서 보는 자료</td></tr><tr><td>비공개</td><td>소유자만 접근합니다. 공유 멤버로 추가해도 열리지 않습니다. 팀 워크스페이스가 소유한 컬렉션이면 그 워크스페이스의 Owner와 Admin도 접근합니다. 새 컬렉션은 기본으로 비공개로 만들어집니다(배포에 따라 제한이 기본일 수 있습니다).</td><td>검토 중인 개정안, 개인 연습용 컬렉션</td></tr></tbody></table>
 <p>동료와 함께 쓰려면 접근 수준을 <strong>제한</strong>이나 <strong>공개</strong>로 바꾼 뒤 공유하세요. 비공개 컬렉션에 공유 멤버를 넣어도 그 멤버는 컬렉션을 열 수 없습니다.</p>
 
 
@@ -172,7 +172,7 @@
 
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>팀 선택</strong></td><td>팀을 고르면 아래에 구성원이 나옵니다.</td><td>공유할 사람이 속한 팀을 찾을 때</td></tr><tr><td>2</td><td>구성원 목록</td><td>누르면 오른쪽 선택된 사용자 목록에 들어갑니다.</td><td>공유할 사람을 고를 때</td></tr><tr><td>3</td><td>등급</td><td>선택한 사용자에게 줄 등급입니다.</td><td>조회만 줄지 업로드까지 줄지 정할 때</td></tr><tr><td>4</td><td>빼기</td><td>선택한 사용자를 목록에서 뺍니다.</td><td>잘못 고른 사람을 뺄 때</td></tr></tbody></table>
 <p>공유 대상이나 등급을 바꾸면 화면 아래에 <strong>저장</strong> 버튼이 나타납니다. 누르기 전에는 반영되지 않습니다.</p>
-<p>아래쪽 <strong>워크스페이스 공유</strong>에서는 다른 워크스페이스에 이 컬렉션의 접근 권한만 줄 수 있습니다. 소유권과 저장 용량은 옮겨지지 않습니다. 등급은 Viewer(조회·검색·RAG 실행), Editor(Viewer + 문서 업로드·수정), Manager(Editor + 공유·권한 관리·삭제)입니다.</p>
+<p>워크스페이스 기능을 쓰는 배포에서는 아래쪽 <strong>워크스페이스 공유</strong>에서 다른 워크스페이스에 이 컬렉션의 접근 권한만 줄 수 있습니다. 소유권과 저장 용량은 옮겨지지 않고, 컬렉션을 소유한 워크스페이스는 이미 모든 권한이 있어 추가할 수 없습니다. 등급은 Viewer(조회·검색·RAG 실행), Editor(Viewer + 문서 업로드·수정), Manager(Editor + 공유·권한 관리·삭제)입니다. 이 구역은 화면 아래 <strong>저장</strong>과 따로 저장됩니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기">따라 해 보기<a href="#따라-해-보기" class="hash-link" aria-label="따라 해 보기에 대한 직접 링크" title="따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
 <ol>
 <li class="">&quot;규정 Q&amp;A&quot; 컬렉션의 <strong>공유/권한</strong> 탭을 엽니다.</li>
@@ -209,7 +209,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>권한 안내</td><td>&quot;이 컬렉션의 문서를 볼 수 있는 권한이 없습니다.&quot;</td><td>왜 문서가 보이지 않는지 알 때</td></tr><tr><td>2</td><td><strong>접근 요청</strong></td><td>접근 요청 창을 엽니다.</td><td>컬렉션을 볼 필요가 있을 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>권한 안내</td><td>&quot;이 컬렉션의 문서를 볼 수 있는 권한이 없습니다.&quot;</td><td>왜 문서가 보이지 않는지 알 때</td></tr><tr><td>2</td><td><strong>접근 요청</strong></td><td>접근 요청 창을 엽니다. 이미 보낸 요청이 대기 중이면 누를 수 없는 <strong>승인 대기 중</strong>으로 바뀝니다. 접근 요청 기능이 꺼진 배포에서는 버튼이 보이지 않습니다.</td><td>컬렉션을 볼 필요가 있을 때</td></tr></tbody></table>
 <p><span class="manual-shot" role="figure" aria-label="접근 요청 창"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/permissions-request-198f2ac05d4d50bd94708af85aa7c013.png" target="_blank" rel="noopener"><img width="1732" height="812" src="/deep-agent-platform/assets/images/permissions-request-198f2ac05d4d50bd94708af85aa7c013.png" alt="요청 등급과 요청 사유를 적은 접근 요청 창" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">접근 요청 창</span></span></p>
 
 
@@ -246,8 +246,9 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>요청 등급</strong></td><td>받고 싶은 등급입니다.</td><td>조회만 필요하면 Level1을 고를 때</td></tr><tr><td>2</td><td><strong>요청 사유</strong></td><td>왜 필요한지 적습니다. 승인하는 사람이 읽습니다.</td><td>업무상 이유를 밝힐 때</td></tr><tr><td>3</td><td><strong>취소</strong></td><td>보내지 않고 닫습니다.</td><td>요청할 필요가 없어졌을 때</td></tr><tr><td>4</td><td><strong>요청 보내기</strong></td><td>요청을 보냅니다.</td><td>내용을 다 적었을 때</td></tr></tbody></table>
-<p>보낸 요청은 사이드바 <strong>접근 요청</strong>에서 확인합니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>요청 등급</strong></td><td>받고 싶은 등급입니다. 처음에는 Level1: 조회로 놓여 있습니다.</td><td>조회만 필요하면 Level1을 고를 때</td></tr><tr><td>2</td><td><strong>요청 사유</strong></td><td>왜 필요한지 적습니다. 적지 않아도 보낼 수 있지만, 승인하는 사람이 읽고 판단합니다.</td><td>업무상 이유를 밝힐 때</td></tr><tr><td>3</td><td><strong>취소</strong></td><td>보내지 않고 닫습니다.</td><td>요청할 필요가 없어졌을 때</td></tr><tr><td>4</td><td><strong>요청 보내기</strong></td><td>요청을 보냅니다.</td><td>내용을 다 적었을 때</td></tr></tbody></table>
+<p>팀 워크스페이스의 Owner나 Admin이면 창 위에 <strong>권한을 받을 대상</strong>이 더 보입니다. <strong>나 개인</strong> 대신 워크스페이스를 고르면 승인될 때 그 워크스페이스 전체가 권한을 받습니다.</p>
+<p>보낸 요청은 사이드바 <strong>권한</strong> 묶음의 <strong>접근 요청</strong>에서 확인합니다. 이 메뉴는 접근 요청 기능이 켜진 배포에서 일반 사용자에게만 보이고, Deep Connector 관리자에게는 보이지 않습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="내 접근 요청"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/permissions-my-requests-836c4d1ca376b16e15f20052fd4cbfce.png" target="_blank" rel="noopener"><img width="2631" height="784" src="/deep-agent-platform/assets/images/permissions-my-requests-836c4d1ca376b16e15f20052fd4cbfce.png" alt="대기 중인 요청과 철회한 요청이 보이는 접근 요청 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">내 접근 요청</span></span></p>
 
 
@@ -278,8 +279,8 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>요청 목록 머리글</td><td>컬렉션, 요청 등급, 부여 등급, 상태, 처리자, 처리일, 신청일 열입니다.</td><td>요청이 승인됐는지, 어떤 등급을 받았는지 볼 때</td></tr><tr><td>2</td><td>요청 행</td><td>보낸 요청입니다.</td><td>요청 내용을 확인할 때</td></tr><tr><td>3</td><td>상태</td><td>대기 중, 승인됨, 거부됨, 철회됨 중 하나입니다. 그림의 아래 행은 철회한 요청입니다. 행을 눌러 열면 대기 중인 요청을 <strong>철회</strong>할 수 있습니다.</td><td>처리 결과를 보거나 잘못 보낸 요청을 거둘 때</td></tr></tbody></table>
-<p>요청은 Deep Connector 관리자가 관리자 메뉴의 <strong>컬렉션 권한</strong> 화면에서 승인하거나 거부합니다. 승인되면 다음에 컬렉션을 열 때 문서가 보입니다. 거부되면 거부 사유가 함께 표시됩니다. <strong>컬렉션 권한</strong> 메뉴는 회사 계정 연동 방식이 지원할 때만 나타납니다. 이 매뉴얼의 시연 환경처럼 이 메뉴가 없는 배포에서는 화면에서 요청을 승인할 곳이 없으므로, 요청을 받은 컬렉션 소유자가 <strong>공유/권한</strong> 탭에서 요청한 사람을 공유 멤버로 직접 추가합니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>요청 목록 머리글</td><td>컬렉션, 요청 권한, 부여 등급, 상태, 처리자, 처리일, 신청일 열입니다.</td><td>요청이 승인됐는지, 어떤 등급을 받았는지 볼 때</td></tr><tr><td>2</td><td>요청 행</td><td>보낸 요청입니다.</td><td>요청 내용을 확인할 때</td></tr><tr><td>3</td><td>상태</td><td>대기 중, 승인됨, 거부됨, 철회됨 중 하나입니다. 그림의 아래 행은 철회한 요청입니다. 행을 눌러 열면 대기 중인 요청을 <strong>철회</strong>할 수 있습니다.</td><td>처리 결과를 보거나 잘못 보낸 요청을 거둘 때</td></tr></tbody></table>
+<p>요청은 Deep Connector 관리자가 관리자 메뉴 <strong>사용자와 팀스페이스</strong> 묶음의 <strong>컬렉션 권한</strong> 화면에서 승인하거나 거부합니다. 승인되면 다음에 컬렉션을 열 때 문서가 보입니다. 거부되면 요청을 눌러 연 창에 거부 사유가 함께 표시됩니다. <strong>컬렉션 권한</strong> 메뉴는 회사 계정 연동 방식이 지원할 때만 나타나고, 대기 중인 요청 수가 메뉴 옆에 붙습니다. 이 매뉴얼의 시연 환경처럼 이 메뉴가 없는 배포에서는 화면에서 요청을 승인할 곳이 없으므로, 요청을 받은 컬렉션 소유자가 <strong>공유/권한</strong> 탭에서 요청한 사람을 공유 멤버로 직접 추가합니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 영업팀 이영업 사원이 제안서 작성 중 &quot;규정 Q&amp;A&quot; 컬렉션이 필요하면, 목록에서 컬렉션을 열고 <strong>접근 요청</strong>으로 Level1과 사유(&quot;제안서의 출장비 기준 확인&quot;)를 보냅니다. 결과는 사이드바 <strong>접근 요청</strong>에서 확인합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="워크스페이스">워크스페이스<a href="#워크스페이스" class="hash-link" aria-label="워크스페이스에 대한 직접 링크" title="워크스페이스에 대한 직접 링크" translate="no">​</a></h2>
 <p>컬렉션을 팀이 함께 소유하는 워크스페이스는 <a class="" href="/deep-agent-platform/docs/deep-connector/workspaces/">워크스페이스</a>에서 설명합니다. 이 페이지의 공유 등급은 개인에게 주는 권한이고, 워크스페이스 역할(Owner, Admin, Member)은 워크스페이스가 소유한 모든 컬렉션에 함께 적용됩니다.</p>

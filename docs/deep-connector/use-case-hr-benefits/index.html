@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 사례: 인사·복리후생 안내 봇 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/use-case-hr-benefits/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 사례: 인사·복리후생 안내 봇 | Deep Platform"><meta data-rh="true" name="description" content="브레인크루 인사팀에는 &quot;복지포인트는 언제 들어와요?&quot;, &quot;부모님 칠순 경조금이 있나요?&quot;, &quot;건강검진 배우자도 되나요?&quot; 같은 질문이 몰립니다. 답은 한글 문서로 된 제도 안내, 경조사 기준 문서, 엑셀 표, 사내 게시판에 붙인 포스터 이미지에 흩어져 있습니다. 이 사례에서는 이 자료를 모두 한 컬렉션에 올려 직원 질문에 답하는 안내 봇의 근거로 씁니다."><meta data-rh="true" property="og:description" content="브레인크루 인사팀에는 &quot;복지포인트는 언제 들어와요?&quot;, &quot;부모님 칠순 경조금이 있나요?&quot;, &quot;건강검진 배우자도 되나요?&quot; 같은 질문이 몰립니다. 답은 한글 문서로 된 제도 안내, 경조사 기준 문서, 엑셀 표, 사내 게시판에 붙인 포스터 이미지에 흩어져 있습니다. 이 사례에서는 이 자료를 모두 한 컬렉션에 올려 직원 질문에 답하는 안내 봇의 근거로 씁니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/use-case-hr-benefits/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/use-case-hr-benefits/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/use-case-hr-benefits/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 인사·복리후생 안내 봇","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/use-case-hr-benefits"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.2c2de4c0.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.3bf43545.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -92,10 +92,10 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="단계">단계<a href="#단계" class="hash-link" aria-label="단계에 대한 직접 링크" title="단계에 대한 직접 링크" translate="no">​</a></h2>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-컬렉션-만들고-자료-올리기">1. 컬렉션 만들고 자료 올리기<a href="#1-컬렉션-만들고-자료-올리기" class="hash-link" aria-label="1. 컬렉션 만들고 자료 올리기에 대한 직접 링크" title="1. 컬렉션 만들고 자료 올리기에 대한 직접 링크" translate="no">​</a></h3>
 <ol>
-<li class=""><strong>새 컬렉션</strong>에서 이름 &quot;인사·복리후생 안내&quot;, 설명 &quot;복리후생 제도·경조사 기준·복지포인트·검진·동호회·교육비 안내&quot;로 만듭니다.</li>
-<li class=""><strong>문서 업로드</strong>에서 여섯 파일을 올립니다.</li>
+<li class=""><strong>새 컬렉션</strong>에서 <strong>컬렉션 이름</strong> &quot;인사·복리후생 안내&quot;, <strong>설명</strong> &quot;복리후생 제도·경조사 기준·복지포인트·검진·동호회·교육비 안내&quot;를 넣고 <strong>새 컬렉션 만들기</strong>를 누릅니다.</li>
+<li class=""><strong>문서 업로드</strong>에서 여섯 파일을 올립니다. .hwpx는 HWP / HWPX, .docx는 Office / Web, .xlsx는 Spreadsheet, .webp·.bmp·.tif는 PDF / Images 묶음으로 처리됩니다.</li>
 </ol>
-<p>이 매뉴얼을 만들 때는 이 단계에서 업로드 화면 위에 &quot;할당량 제한으로 업로드가 차단되었습니다&quot;가 나왔습니다. 앞선 사례에서 김그루 사원의 이번 달 업로드가 30건 한도를 넘었기 때문입니다. 관리자가 <a class="" href="/deep-agent-platform/docs/deep-connector/admin-users/">관리자: 사용자와 팀스페이스</a>에서 사용자와 팀스페이스의 월간 업로드 한도를 올린 뒤 다시 올렸습니다. 같은 안내가 나오면 <a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a>을 보세요.</p>
+<p>이 매뉴얼을 만들 때는 이 단계에서 업로드 화면 맨 위에 &quot;할당량 제한으로 업로드가 차단되었습니다&quot;가 나왔습니다. 앞선 사례에서 김그루 사원의 이번 달 업로드가 월간 업로드 한도(처음 값 30건)를 넘었기 때문입니다. 업로드는 사용자 한도와 팀스페이스 한도를 모두 확인하므로, 관리자가 <a class="" href="/deep-agent-platform/docs/deep-connector/admin-users/">관리자: 사용자와 팀스페이스</a>에서 사용자와 팀스페이스의 월간 업로드 한도를 올린 뒤 다시 올렸습니다. 같은 안내가 나오면 <a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a>을 보세요.</p>
 <p><span class="manual-shot" role="figure" aria-label="인사·복리후생 안내 컬렉션의 문서 목록"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/use-case-hr-benefits-documents-66cb0540797a6f1bb67488e2a6fb74cb.png" target="_blank" rel="noopener"><img width="2591" height="1032" src="/deep-agent-platform/assets/images/use-case-hr-benefits-documents-66cb0540797a6f1bb67488e2a6fb74cb.png" alt="여섯 가지 형식의 복리후생 자료가 처리된 문서 목록" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">인사·복리후생 안내 컬렉션의 문서 목록</span></span></p>
 
 
@@ -122,8 +122,9 @@
 
 
 
-<table><thead><tr><th>번호</th><th>항목</th><th>화면에서 볼 것</th></tr></thead><tbody><tr><td>1</td><td>문서 이름</td><td>.tif, .bmp, .webp 이미지와 .xlsx, .hwpx, .docx 문서가 모두 올라왔는지 봅니다.</td></tr><tr><td>2</td><td>청크 수</td><td>모든 파일에 청크가 만들어졌습니다. 한글 문서(.hwpx)는 2개로 나뉘었습니다.</td></tr><tr><td>3</td><td><strong>청크</strong> 탭</td><td>포스터 이미지에서 읽은 날짜와 금액이 맞는지 봅니다.</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>항목</th><th>화면에서 볼 것</th></tr></thead><tbody><tr><td>1</td><td><strong>문서명</strong></td><td>.tif, .bmp, .webp 이미지와 .xlsx, .hwpx, .docx 문서가 모두 올라왔는지 봅니다.</td></tr><tr><td>2</td><td><strong>청크</strong> 열</td><td>모든 파일에 청크가 만들어졌습니다. 시연 환경에서 한글 문서(.hwpx)는 2개로 나뉘었습니다.</td></tr><tr><td>3</td><td><strong>청크</strong> 탭</td><td>포스터 이미지에서 읽은 날짜와 금액이 맞는지 봅니다.</td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-직원-질문으로-찾기">2. 직원 질문으로 찾기<a href="#2-직원-질문으로-찾기" class="hash-link" aria-label="2. 직원 질문으로 찾기에 대한 직접 링크" title="2. 직원 질문으로 찾기에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>실험</strong> &gt; <strong>검색</strong>의 <strong>컬렉션 선택</strong>에서 &quot;인사·복리후생 안내&quot;를 고르고, <strong>검색 방식</strong>을 <strong>시맨틱 검색</strong>으로 두고 직원 질문을 그대로 넣습니다.</p>
 <blockquote>
 <p>프롬프트: 배우자도 건강검진 지원을 받을 수 있나요?</p>
 </blockquote>
@@ -160,6 +161,7 @@
 
 <table><thead><tr><th>번호</th><th>항목</th><th>화면에서 볼 것</th></tr></thead><tbody><tr><td>1</td><td>컬렉션</td><td>&quot;인사·복리후생 안내&quot;입니다.</td></tr><tr><td>2</td><td>검색 방식</td><td><strong>시맨틱 검색</strong>입니다.</td></tr><tr><td>3</td><td>질문</td><td>직원이 한 말 그대로입니다.</td></tr><tr><td>4</td><td>첫 결과</td><td>건강검진 안내 포스터(.bmp)가 신뢰도 82%로 첫 결과이고, 아래 2위가 복리후생 제도 안내(.hwpx)입니다. 이미지 속 &quot;배우자 50% 지원&quot;이 본문으로 읽혔습니다.</td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-안내-봇-답변-확인하기">3. 안내 봇 답변 확인하기<a href="#3-안내-봇-답변-확인하기" class="hash-link" aria-label="3. 안내 봇 답변 확인하기에 대한 직접 링크" title="3. 안내 봇 답변 확인하기에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>실험</strong> &gt; <strong>RAG 진단</strong>에서 같은 컬렉션을 고르고 안내 봇이 받을 질문을 넣어 <strong>실행</strong>합니다. 컬렉션 <strong>설정</strong> 탭의 <strong>LLM 검색 보강</strong>에 커넥션 ID가 들어 있어야 답변이 나옵니다.</p>
 <blockquote>
 <p>프롬프트: 배우자 건강검진도 지원되나요? 기간과 예약 방법도 알려 주세요.</p>
 </blockquote>
@@ -190,10 +192,10 @@
 
 
 <table><thead><tr><th>번호</th><th>항목</th><th>화면에서 볼 것</th></tr></thead><tbody><tr><td>1</td><td>컬렉션</td><td>&quot;인사·복리후생 안내&quot;입니다.</td></tr><tr><td>2</td><td>질의</td><td>직원 질문입니다.</td></tr><tr><td>3</td><td>답변</td><td>&quot;배우자의 건강검진은 50% 지원되며, 검진 기간은 9월 1일부터 11월 30일까지입니다. 예약은 지정 병원에 하며, 검사 당일 사원증을 제시해야 합니다&quot;라고 답하고, 근거로 &quot;건강검진-안내-포스터.bmp&quot;와 &quot;복리후생-제도-안내-2026.hwpx&quot;를 들었습니다.</td></tr></tbody></table>
-<p>이 답변은 기간과 예약 방법은 맞게 답했지만 &quot;배우자 50% 지원&quot;이라는 지원 비율을 빠뜨렸습니다. 이런 경우 안내 봇 지침에 &quot;지원 대상과 지원 비율을 반드시 함께 답한다&quot;를 넣거나, <strong>max_context_chunks</strong>를 늘려 다시 확인합니다.</p>
+<p>이 답변은 기간과 예약 방법은 맞게 답했지만 &quot;배우자 50% 지원&quot;이라는 지원 비율을 빠뜨렸습니다. 이런 경우 안내 봇 지침에 &quot;지원 대상과 지원 비율을 반드시 함께 답한다&quot;를 넣거나, RAG 진단의 <strong>max_context_chunks</strong>(처음 값 5, 1~20)를 늘려 다시 확인합니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-전-직원에게-열기">4. 전 직원에게 열기<a href="#4-전-직원에게-열기" class="hash-link" aria-label="4. 전 직원에게 열기에 대한 직접 링크" title="4. 전 직원에게 열기에 대한 직접 링크" translate="no">​</a></h3>
 <ol>
-<li class=""><strong>공유/권한</strong> 탭에서 접근 수준을 <strong>공개</strong>로 바꿉니다. 문서 수정은 인사팀만 하도록 인사팀 구성원에게만 Level2를 줍니다.</li>
+<li class=""><strong>공유/권한</strong> 탭의 <strong>접근 수준</strong>을 <strong>공개</strong>로 바꿉니다. 공개 컬렉션은 모든 사용자가 바로 접근합니다. 문서 올리기와 수정은 인사팀만 하도록 <strong>팀에서 구성원 추가</strong>로 인사팀 구성원을 넣고 <strong>Level2: 조회/업로드</strong>를 준 뒤 저장합니다.</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/agent-knowledge/">에이전트에서 지식 쓰기</a>대로 안내 봇 에이전트에 연결합니다.</li>
 </ol>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="결과물-예시">결과물 예시<a href="#결과물-예시" class="hash-link" aria-label="결과물 예시에 대한 직접 링크" title="결과물 예시에 대한 직접 링크" translate="no">​</a></h2>
@@ -231,7 +233,7 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-팁">응용 팁<a href="#응용-팁" class="hash-link" aria-label="응용 팁에 대한 직접 링크" title="응용 팁에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class="">게시판 포스터는 행사가 끝나면 컬렉션에서 지우거나 새 버전으로 교체해, 지난 행사 정보가 답에 섞이지 않게 합니다.</li>
-<li class="">해마다 바뀌는 제도 안내는 파일 이름에 연도를 넣고, 새 해 안내를 새 버전으로 올리면 변경 이력에 연도별 기록이 남습니다.</li>
+<li class="">해마다 바뀌는 제도 안내는 새 해 안내를 <strong>새 버전 업로드</strong>로 올리면, 지난해 파일은 이전 버전으로 보관되고 문서 상세의 <strong>변경 이력</strong>에 파일 교체 기록이 남습니다.</li>
 <li class="">개인별 급여·평가처럼 민감한 문서는 이 컬렉션에 넣지 않습니다. 필요하면 비공개 컬렉션을 따로 만듭니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
