@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: 이메일 초안 작성 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-email-draft/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: 이메일 초안 작성 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 김그루 사원이 이메일 초안 도우미를 직접 만들어, 가상 고객사 가온상사에 보낼 미팅 일정 조율 메일, 견적 오류 사과 메일, 톤을 바꾼 회신을 받는 과정을 따라 합니다. 마지막에는 Fix 에이전트에 말로 요청해 모든 메일 끝에 서명을 붙이는 규칙을 에이전트에 추가합니다."><meta data-rh="true" property="og:description" content="이 페이지는 김그루 사원이 이메일 초안 도우미를 직접 만들어, 가상 고객사 가온상사에 보낼 미팅 일정 조율 메일, 견적 오류 사과 메일, 톤을 바꾼 회신을 받는 과정을 따라 합니다. 마지막에는 Fix 에이전트에 말로 요청해 모든 메일 끝에 서명을 붙이는 규칙을 에이전트에 추가합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-email-draft/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-email-draft/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-email-draft/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 이메일 초안 작성","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-email-draft"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.41111e74.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.9ca67453.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -81,8 +81,31 @@
 <li class="">사이드바의 <strong>새 에이전트</strong>를 누르고, 화면 아래쪽의 <strong>에이전트 직접 만들기</strong>를 누릅니다.</li>
 <li class=""><strong>에이전트 이름</strong>에 &quot;이메일 초안 도우미&quot;를 입력합니다.</li>
 <li class="">**에이전트 설명 (선택)**에 &quot;상황을 알려 주면 고객사와 사내에 보낼 업무 메일 초안을 씁니다.&quot;를 입력합니다.</li>
-<li class=""><strong>확인</strong>을 누릅니다.</li>
+<li class=""><strong>확인</strong>을 누릅니다. 새 에이전트의 에이전트 편집 화면이 열립니다.</li>
 </ol>
+<p><strong>새 에이전트 만들기</strong> 창의 칸은 다음 규칙을 따릅니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>칸</th><th>입력 규칙</th></tr></thead><tbody><tr><td><strong>에이전트 이름</strong></td><td>반드시 넣어야 하며 최대 50자입니다. 내 에이전트 가운데 같은 이름이 있으면 &quot;같은 이름의 에이전트가 이미 있어요. 그래도 진행하시겠어요?&quot;가 보이지만, 그대로 만들 수도 있습니다.</td></tr><tr><td><strong>에이전트 설명 (선택)</strong></td><td>비워 둬도 됩니다. 최대 255자입니다.</td></tr><tr><td><strong>확인</strong></td><td>이름을 넣어야 눌립니다.</td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2단계-지침-적고-저장하기">2단계. 지침 적고 저장하기<a href="#2단계-지침-적고-저장하기" class="hash-link" aria-label="2단계. 지침 적고 저장하기에 대한 직접 링크" title="2단계. 지침 적고 저장하기에 대한 직접 링크" translate="no">​</a></h3>
 <p>에이전트 편집 화면 가운데의 <strong>지침</strong> 칸에 메일 작성 규칙을 적고, 화면 위쪽 헤더의 <strong>저장</strong>을 누릅니다. 지침은 헤더의 <strong>저장</strong>을 눌러야 대화와 <strong>테스트</strong> 탭에 쓰입니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기-1">따라 해 보기<a href="#따라-해-보기-1" class="hash-link" aria-label="따라 해 보기에 대한 직접 링크" title="따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
@@ -164,8 +187,9 @@
 </li>
 </ol>
 <blockquote>
-<p>팁: Fix 에이전트로 고친 내용이 마음에 들지 않으면 <strong>지침</strong> 칸에서 직접 고친 뒤 헤더의 <strong>저장</strong>을 누릅니다. 고친 대화를 새로 시작하려면 Fix 에이전트 탭 위쪽의 <strong>새 대화</strong>를 누릅니다.</p>
+<p>팁: Fix 에이전트로 고친 내용이 마음에 들지 않으면 <strong>지침</strong> 칸에서 직접 고친 뒤 헤더의 <strong>저장</strong>을 누릅니다. 고친 대화를 새로 시작하려면 Fix 에이전트 탭 위쪽의 <strong>새 대화</strong>를 누릅니다. Fix 에이전트가 되묻는 선택지를 띄우면 입력창에 &quot;먼저 위의 질문에 답변해 주세요&quot;가 보이고, 선택지에 답하거나 <strong>선택지 닫기</strong>를 누른 뒤 직접 답을 적어야 다음 요청을 보낼 수 있습니다.</p>
 </blockquote>
+<p><strong>이럴 때 쓰세요</strong>: 박지원 팀장이 고객사에 보내는 메일에는 회신 기한을 맺음말 앞에 한 번 더 적어 달라고 하면, 김그루 사원은 지침을 직접 고치지 않고 Fix 에이전트에 &quot;고객사 메일은 맺음말 앞에 회신 기한을 한 줄로 다시 적어 줘&quot;라고 요청합니다. 바뀐 문장을 <strong>지침</strong> 칸에서 읽어 보고 <strong>테스트</strong> 탭에서 일정 조율 메일을 한 번 더 받아 확인한 뒤, 헤더에 &quot;저장되지 않은 변경이 있습니다&quot;가 보이면 <strong>저장</strong>을 눌러 현재 버전에 기록합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="결과물-예시">결과물 예시<a href="#결과물-예시" class="hash-link" aria-label="결과물 예시에 대한 직접 링크" title="결과물 예시에 대한 직접 링크" translate="no">​</a></h2>
 <p>서명 규칙을 넣은 뒤 <strong>테스트</strong> 탭에서 새 메일을 요청해 결과를 확인합니다. 답변은 &quot;제목:&quot; 한 줄과 본문으로 되어 있고, 본문 끝에 빈 줄 다음 &quot;김그루 드림&quot;, &quot;브레인크루 AI혁신팀 사원&quot; 두 줄 서명이 붙어 있어야 합니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기-6">따라 해 보기<a href="#따라-해-보기-6" class="hash-link" aria-label="따라 해 보기에 대한 직접 링크" title="따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
