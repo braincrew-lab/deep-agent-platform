@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">지식으로 근거 있는 답변 받기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/rag-agent/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="지식으로 근거 있는 답변 받기 | Deep Platform"><meta data-rh="true" name="description" content="사내 규정처럼 근거가 중요한 질문에는 에이전트가 사내 문서를 찾아 읽고 답해야 합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 사내 규정 Q\&amp;A 도우미의 도구함에 사내 문서 검색 도구를 붙이고, 출장비 질문의 답이 실제로 어느 문서에서 나왔는지 확인하는 과정을 화면 순서대로 설명합니다."><meta data-rh="true" property="og:description" content="사내 규정처럼 근거가 중요한 질문에는 에이전트가 사내 문서를 찾아 읽고 답해야 합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 사내 규정 Q\&amp;A 도우미의 도구함에 사내 문서 검색 도구를 붙이고, 출장비 질문의 답이 실제로 어느 문서에서 나왔는지 확인하는 과정을 화면 순서대로 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/rag-agent/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/rag-agent/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/rag-agent/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"지식으로 근거 있는 답변 받기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/rag-agent"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.3bf43545.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.78a929bc.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -23,7 +23,7 @@
 <li class="">에이전트 편집 화면 <strong>파일</strong> 탭에 올린 자료 목록을 대화에서 확인합니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="사내-문서가-답변까지-오는-길">사내 문서가 답변까지 오는 길<a href="#사내-문서가-답변까지-오는-길" class="hash-link" aria-label="사내 문서가 답변까지 오는 길에 대한 직접 링크" title="사내 문서가 답변까지 오는 길에 대한 직접 링크" translate="no">​</a></h2>
-<p>Deep Agent Builder 안에는 문서를 올려 사내 지식을 만드는 화면이 없습니다. 문서는 Deep Connector의 컬렉션에 올리고, 에이전트는 Deep Connector가 제공하는 MCP 검색 도구로 그 컬렉션을 찾아 읽습니다. 순서는 다음과 같습니다.</p>
+<p>Deep Agent Builder 안에는 문서를 올려 사내 지식을 만드는 화면이 없습니다. 문서는 Deep Connector의 컬렉션에 올리고, 에이전트는 Deep Connector가 제공하는 MCP 검색 도구로 그 컬렉션을 찾아 읽습니다. 대화 중에 정리한 내용을 컬렉션에 문서로 남기려면 문서 저장 도구가 연결된 에이전트가 필요하고, 저장 전 확인을 쓰도록 설정된 환경에서는 저장 전에 확인 카드가 뜹니다. 이 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/knowledge-save/">지식 컬렉션에 저장하기</a>에서 설명합니다. 컬렉션의 문서를 찾아 답하는 순서는 다음과 같습니다.</p>
 
 
 
@@ -342,6 +342,7 @@
 <p><strong>이럴 때 쓰세요</strong>: 영업팀 동료가 메신저로 출장비 한도를 물어 오면, 김그루 사원은 사내 규정 Q&amp;A 도우미의 답을 그대로 옮기지 않고 답변 끝의 문서 근거 줄을 함께 붙여 보냅니다. 받는 사람이 규정 문서의 해당 조항을 직접 찾아볼 수 있어 같은 질문이 다시 오는 일이 줄어듭니다. 금액이 들어간 답은 보내기 전에 계산 표의 숫자를 출력 기록의 문서 원문과 한 번 대조합니다.</p>
 <p>질문에 따라 기록 줄이 여러 개 쌓이기도 합니다. 예를 들어 컬렉션을 둘러보는 deep_connector_kb__glob_paths, 컬렉션 목록을 보는 deep_connector_kb__list_collections가 검색 앞뒤에 나올 수 있고, 문서를 통째로 읽으면 deep_connector_kb__read_document 줄이 생깁니다. 이름 앞부분 deep_connector_kb는 도구 이름이고, 뒷부분이 실제로 부른 하위 도구입니다.</p>
 <p><strong>출력</strong> 줄을 펼치면 영문 항목 이름과 검색 설정, 문서 내려받기 주소 같은 시스템 정보가 함께 보입니다. 화면을 공유하거나 캡처해 보고서에 붙일 때는 <strong>출력</strong>을 접어 둡니다. 도구 실행 기록이 하나도 없다면 문서를 검색하지 않고 답한 것이므로 지침의 1)번 원칙을 다시 확인하세요.</p>
+<p><strong>지식함</strong>에 지식을 연결한 에이전트가 그 지식을 근거로 답하면, 답변 아래 <strong>복사</strong> 왼쪽에 &quot;출처 확인 중&quot;이 잠시 보였다가 <strong>출처 N개</strong>로 바뀝니다. 누르면 근거가 된 문서 조각이 쪽 정보와 함께 카드로 나오고, 원문 링크가 있는 출처는 원문을 열 수 있습니다. 이 출처 목록은 <strong>지식함</strong>으로 연결한 지식에서만 만들어집니다. 이 페이지처럼 <strong>도구함</strong>의 MCP 검색 도구로 문서를 찾은 답변에는 출처 목록이 붙지 않으므로, 위의 도구 실행 기록과 답변의 근거 표기로 확인합니다. 출처 목록 읽는 법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/threads/">대화 화면과 채팅 목록</a>에 있습니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기-1">따라 해 보기<a href="#따라-해-보기-1" class="hash-link" aria-label="따라 해 보기에 대한 직접 링크" title="따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
 <p>김그루 사원이 서울 출장 전에 받을 수 있는 금액을 확인하는 순서입니다.</p>
 <ol>
@@ -438,7 +439,7 @@
 </ol>
 <p>같은 질문을 다시 보내도 도구를 쓰는 순서나 횟수, 답변 문구는 매번 조금씩 달라질 수 있습니다. 원칙을 넣은 뒤에는 문서에 있는 질문과 없는 질문을 섞어 몇 번 보내 보세요.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="에이전트에-올린-파일-목록-확인하기">에이전트에 올린 파일 목록 확인하기<a href="#에이전트에-올린-파일-목록-확인하기" class="hash-link" aria-label="에이전트에 올린 파일 목록 확인하기에 대한 직접 링크" title="에이전트에 올린 파일 목록 확인하기에 대한 직접 링크" translate="no">​</a></h2>
-<p>사내 문서 검색 도구와 별개로, 에이전트 편집 화면 <strong>파일</strong> 탭에 올린 자료는 그 에이전트에만 붙는 자료입니다. <strong>파일</strong> 탭에는 .pdf, .jpg, .jpeg, .png, .gif, .webp, .md, .txt, .xlsx, .xls, .xlsb, .xlsm, .csv, .docx, .pptx, .hwp, .hwpx 파일을 올릴 수 있습니다. 올린 파일 목록은 대화에서 기본 커맨드로 확인합니다.</p>
+<p>사내 문서 검색 도구와 별개로, 에이전트 편집 화면 <strong>파일</strong> 탭에 올린 자료는 그 에이전트에만 붙는 자료입니다. <strong>파일</strong> 탭에는 채팅 첨부와 같은 .pdf, .jpg, .jpeg, .png, .gif, .webp, .md, .markdown, .txt, .xlsx, .xls, .xlsb, .xlsm, .csv, .docx, .pptx, .ppt, .hwp, .hwpx, .html, .htm 파일을 올릴 수 있습니다. 화면의 지원 형식 안내에는 이 가운데 일부만 적혀 있습니다. 올리기 전에 업로드 영역 위에서 문서 처리 방식을 고릅니다. 처음 값인 <strong>빠른 모드</strong>는 텍스트와 표를 빠르게 뽑고, <strong>고급 모드</strong>는 스캔본처럼 이미지 속 글자까지 읽지만 훨씬 느립니다. 올린 파일 목록은 대화에서 기본 커맨드로 확인합니다.</p>
 <p>일반 대화 화면 입력란에 &quot;/&quot;를 입력하면 커맨드 목록이 열리고, <strong>기본 커맨드</strong> 묶음에 /list_agent_files가 보입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="파일 목록을 확인하는 기본 커맨드"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/rag-agent-list-files-b6fad64be661fb7cbe2092eb92f33d74.png" target="_blank" rel="noopener"><img width="1840" height="716" src="/deep-agent-platform/assets/images/rag-agent-list-files-b6fad64be661fb7cbe2092eb92f33d74.png" alt="대화 입력란에 슬래시를 입력해 연 커맨드 목록에서 입력한 슬래시, 기본 커맨드 제목, list_agent_files 행에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">파일 목록을 확인하는 기본 커맨드</span></span></p>
 
