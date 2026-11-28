@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 관리자: 시스템 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 관리자: 시스템 | Deep Platform"><meta data-rh="true" name="description" content="관리자 사이드바 시스템 묶음은 Deep Connector 전체에 걸리는 운영 화면입니다. 저장공간, 감사 로그, 브랜드 설정, 시스템 설정 네 메뉴가 있습니다. 이 페이지는 AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 각 화면에서 무엇을 확인하고 바꾸는지 설명합니다."><meta data-rh="true" property="og:description" content="관리자 사이드바 시스템 묶음은 Deep Connector 전체에 걸리는 운영 화면입니다. 저장공간, 감사 로그, 브랜드 설정, 시스템 설정 네 메뉴가 있습니다. 이 페이지는 AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 각 화면에서 무엇을 확인하고 바꾸는지 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"관리자: 시스템","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.586db952.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.41111e74.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -18,7 +18,7 @@
 <li class="">팀스페이스와 사용자별 저장 용량을 확인합니다.</li>
 <li class="">누가 언제 무엇을 했는지 감사 로그에서 찾습니다.</li>
 <li class="">제품명, 회사명, 색상 같은 화면 브랜드를 바꿉니다.</li>
-<li class="">로그인 없이 원본을 여는 문서 링크의 유효시간, 청크 메타데이터 기본값, 전역 검색 필터를 정합니다.</li>
+<li class="">로그인 없이 원본을 여는 문서 링크의 유효시간, 청크 메타데이터 기본값, 전역 검색 필터, 에이전트 검색 도구의 기본 검색 방식을 정합니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="시스템-메뉴-구성">시스템 메뉴 구성<a href="#시스템-메뉴-구성" class="hash-link" aria-label="시스템 메뉴 구성에 대한 직접 링크" title="시스템 메뉴 구성에 대한 직접 링크" translate="no">​</a></h2>
 <p><span class="manual-shot" role="figure" aria-label="시스템 묶음"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/admin-system-menu-2b130845f147c63202f86e83767625a3.png" target="_blank" rel="noopener"><img width="1872" height="1620" src="/deep-agent-platform/assets/images/admin-system-menu-2b130845f147c63202f86e83767625a3.png" alt="저장공간·감사 로그, 브랜드 설정·시스템 설정에 번호를 붙인 관리자 사이드바의 시스템 묶음" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">시스템 묶음</span></span></p>
@@ -149,7 +149,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>초안 초기화</strong>·<strong>초안 저장</strong>·<strong>게시</strong></td><td>초안을 지우고 빌드 기본 브랜드로 되돌리기, 초안만 저장하기, 저장한 초안을 모든 사용자에게 적용하기입니다. 제목 옆 배지가 <strong>게시됨</strong>, <strong>초안 저장됨</strong>, <strong>저장되지 않음</strong> 중 하나로 상태를 보여 줍니다.</td><td>바꾼 브랜드를 검토 후 한 번에 적용할 때</td></tr><tr><td>2</td><td>브랜드 정보</td><td><strong>제품명</strong>, <strong>회사명</strong>(각 100자까지), <strong>서비스 설명</strong>(500자까지)입니다. 셋 다 비울 수 없습니다. 로그인 화면과 사이드바 로고 옆에 보입니다.</td><td>사내 서비스 이름으로 바꿀 때</td></tr><tr><td>3</td><td>실시간 미리보기</td><td>저장하기 전에 바꾼 모습을 밝은 화면·어두운 화면, 데스크톱·모바일로 미리 봅니다.</td><td>색상 대비가 괜찮은지 볼 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>초안 초기화</strong>·<strong>초안 저장</strong>·<strong>게시</strong></td><td>초안을 지우고 빌드 기본 브랜드로 되돌리기, 초안만 저장하기, 저장한 초안을 모든 사용자에게 적용하기입니다. 제목 옆 배지가 <strong>게시됨</strong>, <strong>초안 저장됨</strong>, <strong>저장되지 않음</strong> 중 하나로 상태를 보여 줍니다.</td><td>바꾼 브랜드를 검토 후 한 번에 적용할 때</td></tr><tr><td>2</td><td>브랜드 정보</td><td><strong>제품명</strong>, <strong>회사명</strong>, <strong>서비스 설명</strong>입니다. 로그인 화면과 사이드바 로고 옆에 보입니다. 칸을 비우면 &quot;비워 두면 고객사 기본값을 사용합니다.&quot;가, 제품명·회사명이 100자를 넘으면 &quot;100자를 넘으면 화면에서 잘릴 수 있습니다.&quot;가, 서비스 설명이 500자를 넘으면 &quot;500자를 넘으면 화면에서 잘릴 수 있습니다.&quot;가 경고로 나오지만 저장과 게시는 막지 않습니다. 비운 칸은 빌드 기본값을 씁니다.</td><td>사내 서비스 이름으로 바꿀 때</td></tr><tr><td>3</td><td>실시간 미리보기</td><td>저장하기 전에 바꾼 모습을 밝은 화면·어두운 화면, 데스크톱·모바일로 미리 봅니다.</td><td>색상 대비가 괜찮은지 볼 때</td></tr></tbody></table>
 
 
 
@@ -179,12 +179,12 @@
 
 
 
-<table><thead><tr><th>설정 묶음</th><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>브랜드 정보</td><td>제품명, 회사명, 서비스 설명</td><td>화면에 표시할 이름과 소개 문구</td><td>빌드 기본값</td></tr><tr><td>브랜드 에셋</td><td>기본 로고, 다크 모드 로고, 파비콘</td><td>PNG 또는 SVG, 2 MiB까지. 로고는 가로형, 파비콘은 정사각형을 권장합니다.</td><td>빌드 기본값 사용</td></tr><tr><td>색상과 모서리</td><td>primary, primary-foreground, background, card, foreground, muted-foreground, border, accent, 모서리 반경</td><td>버튼, 배경, 카드, 글자, 테두리 색과 모서리 둥글기. 색은 #RRGGBB 형식이고, 글자와 배경 조합은 명암비 4.5:1 이상이어야 합니다. 모서리 반경은 0rem에서 1rem 사이입니다.</td><td>빌드 기본값</td></tr></tbody></table>
+<table><thead><tr><th>설정 묶음</th><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>브랜드 정보</td><td>제품명, 회사명, 서비스 설명</td><td>화면에 표시할 이름과 소개 문구</td><td>빌드 기본값</td></tr><tr><td>브랜드 에셋</td><td>기본 로고, 다크 모드 로고, 파비콘</td><td>PNG 또는 SVG, 2 MiB까지. 로고는 가로형, 파비콘은 정사각형을 권장합니다.</td><td>빌드 기본값 사용</td></tr><tr><td>색상과 모서리</td><td>primary, primary-foreground, background, card, foreground, muted-foreground, border, accent, 모서리 반경</td><td>버튼, 배경, 카드, 글자, 테두리 색과 모서리 둥글기. 색은 #RRGGBB 형식이어야 하고, 모서리 반경은 0rem에서 1rem 사이여야 저장됩니다. 글자와 배경 조합은 명암비 4.5:1 이상을 권장하며, 낮으면 &quot;명암비가 WCAG 권장값 4.5:1보다 낮습니다. 저장과 게시는 할 수 있습니다.&quot; 경고만 나옵니다.</td><td>빌드 기본값</td></tr></tbody></table>
 <p><strong>게시</strong>는 바꾼 내용을 <strong>초안 저장</strong>한 뒤에 누를 수 있습니다. 누르면 &quot;브랜드 초안을 게시할까요?&quot; 창에 항목별로 현재 게시됨과 게시 후 값이 나란히 보이고, 확인하면 모든 사용자에게 즉시 적용됩니다.</p>
 <p>이 시연 환경은 에셋 저장소가 꺼져 있어 로고 업로드 대신 &quot;에셋 저장소가 비활성화되어 이미지 업로드를 사용할 수 없습니다. 텍스트와 테마는 계속 편집할 수 있습니다.&quot;가 보입니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 브레인크루가 사내 서비스 이름을 &quot;브레인크루 지식창고&quot;로 정했다면, 제품명을 바꾸고 미리보기로 확인한 뒤 <strong>초안 저장</strong>, 팀장 검토 후 <strong>게시</strong>를 누릅니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="시스템-설정">시스템 설정<a href="#시스템-설정" class="hash-link" aria-label="시스템 설정에 대한 직접 링크" title="시스템 설정에 대한 직접 링크" translate="no">​</a></h2>
-<p><strong>시스템</strong> &gt; <strong>시스템 설정</strong>은 문서 처리 단계와 무관한 배포 전체 설정입니다. <strong>문서 링크</strong>, <strong>청크 메타데이터</strong>, <strong>검색</strong> 세 묶음이 있고, 묶음마다 <strong>저장</strong> 버튼이 따로 있습니다.</p>
+<p><strong>시스템</strong> &gt; <strong>시스템 설정</strong>은 문서 처리 단계와 무관한 배포 전체 설정입니다. 화면에는 <strong>문서 링크</strong>, <strong>search_documents 도구</strong>, <strong>청크 메타데이터</strong>, <strong>검색</strong> 네 묶음이 차례로 놓이고, 묶음마다 <strong>저장</strong> 버튼이 따로 있습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="시스템 설정"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/admin-system-settings-78d7749c8903fe3cc304d6ec56ca547d.png" target="_blank" rel="noopener"><img width="2079" height="1508" src="/deep-agent-platform/assets/images/admin-system-settings-78d7749c8903fe3cc304d6ec56ca547d.png" alt="링크 유효시간 입력칸, 자세히 버튼, 저장 버튼에 번호를 붙인 시스템 설정 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">시스템 설정</span></span></p>
 
 
@@ -265,10 +265,37 @@
 <table><thead><tr><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>문서 메타데이터 포함</td><td>켜면 문서 메타데이터를 청크 메타데이터에 싣습니다. 컬렉션과 업로드에서 따로 정하지 않았을 때 쓰는 기본값이며, 바꾼 값은 이후에 적재하거나 수정하는 문서부터 적용됩니다.</td><td>꺼짐</td></tr><tr><td>기존 문서에 반영</td><td>모든 컬렉션의 문서에 문서 메타데이터를 청크 메타데이터로 반영하는 작업을 시작합니다. 저장된 설정으로 동작하고, 설정이 켜진 문서만 반영됩니다. 청크에 반영한 값은 되돌릴 수 없습니다.</td><td>–</td></tr><tr><td>전역 검색 필터</td><td>모든 청크 검색 결과에 함께 적용하는 메타데이터 필터입니다. 검색 요청에 필터가 있으면 둘 다 만족하는 결과만 남깁니다. 문서 목록, 청크 목록, 본문 찾기, 청크 읽기에는 적용하지 않습니다. 칸을 비우고 저장하면 기본 필터로 돌아가고, 내용이 없는 JSON 객체(여는 중괄호와 닫는 중괄호만)를 저장하면 필터를 쓰지 않습니다.</td><td>개인정보가 검출된 청크를 검색에서 빼는 필터(배포 설정으로 다른 값을 정했으면 그 값)</td></tr></tbody></table>
 <p>전역 검색 필터 칸에 형식이 맞지 않는 값을 적으면 &quot;JSON 객체를 입력하세요.&quot;가 나오고 저장할 수 없습니다. 칸 아래에는 &quot;적용에 시간이 걸릴 수 있습니다.&quot;가 보입니다. 저장한 값이 있으면 칸 아래에 저장값을 쓰는 중이라는 안내와 함께 <strong>기본값으로 되돌리기</strong>가 보이며, 이것을 누르고 저장해도 칸을 비우고 저장한 것과 같이 기본 필터로 돌아갑니다. <strong>기존 문서에 반영</strong> 행의 <strong>반영</strong> 버튼은 그 묶음에 저장하지 않은 변경이 있으면 누를 수 없고, 배치 처리를 쓰지 않는 배포에서는 보이지 않습니다. 진행 상황은 <strong>적재 현황</strong>의 <strong>배치</strong> 탭에서 봅니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 강혁신 팀장은 개인정보가 검출된 청크가 에이전트 답변 근거로 나오지 않도록 기본 필터를 그대로 둡니다. 시연용으로 잠시 모든 청크를 검색하게 하려면 내용이 없는 JSON 객체를 저장하고, 시연이 끝나면 칸을 비우고 저장해 기본 필터로 되돌립니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="search_documents-도구">search_documents 도구<a href="#search_documents-도구" class="hash-link" aria-label="search_documents 도구에 대한 직접 링크" title="search_documents 도구에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>search_documents 도구</strong> 묶음은 에이전트와 외부 AI 도구가 쓰는 검색 도구 search_documents에만 걸리는 설정입니다. 검색 화면이나 컬렉션별 검색에는 적용되지 않습니다. 저장하면 최대 30초 안에 적용됩니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>뜻</th><th>기본값</th><th>범위</th></tr></thead><tbody><tr><td>키워드 검색 후보 청크 수</td><td>키워드·하이브리드 검색에서 순위를 매길 후보 청크 수입니다. 줄이면 검색 서버 부하가 줄지만 키워드 검색 품질이 떨어집니다. 일부 벡터 저장소 종류의 컬렉션에만 적용됩니다.</td><td>저장값이 없으면 배포 설정 값(기본 1,000)</td><td>1~10000</td></tr><tr><td>기본 검색 방식</td><td>도구 요청에 검색 방식이 없을 때 쓰는 방식입니다. <strong>컬렉션 검색 설정</strong>, semantic, keyword, hybrid 중에서 고르고, 요청에 검색 방식이 있으면 요청 값을 씁니다.</td><td>컬렉션 검색 설정</td><td>컬렉션 검색 설정, semantic, keyword, hybrid</td></tr></tbody></table>
+<p><strong>이럴 때 쓰세요</strong>: 에이전트가 검색 방식을 정하지 않고 search_documents를 불러 정확한 용어가 잘 안 잡힌다면, 강혁신 팀장은 기본 검색 방식을 hybrid로 바꿔 저장하고 30초 뒤 MCP 도구 테스트에서 검색 방식을 비운 채 다시 실행해 봅니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/admin-users/">관리자: 사용자와 팀스페이스</a> — 저장 용량 한도를 바꾸는 곳</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a> — 업로드 차단, 처리 실패 문의를 받았을 때</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/admin-search-ai/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">관리자: 검색과 AI</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/workflows/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">반복 업무</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#시스템-메뉴-구성" class="table-of-contents__link toc-highlight">시스템 메뉴 구성</a></li><li><a href="#저장공간" class="table-of-contents__link toc-highlight">저장공간</a></li><li><a href="#감사-로그" class="table-of-contents__link toc-highlight">감사 로그</a></li><li><a href="#브랜드-설정" class="table-of-contents__link toc-highlight">브랜드 설정</a></li><li><a href="#시스템-설정" class="table-of-contents__link toc-highlight">시스템 설정</a><ul><li><a href="#청크-메타데이터와-전역-검색-필터" class="table-of-contents__link toc-highlight">청크 메타데이터와 전역 검색 필터</a></li></ul></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/admin-search-ai/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">관리자: 검색과 AI</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/workflows/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">반복 업무</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#시스템-메뉴-구성" class="table-of-contents__link toc-highlight">시스템 메뉴 구성</a></li><li><a href="#저장공간" class="table-of-contents__link toc-highlight">저장공간</a></li><li><a href="#감사-로그" class="table-of-contents__link toc-highlight">감사 로그</a></li><li><a href="#브랜드-설정" class="table-of-contents__link toc-highlight">브랜드 설정</a></li><li><a href="#시스템-설정" class="table-of-contents__link toc-highlight">시스템 설정</a><ul><li><a href="#청크-메타데이터와-전역-검색-필터" class="table-of-contents__link toc-highlight">청크 메타데이터와 전역 검색 필터</a></li><li><a href="#search_documents-도구" class="table-of-contents__link toc-highlight">search_documents 도구</a></li></ul></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
