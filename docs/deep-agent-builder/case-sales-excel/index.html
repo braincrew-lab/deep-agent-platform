@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: 엑셀 판매 데이터 분석 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-sales-excel/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: 엑셀 판매 데이터 분석 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 김그루 사원이 판매 데이터 분석가에게 브레인크루의 2026년 판매 실적 엑셀 파일을 맡겨 지역별 목표 대비 달성률, 제품별 월별 매출 추이 차트를 받고, 결과를 엑셀 파일로 내려받는 과정을 따라 합니다. 에이전트가 낸 숫자를 맞춰 볼 수 있도록 예시 파일로 직접 계산한 기준값과, 이 사례에서 에이전트가 실제로 보여 준 값을 함께 적었습니다."><meta data-rh="true" property="og:description" content="이 페이지는 김그루 사원이 판매 데이터 분석가에게 브레인크루의 2026년 판매 실적 엑셀 파일을 맡겨 지역별 목표 대비 달성률, 제품별 월별 매출 추이 차트를 받고, 결과를 엑셀 파일로 내려받는 과정을 따라 합니다. 에이전트가 낸 숫자를 맞춰 볼 수 있도록 예시 파일로 직접 계산한 기준값과, 이 사례에서 에이전트가 실제로 보여 준 값을 함께 적었습니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-sales-excel/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-sales-excel/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-sales-excel/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 엑셀 판매 데이터 분석","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-sales-excel"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.76905c56.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.2c2de4c0.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -139,7 +139,7 @@
 </ul>
 </li>
 <li class="">
-<p>빌더가 단계마다 추천을 보여 주면 <strong>승인</strong> 또는 <strong>수정 요청</strong>을 누릅니다. 이 사례에서는 도구 추천 없음, 동작 방식으로 <strong>도구 재시도</strong>(일시적 오류가 나면 자동으로 다시 시도), 스킬 추천 없음, 함께 일할 도우미 에이전트로 설문 결과 분석가가 추천되어 모두 승인했습니다. 도우미 에이전트가 필요 없으면 그 단계에서 <strong>수정 요청</strong>으로 빼 달라고 합니다.</p>
+<p>빌더가 단계마다 추천을 보여 주면 <strong>승인</strong> 또는 <strong>수정 요청</strong>을 누릅니다. 이 사례에서는 도구 추천 없음, 동작 방식으로 <strong>도구 재시도</strong>(일시적 오류가 나면 자동으로 다시 시도), 스킬 추천 없음, 함께 일할 도우미 에이전트로 설문 결과 분석가가 추천되어 모두 승인했습니다. 추천이 없는 단계에는 &quot;추천할 도구가 없어요&quot;나 &quot;추천할 스킬이 없어요&quot; 같은 안내 카드가 나오고, <strong>승인</strong>을 누르면 그것 없이 다음 단계로 넘어갑니다. 도구는 나중에 에이전트 설정에서 더할 수 있습니다. 도우미 에이전트가 필요 없으면 그 단계에서 <strong>수정 요청</strong>으로 빼 달라고 합니다.</p>
 </li>
 <li class="">
 <p>&quot;에이전트가 완성됐어요!&quot;가 나오면 <strong>바로 이용하기</strong>를 누릅니다. 사이드바 <strong>내 에이전트</strong>에 <strong>판매 데이터 분석가</strong>가 생기고, 그 에이전트의 대화 화면이 열립니다.</p>
@@ -523,7 +523,7 @@
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-팁">응용 팁<a href="#응용-팁" class="hash-link" aria-label="응용 팁에 대한 직접 링크" title="응용 팁에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
-<li class="">매달 같은 분석을 반복한다면 1단계 프롬프트를 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/commands-reuse/">커맨드와 재사용</a>의 커맨드로 저장합니다. 커맨드는 고르는 즉시 프롬프트만 보내고 입력창에 붙어 있는 파일은 보내지 않으므로, 새 달 파일을 첨부해 &quot;이번 달 판매실적 파일입니다.&quot;처럼 짧은 문장과 함께 먼저 보내고, 답이 온 뒤에 입력창에 / 를 입력해 커맨드를 고릅니다.</li>
+<li class="">매달 같은 분석을 반복한다면 1단계 프롬프트를 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/commands-reuse/">커맨드와 재사용</a>의 커맨드로 저장합니다. 새 달 파일을 입력란에 붙이고 / 를 입력해 커맨드를 고르면, 붙여 둔 파일과 저장한 프롬프트가 한 메시지로 함께 전송됩니다. 이미 주고받은 대화라면 파일 목록의 <strong>업로드 중...</strong> 표시가 사라진 뒤 고릅니다.</li>
 <li class="">담당팀별로 보고 싶다면 이어서 묻습니다. 예: &quot;담당팀별 누적 매출과 목표 달성률도 같은 표로 정리해 주세요.&quot; 예시 파일에서 서울과 경기는 영업1팀, 부산과 대구는 영업2팀, 광주는 영업3팀입니다.</li>
 <li class="">분석한 숫자로 보고용 슬라이드가 필요하면 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/case-ppt-generation/">사례: PPT 생성 에이전트</a>의 제안서 PPT 작성기에 결과 표를 붙여 넣어 요청합니다.</li>
 <li class="">파일이 50MB를 넘어 올라가지 않으면 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/file-policy/">파일 첨부 정책과 가드레일</a>의 크기 한도와 줄이는 방법을 봅니다.</li>

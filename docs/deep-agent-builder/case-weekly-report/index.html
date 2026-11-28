@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: 주간 업무 보고서 작성 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: 주간 업무 보고서 작성 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 김그루 사원이 한 주 동안 적어 둔 업무 메모를 주간 업무 보고서 도우미에 올려, &quot;제목, 이번 주 핵심 성과 3줄, 업무별 진행 표, 이슈와 조치, 다음 주 계획, 확인 필요&quot; 양식의 주간 보고서로 받는 과정을 따라 합니다. 매주 같은 요청을 짧게 보내는 커맨드와, 매주 금요일 오후에 보고서 초안을 자동으로 만드는 스케줄까지 설정합니다."><meta data-rh="true" property="og:description" content="이 페이지는 김그루 사원이 한 주 동안 적어 둔 업무 메모를 주간 업무 보고서 도우미에 올려, &quot;제목, 이번 주 핵심 성과 3줄, 업무별 진행 표, 이슈와 조치, 다음 주 계획, 확인 필요&quot; 양식의 주간 보고서로 받는 과정을 따라 합니다. 매주 같은 요청을 짧게 보내는 커맨드와, 매주 금요일 오후에 보고서 초안을 자동으로 만드는 스케줄까지 설정합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 주간 업무 보고서 작성","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.76905c56.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.2c2de4c0.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -248,7 +248,8 @@
 </li>
 </ol>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="3단계-대화에서-커맨드-쓰기">3단계. 대화에서 커맨드 쓰기<a href="#3단계-대화에서-커맨드-쓰기" class="hash-link" aria-label="3단계. 대화에서 커맨드 쓰기에 대한 직접 링크" title="3단계. 대화에서 커맨드 쓰기에 대한 직접 링크" translate="no">​</a></h3>
-<p>커맨드는 고르는 즉시 저장한 프롬프트만 보내고, 입력창에 붙어 있는 파일은 함께 보내지 않습니다. 그래서 이번 주 업무 메모를 &quot;이번 주 업무 메모입니다.&quot;처럼 짧은 문장과 함께 먼저 보내고, 답이 온 뒤에 입력창에 / 를 입력해 저장한 커맨드를 고릅니다. 고르면 저장한 프롬프트가 바로 전송되고, 에이전트는 앞서 이 대화에 올린 메모로 보고서를 씁니다.</p>
+<p>입력란에 이번 주 업무 메모를 붙여 둔 채 / 를 입력해 저장한 커맨드를 고르면, 메모 파일과 커맨드의 프롬프트가 한 메시지로 함께 전송됩니다. 메모를 따로 먼저 보낼 필요가 없습니다. 파일을 직접 보낼 때처럼 파일 처리가 끝난 뒤 전송되고, 처리에 실패한 파일이 있으면 전송되지 않습니다. 새 대화에서는 파일이 전송할 때 올라가므로 붙인 뒤 바로 커맨드를 골라도 됩니다. 이미 주고받은 대화에서는 파일을 붙이는 즉시 올라가기 시작하고, 그동안 붙인 파일 목록에 **업로드 중...**이 한 줄로 보입니다. 이 표시가 있는 동안에는 커맨드를 골라도 보내지지 않으니, 표시가 사라진 뒤 / 를 입력합니다.</p>
+<p>아래 그림은 메모를 짧은 문장과 함께 먼저 보낸 뒤 커맨드를 부른 예입니다. 이렇게 나눠 보내도 에이전트는 앞서 이 대화에 올린 메모로 보고서를 씁니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="입력창에서 커맨드 고르기"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/case-weekly-report-command-use-df8703b76e00647f87f8d1b5994a63bc.png" target="_blank" rel="noopener"><img width="1660" height="1508" src="/deep-agent-platform/assets/images/case-weekly-report-command-use-df8703b76e00647f87f8d1b5994a63bc.png" alt="대화 입력창에 / 를 입력해 커맨드 목록에서 weekly_report를 고르는 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">입력창에서 커맨드 고르기</span></span></p>
 
 
@@ -279,13 +280,13 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>첨부 파일</td><td>앞서 짧은 문장과 함께 보낸 이번 주 업무 메모 파일입니다. 커맨드는 입력창에 붙어 있는 파일을 보내지 않으므로, 커맨드를 고르기 전에 파일을 먼저 보내 둡니다.</td><td>커맨드가 읽을 메모를 대화에 올려 둘 때</td></tr><tr><td>2</td><td>커맨드 목록</td><td>입력창에 / 를 입력하면 열립니다. 위쪽 <strong>기본 커맨드</strong>와 아래쪽 <strong>커스텀 커맨드</strong>가 나뉘어 나옵니다.</td><td>저장한 커맨드를 찾을 때</td></tr><tr><td>3</td><td>/weekly_report</td><td>내가 만든 커맨드와 설명 &quot;주간보고&quot;입니다. 누르면 저장한 프롬프트가 바로 전송됩니다.</td><td>매주 같은 요청을 한 번에 보낼 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>첨부 파일</td><td>이번 주 업무 메모 파일입니다. 그림은 먼저 보낸 메시지에 붙은 모습이고, 입력란에 붙여 둔 채 커맨드를 고르면 커맨드의 프롬프트와 같은 메시지에 붙어 올라갑니다.</td><td>커맨드가 읽을 메모를 함께 보낼 때</td></tr><tr><td>2</td><td>커맨드 목록</td><td>입력창에 / 를 입력하면 열립니다. 위쪽 <strong>기본 커맨드</strong>와 아래쪽 <strong>커스텀 커맨드</strong>가 나뉘어 나옵니다.</td><td>저장한 커맨드를 찾을 때</td></tr><tr><td>3</td><td>/weekly_report</td><td>내가 만든 커맨드와 설명 &quot;주간보고&quot;입니다. 누르면 저장한 프롬프트가 바로 전송됩니다.</td><td>매주 같은 요청을 한 번에 보낼 때</td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기-3">따라 해 보기<a href="#따라-해-보기-3" class="hash-link" aria-label="따라 해 보기에 대한 직접 링크" title="따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
 <ol>
 <li class=""><strong>주간 업무 보고서 도우미</strong>와 새 대화를 엽니다.</li>
-<li class="">입력란 아래 오른쪽의 <strong>파일 업로드</strong>로 이번 주 업무 메모를 첨부하고, 입력창에 &quot;이번 주 업무 메모입니다.&quot;라고 적어 <strong>전송</strong>을 누릅니다.</li>
-<li class="">에이전트의 답이 끝나면 입력창에 / 를 입력합니다. 에이전트가 확인 질문을 띄웠다면 먼저 답하고, 그 답변이 끝난 뒤에 / 를 입력합니다.</li>
-<li class="">목록에서 <strong>weekly_report</strong>를 누릅니다. 저장한 프롬프트가 바로 전송됩니다.</li>
+<li class="">입력란 아래 오른쪽의 <strong>파일 업로드</strong>로 이번 주 업무 메모를 붙입니다. 새 대화이므로 파일은 전송할 때 올라갑니다.</li>
+<li class="">입력창에 / 를 입력합니다. 에이전트가 확인 질문을 띄워 답을 기다리는 중이거나 답변을 쓰는 중에는 커맨드를 골라도 전송되지 않으니, 먼저 답하거나 답변이 끝난 뒤에 / 를 입력합니다.</li>
+<li class="">목록에서 <strong>weekly_report</strong>를 누릅니다. 메모 파일과 저장한 프롬프트가 한 메시지로 바로 전송됩니다.</li>
 </ol>
 <blockquote>
 <p>팁: 커맨드는 모든 에이전트의 입력창에서 쓸 수 있습니다. 다른 에이전트에서 실수로 고르지 않도록 이름을 업무와 연결되게 짓습니다.</p>
@@ -384,7 +385,7 @@
 </blockquote>
 </li>
 <li class="">
-<p>&quot;스케줄이 생성되었습니다&quot; 알림이 뜨고 목록의 <strong>다음 실행</strong>에 이번 주 금요일 오후 5시(예: 11/13/2026, 5:00:00 PM)가 보이는지 확인합니다.</p>
+<p>&quot;스케줄이 생성되었습니다&quot; 알림이 뜨고 목록의 <strong>다음 실행</strong>에 이번 주 금요일 오후 5시(예: 11/13/2026, 5:00:00 PM)가 보이는지 확인합니다. 스케줄 목록 위 안내 문구 &quot;에이전트 자동 실행 스케줄을 관리합니다&quot; 옆의 개수 표시도 확인합니다. 이 에이전트의 첫 스케줄이면 &quot;활성 1 / 총 1&quot;이 보이고, 스케줄을 끄면 앞의 숫자가 줄어듭니다.</p>
 </li>
 </ol>
 <blockquote>
