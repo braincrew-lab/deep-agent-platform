@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">세부 설정과 메모리 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="세부 설정과 메모리 | Deep Platform"><meta data-rh="true" name="description" content="에이전트 하나하나의 실행 방식은 에이전트 편집 화면의 설정 탭에서, 모든 대화에 걸쳐 나를 기억하는 방식은 에셋 화면의 메모리 탭에서, 화면 모양과 언어는 환경설정에서 정합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 주간 업무 보고서 도우미의 실행 설정을 다듬고, 메모리에 보고서 작성 선호를 남기고, 화면을 자기에게 맞게 바꾸는 과정을 설명합니다."><meta data-rh="true" property="og:description" content="에이전트 하나하나의 실행 방식은 에이전트 편집 화면의 설정 탭에서, 모든 대화에 걸쳐 나를 기억하는 방식은 에셋 화면의 메모리 탭에서, 화면 모양과 언어는 환경설정에서 정합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 주간 업무 보고서 도우미의 실행 설정을 다듬고, 메모리에 보고서 작성 선호를 남기고, 화면을 자기에게 맞게 바꾸는 과정을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"세부 설정과 메모리","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.4a13e629.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.f11dad99.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -216,7 +216,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>메모리</strong> 스위치</td><td>&quot;대화 전반의 어투, 언어, 선호도를 자동으로 기억합니다&quot; 기능을 켜고 끕니다. 처음에는 꺼져 있습니다.</td><td>대화마다 같은 선호를 반복해 말하기 싫을 때</td></tr><tr><td>2</td><td><strong>추출 모델</strong></td><td>대화에서 기억할 내용을 뽑아낼 모델을 고릅니다.</td><td>메모리를 처음 켤 때</td></tr><tr><td>3</td><td><strong>메모리 내용</strong></td><td>지금 기억된 내용입니다. 비어 있으면 &quot;아직 메모리 내용이 없습니다&quot;가 보입니다.</td><td>무엇이 기억됐는지 확인할 때</td></tr><tr><td>4</td><td><strong>수정</strong></td><td><strong>메모리 편집</strong> 창을 엽니다.</td><td>기억된 내용을 고치거나 덧붙일 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>메모리</strong> 스위치</td><td>&quot;대화 전반의 어투, 언어, 선호도를 자동으로 기억합니다&quot; 기능을 켜고 끕니다. 한 번도 바꾸지 않았다면 내 워크스페이스에 정해 둔 기본값을 따르며, 워크스페이스가 정해 두지 않았으면 꺼져 있습니다.</td><td>대화마다 같은 선호를 반복해 말하기 싫을 때</td></tr><tr><td>2</td><td><strong>추출 모델</strong></td><td>대화에서 기억할 내용을 뽑아낼 모델을 고릅니다. 워크스페이스에 기본 추출 모델이 정해져 있으면 그 모델이 미리 골라져 있습니다.</td><td>메모리를 처음 켤 때</td></tr><tr><td>3</td><td><strong>메모리 내용</strong></td><td>지금 기억된 내용입니다. 비어 있으면 &quot;아직 메모리 내용이 없습니다&quot;가 보입니다.</td><td>무엇이 기억됐는지 확인할 때</td></tr><tr><td>4</td><td><strong>수정</strong></td><td><strong>메모리 편집</strong> 창을 엽니다.</td><td>기억된 내용을 고치거나 덧붙일 때</td></tr></tbody></table>
 <p><strong>이럴 때 쓰세요</strong>: 김그루 사원은 이메일 초안 도우미, 회의록 요약 도우미, 보고서 초안 도우미를 번갈아 쓰는데, 대화마다 &quot;존댓말로, 결론 먼저&quot;를 다시 적는 일이 번거로웠습니다. 메모리를 켜 두면 내 계정 기준으로 선호가 쌓여 어느 에이전트와 대화해도 같은 형식으로 답이 시작됩니다. 한 달에 한 번쯤 메모리 내용을 열어 지난 작업 때 잠깐 부탁한 요청(예: 금액을 달러로 적기)이 남아 있지 않은지 보고, 수정으로 지웁니다.</p>
 <p>고를 수 있는 추출 모델이 없으면 &quot;선택할 수 있는 추출 모델이 없습니다. 모델 탭에서 모델을 설치하거나 필요한 API 키를 등록하세요.&quot;가 보입니다. 이때는 추출 모델을 고를 수 없어 메모리 스위치를 켜도 켜지지 않습니다. 모델 준비는 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/models/">모델 구성</a>을 참고하세요. 스위치와 추출 모델은 바꾸는 즉시 저장됩니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="메모리-편집-창">메모리 편집 창<a href="#메모리-편집-창" class="hash-link" aria-label="메모리 편집 창에 대한 직접 링크" title="메모리 편집 창에 대한 직접 링크" translate="no">​</a></h3>
@@ -374,6 +374,92 @@
 <p>맨 위 <strong>계정 정보</strong>에는 이메일, 레벨, 닉네임, 사용자 ID가 보입니다.</p>
 <p>그 아래 <strong>보안</strong>의 <strong>비밀번호 변경</strong> 줄 오른쪽 <strong>변경</strong>을 누르면 <strong>비밀번호 변경</strong> 창이 열리고, 맨 아래 <strong>활동</strong>에는 <strong>마지막 로그인</strong>과 <strong>가입일</strong>이 보입니다.</p>
 <p><strong>비밀번호 변경</strong> 창은 &quot;현재 비밀번호를 확인한 후 새 비밀번호를 설정합니다.&quot; 안내와 함께 <strong>현재 비밀번호</strong>, <strong>새 비밀번호</strong>, <strong>새 비밀번호 확인</strong> 칸이 있습니다. 세 칸을 채우고 창 아래 <strong>비밀번호 변경</strong>을 누릅니다. 새 비밀번호가 현재 비밀번호와 같으면 &quot;새 비밀번호가 현재 비밀번호와 동일합니다.&quot;가 보입니다. 바뀌면 &quot;비밀번호가 성공적으로 변경되었습니다.&quot; 알림이 뜹니다. 회사가 통합 로그인(SSO)을 쓰는 환경에서는 이 영역이 보이지 않거나, <strong>변경</strong>을 눌렀을 때 회사 비밀번호 변경 화면이 새 창으로 열릴 수 있습니다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="처음-값-한눈에-보기">처음 값 한눈에 보기<a href="#처음-값-한눈에-보기" class="hash-link" aria-label="처음 값 한눈에 보기에 대한 직접 링크" title="처음 값 한눈에 보기에 대한 직접 링크" translate="no">​</a></h2>
+<p>이 페이지에서 다룬 설정을 한 번도 바꾸지 않았을 때의 값입니다. 바꾼 값을 처음 상태로 되돌릴 때 기준으로 씁니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>화면</th><th>항목</th><th>처음 값</th><th>고를 수 있는 범위</th><th>저장하는 방법</th></tr></thead><tbody><tr><td>에이전트 편집 화면 <strong>설정</strong> 탭</td><td><strong>에이전트 모드</strong></td><td><strong>일반 에이전트</strong></td><td>일반 에이전트, 문서작성 에이전트</td><td>고르는 즉시</td></tr><tr><td>에이전트 편집 화면 <strong>설정</strong> 탭</td><td><strong>최대 처리 단계 수</strong>(Recursion Limit)</td><td>500</td><td>1~1000</td><td>탭 맨 위 <strong>저장</strong></td></tr><tr><td>에이전트 편집 화면 <strong>설정</strong> 탭</td><td><strong>Context Compaction 활성화</strong></td><td>켜짐</td><td>켜짐, 꺼짐</td><td>묶음 안 <strong>저장</strong></td></tr><tr><td>에이전트 편집 화면 <strong>설정</strong> 탭</td><td><strong>압축 시작 비율</strong></td><td>80%</td><td>10~95%</td><td>묶음 안 <strong>저장</strong></td></tr><tr><td>에이전트 편집 화면 <strong>설정</strong> 탭</td><td><strong>최근 유지 메시지 수</strong></td><td>10개</td><td>2~100개</td><td>묶음 안 <strong>저장</strong></td></tr><tr><td><strong>에셋</strong> 화면 <strong>메모리</strong> 탭</td><td><strong>메모리</strong> 스위치</td><td>워크스페이스 기본값(정해 두지 않았으면 꺼짐)</td><td>켜짐, 꺼짐</td><td>바꾸는 즉시</td></tr><tr><td><strong>환경설정</strong></td><td><strong>컬러 테마</strong></td><td>설치 환경에서 정한 테마(따로 정하지 않았으면 <strong>Default</strong>)</td><td>Default, Blue, Green, Rose, Orange, Red</td><td>고르는 즉시</td></tr><tr><td><strong>환경설정</strong></td><td><strong>서체</strong></td><td><strong>Pretendard</strong></td><td>Pretendard, Noto Sans KR, 시스템 기본, Noto Serif KR</td><td>고르는 즉시</td></tr><tr><td><strong>환경설정</strong></td><td><strong>글자 크기</strong></td><td><strong>보통</strong></td><td>작게, 보통, 크게</td><td>고르는 즉시</td></tr><tr><td><strong>환경설정</strong></td><td><strong>푸시 알림</strong></td><td>켜짐</td><td>켜짐, 꺼짐</td><td>따로 저장되지 않아, 설정 화면을 다시 열면 켜짐으로 보입니다.</td></tr></tbody></table>
+<p><strong>이럴 때 쓰세요</strong>: 김그루 사원은 주간 업무 보고서 도우미를 복제해 월간 보고용으로 바꿨는데, 복제한 쪽만 답이 중간에 멈추는 일이 잦았습니다. 두 에이전트의 <strong>설정</strong> 탭을 나란히 열어 이 표의 처음 값과 비교해 보니 복제본의 최대 처리 단계 수만 낮게 바뀌어 있어, 500으로 되돌리고 탭 맨 위 <strong>저장</strong>을 누른 뒤 헤더 <strong>저장</strong>으로 현재 버전에 기록했습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="정리">정리<a href="#정리" class="hash-link" aria-label="정리에 대한 직접 링크" title="정리에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class="">에이전트별 실행 방식은 에이전트 편집 화면 <strong>설정</strong> 탭에서 정합니다. Recursion Limit은 1부터 1000까지(기본 500)이고 탭 맨 위 <strong>저장</strong>으로, Context Compaction은 비율 10부터 95%까지와 최근 메시지 2개부터 100개까지(처음 값 80%, 10개)이고 묶음 안의 <strong>저장</strong>으로 저장합니다. Recursion Limit은 작업이 중간에 멈추지 않게 하는 안전 한도입니다.</li>
@@ -386,6 +472,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/mcp-agent/">MCP와 에이전트의 MCP화</a> — 설정 탭의 MCP 서버 묶음</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/code-snippets/">코드 스니펫과 외부 API</a> — 설정 탭의 Webhook 묶음과 API 키</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/scheduling/">스케줄링과 백그라운드 모드</a> — 단계가 많은 작업을 자동으로 실행하는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/models/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">모델 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/middleware/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">미들웨어와 개인정보 보호</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-편집-화면의-설정-탭" class="table-of-contents__link toc-highlight">에이전트 편집 화면의 설정 탭</a><ul><li><a href="#context-compaction" class="table-of-contents__link toc-highlight">Context Compaction</a></li><li><a href="#따라-해-보기-주간-업무-보고서-도우미-실행-설정-다듬기" class="table-of-contents__link toc-highlight">따라 해 보기: 주간 업무 보고서 도우미 실행 설정 다듬기</a></li></ul></li><li><a href="#에셋-화면의-메모리-탭" class="table-of-contents__link toc-highlight">에셋 화면의 메모리 탭</a><ul><li><a href="#메모리-편집-창" class="table-of-contents__link toc-highlight">메모리 편집 창</a></li><li><a href="#따라-해-보기-보고서-작성-선호-남기기" class="table-of-contents__link toc-highlight">따라 해 보기: 보고서 작성 선호 남기기</a></li></ul></li><li><a href="#환경설정" class="table-of-contents__link toc-highlight">환경설정</a></li><li><a href="#프로필" class="table-of-contents__link toc-highlight">프로필</a></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/models/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">모델 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/middleware/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">미들웨어와 개인정보 보호</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-편집-화면의-설정-탭" class="table-of-contents__link toc-highlight">에이전트 편집 화면의 설정 탭</a><ul><li><a href="#context-compaction" class="table-of-contents__link toc-highlight">Context Compaction</a></li><li><a href="#따라-해-보기-주간-업무-보고서-도우미-실행-설정-다듬기" class="table-of-contents__link toc-highlight">따라 해 보기: 주간 업무 보고서 도우미 실행 설정 다듬기</a></li></ul></li><li><a href="#에셋-화면의-메모리-탭" class="table-of-contents__link toc-highlight">에셋 화면의 메모리 탭</a><ul><li><a href="#메모리-편집-창" class="table-of-contents__link toc-highlight">메모리 편집 창</a></li><li><a href="#따라-해-보기-보고서-작성-선호-남기기" class="table-of-contents__link toc-highlight">따라 해 보기: 보고서 작성 선호 남기기</a></li></ul></li><li><a href="#환경설정" class="table-of-contents__link toc-highlight">환경설정</a></li><li><a href="#프로필" class="table-of-contents__link toc-highlight">프로필</a></li><li><a href="#처음-값-한눈에-보기" class="table-of-contents__link toc-highlight">처음 값 한눈에 보기</a></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
