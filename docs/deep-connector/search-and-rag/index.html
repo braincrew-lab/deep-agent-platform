@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 실험: 검색 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/search-and-rag/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 실험: 검색 | Deep Platform"><meta data-rh="true" name="description" content="사이드바 실험 메뉴는 문서가 질문에 맞게 검색되는지, 에이전트가 어떤 근거로 답할지를 미리 확인하는 공간입니다. 누르면 검색, RAG 진단, RAG 평가, MCP 도구 테스트가 펼쳐집니다. 이 페이지는 실험 공간 안내와 검색을 설명합니다. 나머지는 RAG 진단, RAG 평가, MCP 도구 테스트에 있습니다."><meta data-rh="true" property="og:description" content="사이드바 실험 메뉴는 문서가 질문에 맞게 검색되는지, 에이전트가 어떤 근거로 답할지를 미리 확인하는 공간입니다. 누르면 검색, RAG 진단, RAG 평가, MCP 도구 테스트가 펼쳐집니다. 이 페이지는 실험 공간 안내와 검색을 설명합니다. 나머지는 RAG 진단, RAG 평가, MCP 도구 테스트에 있습니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/search-and-rag/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/search-and-rag/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/search-and-rag/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실험: 검색","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/search-and-rag"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.f11dad99.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.05b6e933.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0657c515.js" defer="defer"></script>
 </head>
 <body>
@@ -46,7 +46,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>확인 항목</td><td>세 항목을 차례로 눌러 확인합니다. 내용은 아래 표와 같습니다.</td><td>실험 공간을 처음 열 때</td></tr><tr><td>2</td><td><strong>확인하고 시작하기</strong></td><td>세 항목을 모두 확인하면 누를 수 있습니다.</td><td>내용을 읽고 동의했을 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>확인 항목</td><td>세 항목을 차례로 눌러 확인합니다. 내용은 아래 표와 같습니다.</td><td>실험 공간을 처음 열 때</td></tr><tr><td>2</td><td><strong>확인하고 시작하기</strong></td><td>세 항목을 모두 확인하면 나타나고 누를 수 있습니다. 한 번 확인하면 다음부터는 이 화면 없이 바로 들어갑니다.</td><td>내용을 읽고 동의했을 때</td></tr></tbody></table>
 
 
 
@@ -202,14 +202,14 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>분석기</td><td>이 컬렉션에 설정된 분석기입니다. 여기서는 바꿀 수 없습니다.</td><td>키워드 검색이 어떤 분석기로 되는지 볼 때</td></tr><tr><td>2</td><td><strong>하이브리드 전략</strong></td><td>하이브리드 검색에서 두 결과를 합치는 방식(RRF, SRRF, DBSF, Weighted)입니다. Weighted를 고르면 <strong>시맨틱 가중치</strong>를 정합니다.</td><td>하이브리드 결과 순위가 어색할 때</td></tr><tr><td>3</td><td><strong>RRF K</strong></td><td>RRF 전략에서 순위를 합칠 때 쓰는 값입니다. 고른 전략에 따라 SRRF β나 시맨틱 가중치로 바뀝니다.</td><td>하이브리드 결과를 미세하게 조정할 때</td></tr><tr><td>4</td><td><strong>리랭커</strong></td><td>후보를 넓게 찾은 뒤 질문과의 관련도로 다시 순위를 매깁니다. 사용으로 바꾸면 <strong>리랭크 후보 수</strong>와 <strong>최종 결과 수</strong>를 정합니다.</td><td>관련 없는 청크가 위에 올라올 때</td></tr></tbody></table>
-<p>창 맨 위 안내대로 이 설정은 이번 검색에만 적용되며 컬렉션 설정을 변경하지 않습니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>분석기</td><td>이 컬렉션에 설정된 분석기입니다. 여기서는 바꿀 수 없습니다.</td><td>키워드 검색이 어떤 분석기로 되는지 볼 때</td></tr><tr><td>2</td><td><strong>하이브리드 전략</strong></td><td>하이브리드 검색에서 두 결과를 합치는 방식(RRF, SRRF, DBSF, Weighted)입니다. Weighted를 고르면 <strong>시맨틱 가중치</strong>를 정합니다.</td><td>하이브리드 결과 순위가 어색할 때</td></tr><tr><td>3</td><td><strong>RRF K</strong></td><td>순위를 합칠 때 쓰는 값입니다. 고른 전략에 따라 칸이 달라집니다. RRF는 <strong>RRF K</strong>, SRRF는 <strong>RRF K</strong>와 <strong>SRRF β</strong>, Weighted는 <strong>시맨틱 가중치</strong>(0~1)만 보이고, DBSF는 숫자 칸이 없습니다.</td><td>하이브리드 결과를 미세하게 조정할 때</td></tr><tr><td>4</td><td><strong>리랭커</strong></td><td>후보를 넓게 찾은 뒤 질문과의 관련도로 다시 순위를 매깁니다. 사용으로 바꾸면 <strong>리랭크 후보 수</strong>와 <strong>최종 결과 수</strong>를 정합니다. 서버에 리랭커가 설정되어 있지 않으면 켜도 순위가 바뀌지 않습니다.</td><td>관련 없는 청크가 위에 올라올 때</td></tr></tbody></table>
+<p>창 맨 위 안내대로 이 설정은 이번 검색에만 적용되며 컬렉션 설정을 변경하지 않습니다. 값은 컬렉션 검색 설정에서 시작하고, 다른 컬렉션을 고르면 그 컬렉션의 설정으로 다시 채워집니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="필터로-범위-좁히기">필터로 범위 좁히기<a href="#필터로-범위-좁히기" class="hash-link" aria-label="필터로 범위 좁히기에 대한 직접 링크" title="필터로 범위 좁히기에 대한 직접 링크" translate="no">​</a></h3>
 <ul>
 <li class=""><strong>메타데이터 필터</strong>: <strong>필드 추가</strong>로 문서 메타데이터 항목을 고르고 값을 정합니다. 컬렉션에 추출된 메타데이터가 없으면 &quot;이 컬렉션에는 추출된 메타데이터 스키마가 없습니다.&quot;가 나옵니다.</li>
-<li class=""><strong>자유 필터</strong>: Key-Value나 JSON으로 조건을 직접 적습니다. <strong>소스 로드</strong>를 누르면 컬렉션의 실제 문서 이름(source) 값이 나옵니다. 예를 들어 Key에 source, Value에 &quot;출장비-지급-규정.pdf&quot;를 적으면 그 파일 안에서만 찾습니다.</li>
+<li class=""><strong>자유 필터</strong>: Key-Value나 JSON으로 조건을 직접 적습니다. <strong>소스 로드</strong>를 누르면 컬렉션의 실제 문서 이름(source) 값이 나옵니다(앞쪽 문서 100개까지). 예를 들어 Key에 source, Value에 &quot;출장비-지급-규정.pdf&quot;를 적으면 그 파일 안에서만 찾습니다.</li>
 </ul>
-<p>두 필터의 조건은 함께 적용됩니다. 비교 검색을 하기 전에 남은 조건이 없는지 확인하세요.</p>
+<p>두 필터의 조건은 함께 적용되고, 같은 항목을 양쪽에 적으면 메타데이터 필터의 값이 쓰입니다. 비교 검색을 하기 전에 남은 조건이 없는지 확인하세요. <strong>문자열 검색</strong>을 고르면 두 필터와 <strong>고급 옵션</strong>, <strong>AI 답변</strong>은 화면에서 사라집니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ai-답변과-최근-검색">AI 답변과 최근 검색<a href="#ai-답변과-최근-검색" class="hash-link" aria-label="AI 답변과 최근 검색에 대한 직접 링크" title="AI 답변과 최근 검색에 대한 직접 링크" translate="no">​</a></h3>
 <p><span class="manual-shot" role="figure" aria-label="AI 답변과 최근 검색"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/search-and-rag-history-eef6e755144f710933e8f3fdfb0a50a9.png" target="_blank" rel="noopener"><img width="2591" height="1620" src="/deep-agent-platform/assets/images/search-and-rag-history-eef6e755144f710933e8f3fdfb0a50a9.png" alt="AI 답변 버튼, 기록 삭제, 최근 검색 항목에 번호를 붙인 검색 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">AI 답변과 최근 검색</span></span></p>
 
@@ -241,8 +241,8 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>AI 답변</strong></td><td>켜면 검색 결과를 바탕으로 답변 문장이 결과 위에 함께 만들어집니다. 컬렉션 설정에 LLM 커넥션이 연결되어 있어야 켤 수 있고, 처음에는 꺼져 있습니다.</td><td>검색 결과를 읽기 전에 답변 초안부터 보고 싶을 때</td></tr><tr><td>2</td><td><strong>기록 삭제</strong></td><td>최근 검색 목록을 비웁니다.</td><td>연습 검색을 정리할 때</td></tr><tr><td>3</td><td>최근 검색 항목</td><td>지난 검색어와 컬렉션 이름, 시각입니다. 누르면 같은 컬렉션과 검색어로 다시 검색합니다.</td><td>어제 했던 점검 질문을 다시 돌릴 때</td></tr></tbody></table>
-<p>검색 화면의 주소에는 고른 컬렉션, 검색 방식, 결과 수, 검색어가 담깁니다. 주소를 동료에게 보내면 같은 조건의 검색 화면이 열립니다. 검색어 아래 띠에는 실제 적용된 분석기, 검색 방식, 리랭커가 표시됩니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>AI 답변</strong></td><td>켜면 검색 결과를 바탕으로 답변 문장이 결과 위에 함께 만들어집니다. 컬렉션 설정에 LLM 커넥션이 연결된 컬렉션에서만 이 버튼이 보이고, 처음에는 꺼져 있습니다. 다른 컬렉션을 고르면 다시 꺼집니다.</td><td>검색 결과를 읽기 전에 답변 초안부터 보고 싶을 때</td></tr><tr><td>2</td><td><strong>기록 삭제</strong></td><td>최근 검색 목록을 비웁니다. 기록은 지금 쓰는 브라우저에만 남습니다.</td><td>연습 검색을 정리할 때</td></tr><tr><td>3</td><td>최근 검색 항목</td><td>지난 검색어와 컬렉션 이름, 시각입니다. 최근 10개까지 남습니다. 누르면 같은 컬렉션과 검색어로 다시 검색합니다. 그 컬렉션에 더는 접근할 수 없으면 지금 고른 컬렉션에서 찾습니다.</td><td>어제 했던 점검 질문을 다시 돌릴 때</td></tr></tbody></table>
+<p>검색 화면의 주소에는 고른 컬렉션, 검색 방식, 결과 수, 검색어가 담깁니다. 주소를 동료에게 보내면 같은 조건이 채워진 검색 화면이 열리고, 검색을 실행하면 같은 조건으로 찾습니다. 필터와 고급 옵션은 주소에 담기지 않습니다. 검색어 아래 띠에는 실제 적용된 분석기, 검색 방식, 리랭커, 사전 적용 여부가 표시됩니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="검색-설정-항목과-기본값">검색 설정 항목과 기본값<a href="#검색-설정-항목과-기본값" class="hash-link" aria-label="검색 설정 항목과 기본값에 대한 직접 링크" title="검색 설정 항목과 기본값에 대한 직접 링크" translate="no">​</a></h2>
 
 
@@ -294,7 +294,7 @@
 
 
 
-<table><thead><tr><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>컬렉션 선택</td><td>검색할 컬렉션</td><td>처음에는 목록의 첫 컬렉션</td></tr><tr><td>검색 방식</td><td>시맨틱, 키워드, 하이브리드, 문자열</td><td>컬렉션 검색 설정, 없으면 시맨틱</td></tr><tr><td>결과 제한</td><td>보여 줄 결과 수</td><td>5개</td></tr><tr><td>사전 확장</td><td>연결된 용어 사전으로 검색어를 넓힐지(시맨틱 검색에는 적용 안 됨)</td><td>켜짐(연결된 사전이 있을 때)</td></tr><tr><td>AI 답변</td><td>검색 결과로 답변 문장을 만들지</td><td>꺼짐</td></tr><tr><td>하이브리드 전략</td><td>두 결과를 합치는 방식</td><td>RRF(RRF K 60, SRRF β 10, 시맨틱 가중치 0.5)</td></tr><tr><td>리랭커</td><td>후보를 다시 순위 매기기</td><td>꺼짐(켜면 리랭크 후보 30개, 최종 결과 5개)</td></tr><tr><td>점수 컷</td><td>이보다 낮은 결과를 뺌</td><td>0</td></tr></tbody></table>
+<table><thead><tr><th>항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>컬렉션 선택</td><td>검색할 컬렉션</td><td>처음에는 목록의 첫 컬렉션</td></tr><tr><td>검색 방식</td><td>시맨틱, 키워드, 하이브리드, 문자열</td><td>컬렉션 검색 설정, 없으면 시맨틱</td></tr><tr><td>결과 제한</td><td>보여 줄 결과 수(1, 5, 10, 20, 30, 50개 중 고름)</td><td>5개</td></tr><tr><td>사전 확장</td><td>연결된 용어 사전으로 검색어를 넓힐지(시맨틱 검색에는 적용 안 됨)</td><td>켜짐(연결된 사전이 있을 때)</td></tr><tr><td>AI 답변</td><td>검색 결과로 답변 문장을 만들지</td><td>꺼짐</td></tr><tr><td>하이브리드 전략</td><td>두 결과를 합치는 방식</td><td>컬렉션 검색 설정, 없으면 RRF(칸을 비워 두면 RRF K 60, SRRF β 10, 시맨틱 가중치 0.5)</td></tr><tr><td>리랭커</td><td>후보를 다시 순위 매기기</td><td>컬렉션 검색 설정, 없으면 서버 설정(따로 켜지 않았으면 꺼짐). 켜고 칸을 비워 두면 리랭크 후보 30개, 최종 결과 수는 결과 제한과 같음</td></tr><tr><td>점수 기준</td><td>이보다 낮은 결과를 뺌</td><td>검색 화면에는 고르는 칸이 없습니다. 컬렉션 검색 설정에 정해 둔 값이 있으면 그 값을 쓰고, 없으면 빼지 않습니다</td></tr></tbody></table>
 <p><strong>이럴 때 쓰세요</strong>: 김그루 사원은 출장비 규정이 개정된 날, 사내 규정 컬렉션에서 &quot;서울 출장 숙박비 상한&quot;을 시맨틱 검색과 키워드 검색으로 각각 찾아봅니다. 두 방식 모두 개정된 조항이 첫 결과로 나오면 에이전트도 새 규정으로 답할 준비가 된 것입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
