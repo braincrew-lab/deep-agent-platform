@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 문제 해결 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 문제 해결 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 Deep Connector를 쓰다 막혔을 때 화면에 나온 문구를 기준으로 원인을 좁히는 방법을 정리합니다. 해결되지 않으면 맨 아래 &quot;문의할 때 알려 줄 것&quot;을 적어 담당자에게 알려 주세요."><meta data-rh="true" property="og:description" content="이 페이지는 Deep Connector를 쓰다 막혔을 때 화면에 나온 문구를 기준으로 원인을 좁히는 방법을 정리합니다. 해결되지 않으면 맨 아래 &quot;문의할 때 알려 줄 것&quot;을 적어 담당자에게 알려 주세요."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문제 해결","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.44326b33.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.56a47f48.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0ddcd06c.js" defer="defer"></script>
 </head>
 <body>
@@ -190,7 +190,22 @@
 
 
 
-<table><thead><tr><th>오류 내용에 보이는 말</th><th>원인</th><th>할 일</th></tr></thead><tbody><tr><td>Unsupported format</td><td>처리 엔진이 그 형식을 읽지 못합니다.</td><td>메시지가 권하는 형식(예: .xlsx)으로 저장해 다시 올리고, 실패한 문서는 지웁니다</td></tr><tr><td>password, 암호</td><td>암호가 걸린 파일입니다.</td><td>암호를 풀고 다시 올립니다</td></tr><tr><td>timeout, 시간 초과</td><td>처리가 오래 걸려 중단됐습니다.</td><td><strong>재시도</strong>를 누릅니다. 계속되면 파일을 나눕니다</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>오류 내용에 보이는 말</th><th>원인</th><th>할 일</th></tr></thead><tbody><tr><td>Unsupported format</td><td>처리 엔진이 그 형식을 읽지 못합니다.</td><td>메시지가 권하는 형식(예: .xlsx)으로 저장해 다시 올리고, 실패한 문서는 지웁니다</td></tr><tr><td>password, 암호</td><td>암호가 걸린 파일입니다.</td><td>암호를 풀고 다시 올립니다</td></tr><tr><td>대기 제한 시간</td><td>처리할 문서가 밀려 정해진 대기 시간 안에 처리를 시작하지 못했습니다.</td><td><strong>재시도</strong>를 누릅니다. 계속되면 관리자에게 알립니다</td></tr><tr><td>안에 끝나지 않아 중단</td><td>처리를 시작했지만 정해진 시간 안에 끝나지 않았습니다.</td><td><strong>재시도</strong>를 누릅니다. 계속되면 파일을 나누거나 관리자에게 알립니다</td></tr><tr><td>응답이 끊겨</td><td>처리 결과를 받아 오는 중 연결이 끊겼습니다.</td><td>잠시 뒤 <strong>재시도</strong>를 누릅니다</td></tr><tr><td>timeout, 시간 초과</td><td>처리나 저장소 응답이 오래 걸려 중단됐습니다.</td><td><strong>재시도</strong>를 누릅니다. 계속되면 파일을 나눕니다</td></tr></tbody></table>
 </li>
 <li class="">
 <p>일시적인 오류로 보이면 <strong>재시도</strong>를 누릅니다. &quot;문서 다시 적재를 시작했습니다&quot;가 나오면 다시 처리 중입니다.</p>
