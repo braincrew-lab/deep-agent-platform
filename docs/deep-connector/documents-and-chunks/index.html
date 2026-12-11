@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 문서와 청크 확인 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 문서와 청크 확인 | Deep Platform"><meta data-rh="true" name="description" content="문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문서와 청크 확인","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.fbb0b292.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.7ec7ac2d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0ddcd06c.js" defer="defer"></script>
 </head>
 <body>
@@ -15,7 +15,8 @@
 <p>문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다.</p>
 <p><strong>이 페이지에서 할 수 있는 일</strong></p>
 <ul>
-<li class="">문서 목록을 상태·확장자·파이프라인으로 좁힙니다.</li>
+<li class="">문서 목록을 상태·확장자·파이프라인·사용 상태로 좁힙니다.</li>
+<li class="">지우지 않고 검색에서만 뺄 문서를 미사용으로 바꾸고, 다시 사용으로 돌립니다.</li>
 <li class="">문서 목록에서 바로 문서 요약과 첫 쪽을 봅니다.</li>
 <li class="">컬렉션의 모든 청크를 훑고 너무 짧거나 긴 청크를 찾습니다.</li>
 <li class="">문서 상세에서 원본과 청크를 나란히 보고, 필요하면 청크 본문을 고칩니다.</li>
@@ -48,10 +49,36 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>필터</strong>·<strong>문서명 검색</strong></td><td><strong>필터</strong>를 누르면 <strong>상태</strong>(완료, 미처리, 적재 대기, 적재 중, 적재 실패, 업로드 실패), <strong>등록</strong>(전체, 오늘, 최근 7일, 최근 30일), <strong>확장자</strong>, <strong>파이프라인</strong>으로 좁히는 메뉴가 열립니다. 옆 칸은 문서 이름으로 찾습니다.</td><td>실패한 문서나 PDF만 볼 때</td></tr><tr><td>2</td><td>쪽당 개수</td><td>한 쪽에 보일 문서 수를 <strong>20개씩 보기</strong>(기본), <strong>50개씩 보기</strong>, <strong>100개씩 보기</strong> 중에서 고릅니다.</td><td>문서를 한 화면에서 많이 훑을 때</td></tr></tbody></table>
-<p>문서 행 오른쪽 버튼은 상태와 내 권한에 따라 바뀝니다. 처리가 끝난 문서에는 <strong>다시 적재</strong>, 적재에 실패한 문서에는 <strong>재시도</strong>가 보이며, 둘 다 업로드 권한(Level2 이상)이 있어야 나옵니다. 처리 대기 중이거나 처리 중인 문서의 <strong>중지</strong>는 Deep Connector 관리자에게만 보입니다. <strong>삭제</strong>는 삭제 권한(Level3 이상)이 있을 때 보입니다. 행 왼쪽 체크로 여러 문서를 고르면 위에 &quot;N개 선택됨&quot;과 함께 <strong>다시 적재</strong>, <strong>다운로드</strong>(원본을 ZIP 하나로 받기), <strong>삭제</strong>가 나타나고, 처리 전 문서나 실패한 문서가 섞여 있으면 <strong>적재 시작</strong>, <strong>재시도</strong>도 나옵니다. 업로드만 하고 처리하지 않은 문서와 실패한 문서가 있으면 목록 위에 <strong>미처리 N건 적재</strong>가 생겨 한 번에 처리할 수 있습니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>필터</strong>·<strong>문서명 검색</strong></td><td><strong>필터</strong>를 누르면 <strong>상태</strong>(완료, 미처리, 적재 대기, 적재 중, 적재 실패, 업로드 실패), <strong>등록</strong>(전체, 오늘, 최근 7일, 최근 30일), <strong>확장자</strong>, <strong>파이프라인</strong>, <strong>사용 상태</strong>(전체(기본), 사용 중, 미사용)로 좁히는 메뉴가 열립니다. 옆 칸은 문서 이름으로 찾습니다.</td><td>실패한 문서나 PDF만 볼 때, 미사용으로 바꾼 문서만 모아 볼 때</td></tr><tr><td>2</td><td>쪽당 개수</td><td>한 쪽에 보일 문서 수를 <strong>20개씩 보기</strong>(기본), <strong>50개씩 보기</strong>, <strong>100개씩 보기</strong> 중에서 고릅니다.</td><td>문서를 한 화면에서 많이 훑을 때</td></tr></tbody></table>
+<p>문서 행 오른쪽 버튼은 상태와 내 권한에 따라 바뀝니다. 처리가 끝난 문서에는 <strong>다시 적재</strong>, 적재에 실패한 문서에는 <strong>재시도</strong>가 보이며, 둘 다 업로드 권한(Level2 이상)이 있어야 나옵니다. 처리 대기 중이거나 처리 중인 문서의 <strong>중지</strong>는 Deep Connector 관리자에게만 보입니다. <strong>삭제</strong>는 삭제 권한(Level3 이상)이 있을 때 보입니다. 행 왼쪽 체크로 여러 문서를 고르면 위에 &quot;N개 선택됨&quot;과 함께 <strong>다시 적재</strong>, <strong>다운로드</strong>(원본을 ZIP 하나로 받기), <strong>삭제</strong>가 나타나고, 처리 전 문서나 실패한 문서가 섞여 있으면 <strong>적재 시작</strong>, <strong>재시도</strong>도 나옵니다. 문서 수정 권한(Level2 이상)이 있으면 고른 문서의 사용 상태에 따라 <strong>미사용으로 변경</strong>, <strong>사용으로 변경</strong>도 나옵니다(아래 문서 미사용으로 바꾸기 참고). 업로드만 하고 처리하지 않은 문서와 실패한 문서가 있으면 목록 위에 <strong>미처리 N건 적재</strong>가 생겨 한 번에 처리할 수 있습니다.</p>
 <p>여러 문서를 골라 <strong>삭제</strong>를 누르면 &quot;선택한 문서 N건을 삭제합니다. 이 작업은 복구할 수 없습니다.&quot;라는 확인 창이 뜹니다. 확인하면 같은 창이 <strong>문서 삭제 진행</strong> 화면으로 바뀌어 처리한 건수(예: 3 / 10건)와 삭제·건너뜀·실패·취소됨 건수를 보여 줍니다. 삭제는 서버에서 진행되므로 창을 닫아도 계속됩니다. 끝난 뒤의 결과는 관리자 <strong>적재 현황</strong>의 <strong>배치</strong> 탭에도 남습니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 고객지원 답변 근거 컬렉션 목록에 &quot;실패 1&quot;이 보이면, 김그루 사원은 <strong>필터</strong> &gt; <strong>상태</strong>에서 실패를 골라 그 문서만 남기고 오류 상세를 확인합니다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="문서-미사용으로-바꾸기">문서 미사용으로 바꾸기<a href="#문서-미사용으로-바꾸기" class="hash-link" aria-label="문서 미사용으로 바꾸기에 대한 직접 링크" title="문서 미사용으로 바꾸기에 대한 직접 링크" translate="no">​</a></h2>
+<p>더는 답변 근거로 쓰면 안 되지만 지우기는 이른 문서는 <strong>미사용</strong>으로 바꿉니다. 확인 창 안내대로 미사용 문서는 검색과 인용에서 빠지고, 원본 파일과 문서는 컬렉션에 그대로 남습니다. 다시 <strong>사용</strong>으로 바꾸면 검색에 다시 나옵니다. 사용 상태를 바꾸려면 문서 수정 권한(Level2 이상)이 있어야 하며, 권한이 없으면 아래 버튼이 보이지 않습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>위치</th><th>하는 방법</th><th>화면에 보이는 것</th></tr></thead><tbody><tr><td>문서 목록</td><td>행 왼쪽 체크로 문서를 고르면, 고른 문서 가운데 사용 중인 문서가 있을 때 <strong>미사용으로 변경</strong>, 미사용 문서가 있을 때 <strong>사용으로 변경</strong>이 해당 건수와 함께 나타납니다.</td><td>미사용 문서는 파일 이름 옆에 금지 표시 아이콘이 붙고, 마우스를 올리면 &quot;미사용&quot;이 보입니다. <strong>필터</strong> &gt; <strong>사용 상태</strong>에서 <strong>미사용</strong>을 고르면 이런 문서만 남습니다.</td></tr><tr><td>문서 상세</td><td>위쪽 작업 줄의 <strong>미사용으로 변경</strong>을 누릅니다. 미사용 문서에서는 같은 자리에 <strong>사용으로 변경</strong>이 보입니다.</td><td>미사용 문서는 처리 상태 옆에 같은 아이콘이 붙고, 마우스를 올리면 &quot;미사용&quot;과 함께 검색에서 빠진 날짜와 시각이 &quot;검색 제외&quot; 뒤에 보입니다.</td></tr></tbody></table>
+<p><strong>미사용으로 변경</strong>을 누르면 &quot;문서를 미사용으로 바꿀까요?&quot; 확인 창이 &quot;문서 N건을 미사용으로 바꿉니다. 미사용 문서는 검색과 인용에서 빠집니다.&quot;와 &quot;원본 파일과 문서는 그대로 남고, 사용으로 바꾸면 다시 검색됩니다.&quot;를 보여 주고, 창의 <strong>미사용으로 변경</strong>을 눌러야 바뀝니다. <strong>사용으로 변경</strong>은 확인 창 없이 바로 바뀝니다.</p>
+<p>여러 문서를 고르면 한 건씩 차례로 바꾸므로 일부만 실패할 수 있습니다. 끝나면 &quot;문서 3건을 미사용으로 바꿨습니다&quot;처럼 결과가 뜨고, 일부가 실패하면 &quot;문서 2건을 미사용으로 바꿨고 1건은 실패했습니다&quot;처럼 성공과 실패 건수가 함께 보입니다. 실패한 문서는 사용 상태가 그대로이므로 다시 골라 시도합니다.</p>
+<p><strong>이럴 때 쓰세요</strong>: 출장비 규정 개정본을 올렸는데 예전 규정집이 검색 결과에 계속 섞여 나오면, 김그루 사원은 예전 문서를 삭제하는 대신 <strong>미사용으로 변경</strong>으로 검색에서 뺍니다. 나중에 예전 기준을 다시 확인해야 하면 <strong>필터</strong> &gt; <strong>사용 상태</strong> &gt; <strong>미사용</strong>으로 찾아 <strong>사용으로 변경</strong>으로 돌립니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="문서-미리보기">문서 미리보기<a href="#문서-미리보기" class="hash-link" aria-label="문서 미리보기에 대한 직접 링크" title="문서 미리보기에 대한 직접 링크" translate="no">​</a></h2>
 <p>문서 목록에서 문서 이름 옆 돋보기(<strong>문서 미리보기</strong>)를 누르면 오른쪽에 요약 창이 열립니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="문서 미리보기 창"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/documents-preview-c4d9a80409b17a068d07ac1765125043.png" target="_blank" rel="noopener"><img width="2591" height="2240" src="/deep-agent-platform/assets/images/documents-preview-c4d9a80409b17a068d07ac1765125043.png" alt="미리보기 중인 문서 행, 상세 열기·닫기 버튼, 첫 쪽 미리보기, 문서 요약에 번호를 붙인 문서 미리보기 창" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">문서 미리보기 창</span></span></p>
@@ -381,6 +408,6 @@
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/search-and-rag/">실험: 검색</a> — 처리된 문서가 질문에 맞게 검색되는지 확인하기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/workflows/">반복 업무</a> — 새 버전 업로드와 다시 적재</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/upload-documents/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">문서 올리기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/search-and-rag/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">실험: 검색</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#문서-목록-좁히기" class="table-of-contents__link toc-highlight">문서 목록 좁히기</a></li><li><a href="#문서-미리보기" class="table-of-contents__link toc-highlight">문서 미리보기</a></li><li><a href="#청크-탭" class="table-of-contents__link toc-highlight">청크 탭</a></li><li><a href="#문서-상세" class="table-of-contents__link toc-highlight">문서 상세</a></li><li><a href="#분산-처리-진단" class="table-of-contents__link toc-highlight">분산 처리 진단</a></li><li><a href="#변경-이력" class="table-of-contents__link toc-highlight">변경 이력</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/upload-documents/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">문서 올리기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/search-and-rag/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">실험: 검색</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#문서-목록-좁히기" class="table-of-contents__link toc-highlight">문서 목록 좁히기</a></li><li><a href="#문서-미사용으로-바꾸기" class="table-of-contents__link toc-highlight">문서 미사용으로 바꾸기</a></li><li><a href="#문서-미리보기" class="table-of-contents__link toc-highlight">문서 미리보기</a></li><li><a href="#청크-탭" class="table-of-contents__link toc-highlight">청크 탭</a></li><li><a href="#문서-상세" class="table-of-contents__link toc-highlight">문서 상세</a></li><li><a href="#분산-처리-진단" class="table-of-contents__link toc-highlight">분산 처리 진단</a></li><li><a href="#변경-이력" class="table-of-contents__link toc-highlight">변경 이력</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
