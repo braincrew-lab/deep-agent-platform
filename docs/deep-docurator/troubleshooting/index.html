@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 문제 해결 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/troubleshooting/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 문제 해결 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 Deep Docurator에서 파일이 올라가지 않거나, 실행이 실패하거나, 완료로 표시됐는데 원하는 내용이 보이지 않을 때 확인할 순서를 정리합니다."><meta data-rh="true" property="og:description" content="이 페이지는 Deep Docurator에서 파일이 올라가지 않거나, 실행이 실패하거나, 완료로 표시됐는데 원하는 내용이 보이지 않을 때 확인할 순서를 정리합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/troubleshooting/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/troubleshooting/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/troubleshooting/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문제 해결","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/troubleshooting"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.4c79f03c.js" defer="defer"></script>
-<script src="/deep-agent-platform/assets/js/main.f482f986.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.00127802.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/main.984a2a89.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -101,10 +101,10 @@
 
 
 
-<table><thead><tr><th>증상</th><th>확인할 것과 조치</th></tr></thead><tbody><tr><td>실행 버튼이 눌리지 않음</td><td>이미 실행 중이거나, 에이전트가 작업 중이거나, 캔버스에 노드가 하나도 없습니다. &quot;에이전트 작동 중입니다. 잠시 후 시도하세요&quot;가 보이면 에이전트 상태가 입력 대기나 대기로 바뀐 뒤 실행합니다.</td></tr><tr><td>&quot;입력 파일이 없어요. 입력 노드에 문서를 넣은 뒤 다시 실행해 주세요.&quot;</td><td>입력 노드가 비어 있습니다. 파일을 넣고 다시 실행합니다. 이 안내는 실행을 시작하기 전에 나오므로 서버에는 실행 기록이 남지 않습니다.</td></tr><tr><td>&quot;파이프라인 실행 시작 실패:&quot;</td><td>입력 노드에 파일이 있는지, 노드가 연결되어 있는지 봅니다. 그래도 반복되면 운영 담당자에게 알립니다.</td></tr><tr><td>상태 표시줄에 실행 실패</td><td>실패 문구를 그대로 읽습니다. 아래 실패 안내 읽는 법을 보고, 입력 파일, 노드 연결, 노드 옵션 순서로 확인합니다.</td></tr><tr><td>청킹 노드 옵션에 빨간 안내</td><td>&quot;정수를 입력하세요.&quot; 또는 범위 안내가 보이면 값을 고칩니다. 겹침은 청크 길이보다 작아야 합니다.</td></tr><tr><td>메타데이터 노드에 필드 안내</td><td>&quot;추출 필드를 하나 이상 추가하세요.&quot;가 보이면 고급 설정의 추출 필드에 필드를 하나 이상 넣습니다.</td></tr><tr><td>라우터 노드에 연결 안내</td><td>&quot;실행 전에 이 경로의 후속 노드를 연결하세요.&quot;가 보이면 경로마다 다음 노드를 연결합니다.</td></tr><tr><td>&quot;순환 연결은 만들 수 없습니다.&quot;</td><td>뒤 노드에서 앞 노드로 되돌아가는 연결선을 지웁니다.</td></tr></tbody></table>
+<table><thead><tr><th>증상</th><th>확인할 것과 조치</th></tr></thead><tbody><tr><td>실행 버튼이 눌리지 않음</td><td>이미 실행 중이거나, 에이전트가 작업 중이거나, 캔버스에 노드가 하나도 없습니다. &quot;에이전트 작동 중입니다. 잠시 후 시도하세요&quot;가 보이면 에이전트 상태가 입력 대기나 대기로 바뀐 뒤 실행합니다.</td></tr><tr><td>&quot;입력 파일이 없어요. 입력 노드에 문서를 넣은 뒤 다시 실행해 주세요.&quot;</td><td>입력 노드가 비어 있습니다. 파일을 넣고 다시 실행합니다. 이 안내는 실행을 시작하기 전에 나오므로 서버에는 실행 기록이 남지 않습니다.</td></tr><tr><td>&quot;파이프라인 실행 시작 실패:&quot; 뒤에 숫자가 보임</td><td>숫자 뒤 괄호 안에 사유가 있으면 먼저 읽습니다. 입력 노드에 파일이 있는지, 노드가 연결되어 있는지 봅니다. 그래도 반복되면 숫자와 사유를 운영 담당자에게 알립니다.</td></tr><tr><td>상태 표시줄에 실행 실패</td><td>실패 문구를 그대로 읽습니다. 아래 실패 안내 읽는 법을 보고, 입력 파일, 노드 연결, 노드 옵션 순서로 확인합니다.</td></tr><tr><td>청킹 노드 옵션에 빨간 안내</td><td>&quot;정수를 입력하세요.&quot; 또는 범위 안내가 보이면 값을 고칩니다. 겹침은 청크 길이보다 작아야 합니다.</td></tr><tr><td>메타데이터 노드에 필드 안내</td><td>&quot;추출 필드를 하나 이상 추가하세요.&quot;가 보이면 고급 설정의 추출 필드에 필드를 하나 이상 넣습니다.</td></tr><tr><td>라우터 노드에 연결 안내</td><td>&quot;실행 전에 이 경로의 후속 노드를 연결하세요.&quot;가 보이면 경로마다 다음 노드를 연결합니다.</td></tr><tr><td>&quot;순환 연결은 만들 수 없습니다.&quot;</td><td>뒤 노드에서 앞 노드로 되돌아가는 연결선을 지웁니다.</td></tr></tbody></table>
 <p>플로우를 새로 열었거나 프리셋으로 만든 플로우는 입력 노드가 비어 있을 수 있으니, 실행 전에 입력 노드에 파일 이름이 보이는지 먼저 확인하세요. <strong>파이프라인 실행</strong>을 직접 누르면 위의 입력 파일 안내가 바로 나옵니다. 에이전트에게 설정 변경과 실행을 맡겼을 때는 실행이 서버에서 시작된 뒤에 실패하므로, 상태 표시줄에 입력 파일 안내 대신 시스템 오류 안내가 보일 수 있습니다. 이때도 입력 노드에 파일이 있는지부터 확인하고, 파일을 넣은 뒤 다시 요청합니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="실패-안내-읽는-법">실패 안내 읽는 법<a href="#실패-안내-읽는-법" class="hash-link" aria-label="실패 안내 읽는 법에 대한 직접 링크" title="실패 안내 읽는 법에 대한 직접 링크" translate="no">​</a></h3>
-<p>실행이 서버에서 실패하면 상태 표시줄의 &quot;실행 실패:&quot; 뒤에 사용자용 안내 문구가 보입니다. 오류를 낸 노드를 알 수 있으면 &quot;파싱:&quot;처럼 노드 이름이 앞에 붙습니다. 오류 원문에 들어 있는 내부 주소는 화면에 보이지 않습니다. 문구 끝부분으로 누가 조치할 문제인지 나눌 수 있습니다.</p>
+<p>실행이 서버에서 실패하면 상태 표시줄의 &quot;실행 실패:&quot; 뒤에 안내 문구가 보입니다. 문서 분석기나 모델 서버가 보낸 문구가 먼저 나오고, 조치 안내가 뒤의 괄호 안에 붙을 때도 있습니다. 문구 앞에는 대괄호로 묶은 숫자와 영문 코드가 붙을 수 있고, 오류를 낸 노드를 알 수 있으면 그 뒤에 &quot;파싱:&quot;처럼 노드 이름이 붙습니다. 대괄호 안의 내용은 운영 담당자가 원인을 찾는 데 쓰므로 문의할 때 그대로 전달합니다. 문구에 서버 주소가 보이면 외부에 공유하지 말고 운영 담당자에게만 전달합니다. 문구 끝부분으로 누가 조치할 문제인지 나눌 수 있습니다.</p>
 
 
 
@@ -142,7 +142,39 @@
 <p>모델을 부르는 노드(LLM 청킹, 메타데이터, 시맨틱 태그, 평가, 기본 설정의 PII, LLM 방식 필터)는 문서가 길수록 오래 걸립니다. 처음에는 짧은 문서로 결과를 확인한 뒤 긴 문서로 넓히세요. 멈춘 것 같으면 시작 시각과 문서 형식·용량, 마지막으로 완료된 노드를 기록한 뒤 <strong>파이프라인 중지</strong>를 누릅니다.</p>
 <p><strong>파이프라인 중지</strong>를 누르면 화면의 진행 표시가 멈추고 서버의 실행도 함께 취소됩니다. 취소가 받아들여지면 상태 표시줄에 &quot;실행을 취소했어요. 다시 실행할 수 있어요.&quot;가 보입니다. &quot;서버에 취소를 알리지 못했어요. 실행이 계속될 수 있어요.&quot;가 보이면 서버에서는 실행이 이어지고 있을 수 있으니, 바로 다시 실행하지 말고 잠시 뒤 플로우를 다시 열어 결과를 확인합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="저장이-거절됐다는-안내가-보일-때">저장이 거절됐다는 안내가 보일 때<a href="#저장이-거절됐다는-안내가-보일-때" class="hash-link" aria-label="저장이 거절됐다는 안내가 보일 때에 대한 직접 링크" title="저장이 거절됐다는 안내가 보일 때에 대한 직접 링크" translate="no">​</a></h2>
-<p>캔버스 위쪽에 &quot;다른 사람이 이 플로우를 먼저 저장했어요. 내 변경은 아직 저장되지 않았어요.&quot;가 보이면, 같은 플로우를 다른 사람이 먼저 고쳐 저장한 것입니다. 이 안내가 떠 있는 동안에는 자동 저장이 멈춥니다. <strong>최신으로 불러오기</strong>, <strong>다른 파이프라인으로 저장</strong>, <strong>내 변경으로 덮어쓰기</strong> 중 하나를 고릅니다. &quot;이 플로우가 삭제됐어요. 내 변경은 저장되지 않았어요.&quot;가 보이면 <strong>다른 파이프라인으로 저장</strong>으로 내 변경을 새 플로우에 남깁니다. 각 버튼의 동작은 <a class="" href="/deep-agent-platform/docs/deep-docurator/core-features/">메뉴 안내</a>의 저장 절에 있습니다.</p>
+<p>캔버스 위쪽에 &quot;다른 사람이 이 플로우를 먼저 저장했어요. 내 변경은 아직 저장되지 않았어요.&quot;가 보이면, 같은 플로우를 다른 사람이 먼저 고쳐 저장한 것입니다. 이 안내가 떠 있는 동안에는 임시저장이 멈춥니다. <strong>최신으로 불러오기</strong>, <strong>다른 파이프라인으로 저장</strong>, <strong>내 변경으로 덮어쓰기</strong> 중 하나를 고릅니다. &quot;이 플로우가 삭제됐어요. 내 변경은 저장되지 않았어요.&quot;가 보이면 <strong>다른 파이프라인으로 저장</strong>으로 내 변경을 새 플로우에 남깁니다. 각 버튼의 동작은 <a class="" href="/deep-agent-platform/docs/deep-docurator/core-features/">메뉴 안내</a>의 저장과 실행 이어 보기에 있습니다.</p>
+<p>버전 저장 창에서 &quot;다른 사용자가 먼저 저장했습니다. 화면을 새로고침한 뒤 다시 확인해 주세요.&quot;가 보이면, 그사이 현재 버전이 바뀐 것입니다. 새로고침한 뒤 <strong>파이프라인 설정</strong>의 <strong>버전</strong> 탭에서 바뀐 내용을 확인하고 다시 저장합니다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="저장-노출-보관-삭제가-되지-않을-때">저장, 노출, 보관, 삭제가 되지 않을 때<a href="#저장-노출-보관-삭제가-되지-않을-때" class="hash-link" aria-label="저장, 노출, 보관, 삭제가 되지 않을 때에 대한 직접 링크" title="저장, 노출, 보관, 삭제가 되지 않을 때에 대한 직접 링크" translate="no">​</a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>증상</th><th>확인할 것과 조치</th></tr></thead><tbody><tr><td><strong>저장</strong> 버튼이 보이지 않음</td><td>플로우의 소유자나 관리자가 아니거나 보관한 플로우입니다. 다른 사람의 플로우는 <strong>복제</strong>해 내 플로우로 만든 뒤 고칩니다.</td></tr><tr><td><strong>저장</strong> 버튼이 눌리지 않음</td><td>마우스를 올려 이유를 봅니다. &quot;끊긴 입력을 먼저 연결해 주세요&quot;이면 입력이 끊긴 노드를 다시 연결합니다.</td></tr><tr><td>&quot;먼저 저장해야 커넥터에 노출할 수 있습니다.&quot;</td><td>버전으로 저장한 적이 없는 플로우입니다. 편집기에서 <strong>저장</strong>을 누른 뒤 노출을 켭니다.</td></tr><tr><td>보관이나 삭제가 눌리지 않음</td><td>커넥터에 노출 중입니다. 노출을 먼저 끕니다. 삭제는 소유자나 관리자만 할 수 있습니다.</td></tr><tr><td>&quot;이 파이프라인은 보관되어 실행되지 않습니다.&quot;</td><td>보관한 플로우입니다. 소유자나 관리자가 안내 옆 <strong>복구</strong>를 누르면 다시 고치고 공개할 수 있습니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="완료인데-원하는-내용이-없을-때">완료인데 원하는 내용이 없을 때<a href="#완료인데-원하는-내용이-없을-때" class="hash-link" aria-label="완료인데 원하는 내용이 없을 때에 대한 직접 링크" title="완료인데 원하는 내용이 없을 때에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class="">입력 노드에서 실제로 올린 파일이 맞는지 확인합니다. 개정 전후 파일처럼 이름이 비슷하면 잘못 고르기 쉽습니다.</li>
@@ -184,15 +216,16 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="deep-connector의-청크-수가-여기와-다를-때">Deep Connector의 청크 수가 여기와 다를 때<a href="#deep-connector의-청크-수가-여기와-다를-때" class="hash-link" aria-label="Deep Connector의 청크 수가 여기와 다를 때에 대한 직접 링크" title="Deep Connector의 청크 수가 여기와 다를 때에 대한 직접 링크" translate="no">​</a></h2>
 <p>같은 문서인데 Deep Connector 문서 탭의 청크 수가 Deep Docurator 청킹 노드의 청크 수와 다르면, 그 문서가 어떤 파이프라인으로 처리됐는지부터 확인합니다.</p>
 <ol>
-<li class="">Deep Docurator에서 플로우의 <strong>파이프라인 설정</strong>을 열어 <strong>DeepConnect 배포</strong>가 켜져 있는지 봅니다. 꺼져 있으면 Deep Connector에서 이 플로우를 고를 수 없습니다.</li>
+<li class="">Deep Docurator에서 플로우의 <strong>파이프라인 설정</strong>을 열어 <strong>커넥터 노출</strong>이 켜져 있는지 봅니다. 꺼져 있으면 Deep Connector에서 이 플로우를 고를 수 없습니다.</li>
 <li class="">Deep Connector 문서 업로드에서 이 플로우를 파이프라인으로 골랐는지 봅니다.</li>
-<li class="">플로우를 고친 뒤에 올린 문서인지, 고치기 전에 올린 문서인지 확인합니다.</li>
+<li class="">고친 내용을 버전으로 저장했는지 봅니다. 편집기의 실행은 지금 캔버스를 쓰지만 Deep Connector는 현재 버전을 씁니다. 노드에 추가, 수정, 삭제 표시가 있거나 이름 옆에 저장 이력 없음이 보이면 아직 저장하지 않은 것입니다. 연결선만 바꾼 경우에는 노드에 표시가 없으므로 <strong>저장</strong> 버튼이 눌리는지도 봅니다. 눌리면 저장합니다.</li>
+<li class="">새 버전을 저장한 뒤에 올린 문서인지, 저장하기 전에 올린 문서인지 확인합니다. 예전에 올린 문서는 Deep Connector에서 다시 적재합니다.</li>
 </ol>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="문의할-때-전달할-내용">문의할 때 전달할 내용<a href="#문의할-때-전달할-내용" class="hash-link" aria-label="문의할 때 전달할 내용에 대한 직접 링크" title="문의할 때 전달할 내용에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class="">플로우 이름과 발생 시각</li>
 <li class="">입력 파일 이름, 형식, 용량</li>
-<li class="">상태 표시줄이나 노드에 보인 문구 그대로</li>
+<li class="">상태 표시줄이나 노드에 보인 문구 그대로(대괄호 안의 숫자와 코드 포함)</li>
 <li class="">마지막으로 바꾼 노드와 값(예: 청킹 노드 최대 청크 길이 1000에서 500)</li>
 <li class="">기대한 내용과 실제로 보인 청크 번호</li>
 </ul>
@@ -202,6 +235,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/input-formats/">입력 노드와 지원 파일 형식</a> — 형식과 용량 한도</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/results-export/">결과 확인과 내보내기</a> — 노드별 결과를 여는 곳</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/agent-chat/">에이전트로 플로우 만들기</a> — 에이전트가 바꾼 뒤 실행이 실패할 때</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/case-privacy-masking/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">사례: 고객 문의 기록 개인정보 가리기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#파일이-올라가지-않을-때" class="table-of-contents__link toc-highlight">파일이 올라가지 않을 때</a></li><li><a href="#실행이-시작되지-않거나-바로-실패할-때" class="table-of-contents__link toc-highlight">실행이 시작되지 않거나 바로 실패할 때</a><ul><li><a href="#실패-안내-읽는-법" class="table-of-contents__link toc-highlight">실패 안내 읽는 법</a></li></ul></li><li><a href="#실행-중-오래-멈춰-있을-때" class="table-of-contents__link toc-highlight">실행 중 오래 멈춰 있을 때</a></li><li><a href="#저장이-거절됐다는-안내가-보일-때" class="table-of-contents__link toc-highlight">저장이 거절됐다는 안내가 보일 때</a></li><li><a href="#완료인데-원하는-내용이-없을-때" class="table-of-contents__link toc-highlight">완료인데 원하는 내용이 없을 때</a></li><li><a href="#메타데이터-값이-비어-있거나-틀릴-때" class="table-of-contents__link toc-highlight">메타데이터 값이 비어 있거나 틀릴 때</a></li><li><a href="#원본-문서-보기가-열리지-않을-때" class="table-of-contents__link toc-highlight">원본 문서 보기가 열리지 않을 때</a></li><li><a href="#deep-connector의-청크-수가-여기와-다를-때" class="table-of-contents__link toc-highlight">Deep Connector의 청크 수가 여기와 다를 때</a></li><li><a href="#문의할-때-전달할-내용" class="table-of-contents__link toc-highlight">문의할 때 전달할 내용</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/case-privacy-masking/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">사례: 고객 문의 기록 개인정보 가리기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#파일이-올라가지-않을-때" class="table-of-contents__link toc-highlight">파일이 올라가지 않을 때</a></li><li><a href="#실행이-시작되지-않거나-바로-실패할-때" class="table-of-contents__link toc-highlight">실행이 시작되지 않거나 바로 실패할 때</a><ul><li><a href="#실패-안내-읽는-법" class="table-of-contents__link toc-highlight">실패 안내 읽는 법</a></li></ul></li><li><a href="#실행-중-오래-멈춰-있을-때" class="table-of-contents__link toc-highlight">실행 중 오래 멈춰 있을 때</a></li><li><a href="#저장이-거절됐다는-안내가-보일-때" class="table-of-contents__link toc-highlight">저장이 거절됐다는 안내가 보일 때</a></li><li><a href="#저장-노출-보관-삭제가-되지-않을-때" class="table-of-contents__link toc-highlight">저장, 노출, 보관, 삭제가 되지 않을 때</a></li><li><a href="#완료인데-원하는-내용이-없을-때" class="table-of-contents__link toc-highlight">완료인데 원하는 내용이 없을 때</a></li><li><a href="#메타데이터-값이-비어-있거나-틀릴-때" class="table-of-contents__link toc-highlight">메타데이터 값이 비어 있거나 틀릴 때</a></li><li><a href="#원본-문서-보기가-열리지-않을-때" class="table-of-contents__link toc-highlight">원본 문서 보기가 열리지 않을 때</a></li><li><a href="#deep-connector의-청크-수가-여기와-다를-때" class="table-of-contents__link toc-highlight">Deep Connector의 청크 수가 여기와 다를 때</a></li><li><a href="#문의할-때-전달할-내용" class="table-of-contents__link toc-highlight">문의할 때 전달할 내용</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
