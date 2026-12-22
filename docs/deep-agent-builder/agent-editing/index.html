@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">에이전트 수정 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="에이전트 수정 | Deep Platform"><meta data-rh="true" name="description" content="에이전트를 쓰다 보면 지침에 규칙을 더하거나, 모델과 연결 항목을 바꾸거나, 답이 달라진 원인을 찾아 이전 상태로 돌아가야 할 때가 있습니다. 이 페이지는 에이전트 편집 화면의 메뉴를 헤더, 가운데 편집 영역, 오른쪽 탭 순서로 설명하고, 김그루 사원이 주간 업무 보고서 도우미의 지침에 규칙을 더해 새 버전으로 저장하고 되돌리는 과정을 따라 합니다."><meta data-rh="true" property="og:description" content="에이전트를 쓰다 보면 지침에 규칙을 더하거나, 모델과 연결 항목을 바꾸거나, 답이 달라진 원인을 찾아 이전 상태로 돌아가야 할 때가 있습니다. 이 페이지는 에이전트 편집 화면의 메뉴를 헤더, 가운데 편집 영역, 오른쪽 탭 순서로 설명하고, 김그루 사원이 주간 업무 보고서 도우미의 지침에 규칙을 더해 새 버전으로 저장하고 되돌리는 과정을 따라 합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트 수정","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.3bea4bab.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.e812825e.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.0ddcd06c.js" defer="defer"></script>
 </head>
 <body>
@@ -475,7 +475,8 @@
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>모델</strong></td><td>연결된 모델(예: OpenAI/GPT-4.1)입니다.</td><td>어떤 모델로 답하는지 확인할 때</td></tr><tr><td>2</td><td><strong>서브 에이전트</strong></td><td>연결된 서브에이전트와 <strong>서브에이전트 추가</strong> 버튼입니다. 비어 있으면 &quot;No sub-agents&quot;가 보입니다. 서브에이전트를 누르면 그 에이전트의 에이전트 편집 화면으로 이동할지 묻습니다.</td><td>서브에이전트 설정을 바로 고치러 갈 때</td></tr><tr><td>3</td><td><strong>미들웨어</strong></td><td>연결된 미들웨어와 <strong>미들웨어 추가</strong> 버튼입니다. 비어 있으면 &quot;미들웨어 없음&quot;이 보입니다.</td><td>안전장치를 걸 때</td></tr><tr><td>4</td><td><strong>기본 레이아웃</strong></td><td>상자 위치를 처음 배치로 되돌립니다.</td><td>상자를 끌어 옮기다 배치가 흐트러졌을 때</td></tr></tbody></table>
 <p>비주얼 보기의 <strong>도구 추가</strong> 창에서 사용 권한이 없는 도구는 목록에 흐리게 보입니다. 그런 도구를 고르면 오른쪽 <strong>도구 추가</strong> 버튼이 눌리지 않고, 버튼에 마우스를 올리면 &quot;사용 권한이 없습니다. 관리자에게 문의하세요.&quot;가 보입니다. <strong>스킬 추가</strong> 창은 &quot;스킬 검색...&quot; 칸으로 스킬을 찾고, 목록의 스킬마다 파일 개수(예: &quot;3개 파일&quot;)와 함께 <strong>에셋</strong> 화면 <strong>스킬</strong> 탭과 같은 상태 표시(설치한 스킬은 <strong>설치</strong>, 배포한 스킬은 배포 상태)가 붙습니다. 검색어와 맞는 스킬이 없으면 &quot;검색 결과가 없습니다&quot;, 스킬을 고르기 전에는 &quot;스킬을 선택하면 상세 정보를 볼 수 있습니다&quot;가 보입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="오른쪽-탭">오른쪽 탭<a href="#오른쪽-탭" class="hash-link" aria-label="오른쪽 탭에 대한 직접 링크" title="오른쪽 탭에 대한 직접 링크" translate="no">​</a></h2>
-<p>오른쪽 탭은 일곱 개입니다. 구성을 고치고 시험하는 탭(Fix 에이전트, 테스트)과 에이전트에 딸린 설정을 다루는 탭(오프너, 파일, 스킬, 스케줄, 설정)으로 나뉩니다.</p>
+<p>오른쪽 탭에는 구성을 고치고 시험하는 탭(Fix 에이전트, 테스트), 에이전트에 딸린 설정을 다루는 탭(오프너, 파일, 스킬, 스케줄, 메모리, 설정), 운영 상태를 살피는 탭(모니터링, 평가)이 있습니다.</p>
+<p>최신 화면에서는 탭 이름과 자리가 이 페이지의 그림과 조금 다릅니다. <strong>Fix 에이전트</strong> 탭은 <strong>대화로 수정</strong>으로, <strong>설정</strong> 탭은 <strong>에이전트 설정</strong>으로 보입니다. <strong>에이전트 설정</strong>과 <strong>메모리</strong>는 탭 줄 오른쪽 끝의 <strong>더보기</strong>를 눌러 엽니다. <strong>모니터링</strong>, <strong>평가</strong>, <strong>메모리</strong>는 그림을 찍은 뒤에 생긴 탭이라 그림에는 없습니다.</p>
 
 
 
@@ -521,7 +522,22 @@
 
 
 
-<table><thead><tr><th>탭</th><th>하는 일</th><th>자세한 설명</th></tr></thead><tbody><tr><td><strong>Fix 에이전트</strong></td><td>자연어로 요청하면 지침과 구성을 대신 고칩니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/fix-agent/">Fix 에이전트</a></td></tr><tr><td><strong>테스트</strong></td><td>에이전트 편집 화면 안에서 에이전트와 시험 대화를 합니다. 지침은 저장한 내용으로 답합니다.</td><td>아래 테스트 절</td></tr><tr><td><strong>오프너</strong></td><td>새 대화 화면에 보일 예시 질문을 최대 12개까지 관리합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/chat-opener/">챗 오프너</a></td></tr><tr><td><strong>파일</strong></td><td>에이전트가 늘 참고할 파일을 올립니다.</td><td>아래 파일 절</td></tr><tr><td><strong>스킬</strong></td><td>에이전트가 쓸 스킬을 켜고 끕니다.</td><td>아래 스킬 절</td></tr><tr><td><strong>스케줄</strong></td><td>정해진 시간에 에이전트를 자동 실행합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/scheduling/">스케줄링과 백그라운드 모드</a></td></tr><tr><td><strong>설정</strong></td><td>에이전트 모드와 실행 설정을 바꿉니다.</td><td>아래 설정 탭 절</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>탭</th><th>하는 일</th><th>자세한 설명</th></tr></thead><tbody><tr><td><strong>Fix 에이전트</strong></td><td>자연어로 요청하면 지침과 구성을 대신 고칩니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/fix-agent/">Fix 에이전트</a></td></tr><tr><td><strong>테스트</strong></td><td>에이전트 편집 화면 안에서 에이전트와 시험 대화를 합니다. 지침은 저장한 내용으로 답합니다.</td><td>아래 테스트 절</td></tr><tr><td><strong>오프너</strong></td><td>새 대화 화면에 보일 예시 질문을 최대 12개까지 관리합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/chat-opener/">챗 오프너</a></td></tr><tr><td><strong>파일</strong></td><td>에이전트가 늘 참고할 파일을 올립니다.</td><td>아래 파일 절</td></tr><tr><td><strong>스킬</strong></td><td>에이전트가 쓸 스킬을 켜고 끕니다.</td><td>아래 스킬 절</td></tr><tr><td><strong>스케줄</strong></td><td>정해진 시간에 에이전트를 자동 실행합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/scheduling/">스케줄링과 백그라운드 모드</a></td></tr><tr><td><strong>메모리</strong></td><td>이 에이전트에만 적용되는 메모리를 켜고 끄거나 내용을 고칩니다. <strong>에셋</strong> 화면의 내 계정 메모리와는 따로 관리합니다.</td><td>—</td></tr><tr><td><strong>설정</strong></td><td>에이전트 모드와 실행 설정을 바꿉니다.</td><td>아래 설정 탭 절</td></tr><tr><td><strong>모니터링</strong></td><td>내가 이 에이전트를 실행한 횟수, 성공률, 오류, 평균 응답과 최근 실행 기록을 봅니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/monitoring/">모니터링과 실행 상태 확인</a></td></tr><tr><td><strong>평가</strong></td><td>이 에이전트의 평가를 편집 화면 안에서 봅니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-overview/">에이전트 평가 개요</a></td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="테스트">테스트<a href="#테스트" class="hash-link" aria-label="테스트에 대한 직접 링크" title="테스트에 대한 직접 링크" translate="no">​</a></h3>
 <p>테스트 탭에서는 에이전트 편집 화면을 떠나지 않고 에이전트에게 질문해 봅니다. 지침을 고친 뒤 같은 질문을 다시 보내 답이 바뀌었는지 확인할 때 씁니다. 테스트 탭은 저장된 지침으로 답하므로, 지침을 고쳤으면 헤더의 <strong>저장</strong>을 누른 뒤 보냅니다. 도구, 모델처럼 바꾸는 즉시 반영되는 항목은 저장하지 않아도 바로 시험에 쓰입니다.</p>
 <p>처음에는 &quot;주간 업무 보고서 도우미 테스트&quot;처럼 에이전트 이름이 들어간 제목과 &quot;에이전트와 테스트 대화를 시작하세요&quot;가 보이고, 오프너 탭에 넣은 예시 질문(예: &quot;이번 주 핵심 성과를 알려줘.&quot;, &quot;업무별 진행 상황 표를 보여줘.&quot;, &quot;다음 주 계획은 어떻게 돼?&quot;)이 버튼으로 나옵니다. 예시 질문을 누르거나 &quot;에이전트를 테스트해 보세요...&quot; 입력란에 질문을 적고 <strong>전송</strong>을 누릅니다. Enter로 보내고 Shift + Enter로 줄을 바꾸며, <strong>파일 업로드</strong>로 파일을 함께 첨부할 수 있습니다. 오른쪽 위 <strong>새 대화</strong>(마우스를 올리면 &quot;새 테스트 스레드&quot;)는 시험 대화를 새로 시작합니다.</p>
