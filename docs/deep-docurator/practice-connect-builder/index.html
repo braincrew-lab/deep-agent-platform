@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 실습 6: 에이전트·지식과 연결하는 흐름 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 실습 6: 에이전트·지식과 연결하는 흐름 | Deep Platform"><meta data-rh="true" name="description" content="Deep Docurator에서 만든 흐름은 Deep Connector(지식)의 문서 처리 방식이 되고, 그 지식은 Deep Agent Builder(에이전트)가 검색 도구로 씁니다. 이 실습은 사내 규정용 흐름을 만들어 배포하고, 새 출장비 규정을 그 흐름으로 지식에 올린 뒤, &quot;사내 규정 Q\&amp;A 비서&quot; 에이전트가 새 규정을 근거로 답하는지 확인합니다. 세 제품을 잇는 전체 흐름을 한 번에 익히는 실습입니다."><meta data-rh="true" property="og:description" content="Deep Docurator에서 만든 흐름은 Deep Connector(지식)의 문서 처리 방식이 되고, 그 지식은 Deep Agent Builder(에이전트)가 검색 도구로 씁니다. 이 실습은 사내 규정용 흐름을 만들어 배포하고, 새 출장비 규정을 그 흐름으로 지식에 올린 뒤, &quot;사내 규정 Q\&amp;A 비서&quot; 에이전트가 새 규정을 근거로 답하는지 확인합니다. 세 제품을 잇는 전체 흐름을 한 번에 익히는 실습입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 6: 에이전트·지식과 연결","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.db6d150a.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.a2889764.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.e9213ba5.js" defer="defer"></script>
 </head>
 <body>
@@ -44,7 +44,7 @@
 
 
 
-<table><thead><tr><th>순서</th><th>제품</th><th>하는 일</th></tr></thead><tbody><tr><td>1</td><td>Deep Docurator</td><td>규정용 흐름을 만들고 <strong>DeepConnect 배포</strong>로 공개합니다.</td></tr><tr><td>2</td><td>Deep Connector</td><td>컬렉션에 문서를 올릴 때 그 흐름을 골라 청크와 메타데이터를 만듭니다.</td></tr><tr><td>3</td><td>Deep Agent Builder</td><td>에이전트가 Deep Connector 검색 도구(MCP)로 청크를 찾아 근거로 답합니다.</td></tr></tbody></table>
+<table><thead><tr><th>순서</th><th>제품</th><th>하는 일</th></tr></thead><tbody><tr><td>1</td><td>Deep Docurator</td><td>규정용 흐름을 만들어 버전으로 저장하고 <strong>커넥터 노출</strong>로 공개합니다.</td></tr><tr><td>2</td><td>Deep Connector</td><td>컬렉션에 문서를 올릴 때 그 흐름을 골라 청크와 메타데이터를 만듭니다.</td></tr><tr><td>3</td><td>Deep Agent Builder</td><td>에이전트가 Deep Connector 검색 도구(MCP)로 청크를 찾아 근거로 답합니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="목표">목표<a href="#목표" class="hash-link" aria-label="목표에 대한 직접 링크" title="목표에 대한 직접 링크" translate="no">​</a></h2>
 
 
@@ -101,7 +101,8 @@
 <li class=""><strong>빈 캔버스</strong>로 새 플로우를 만듭니다. 이름: 사내 규정 조항 청킹. Deep Connector의 파이프라인 목록에 이 이름이 보입니다.</li>
 <li class="">입력 → 파싱 → 청킹 → 메타데이터를 놓고 잇습니다.</li>
 <li class="">아래 값으로 설정한 뒤 출장비규정-2026.pdf로 한 번 실행해 결과를 확인합니다.</li>
-<li class=""><strong>파이프라인 설정</strong>에서 <strong>DeepConnect 배포</strong>를 켜고 <strong>저장</strong>합니다. 화면은 <a class="" href="/deep-agent-platform/docs/deep-docurator/practice-batch/">실습 4</a>의 2단계와 같습니다.</li>
+<li class="">편집기 위쪽 <strong>저장</strong>을 누릅니다. &quot;v1 버전으로 저장&quot; 창이 열리면 <strong>변경 사유</strong>에 &quot;사내 규정 조항 청킹 첫 버전&quot;을 적고 <strong>저장</strong>을 누릅니다.</li>
+<li class="">톱니바퀴 <strong>파이프라인 설정</strong>을 누르고 화면 위쪽 <strong>커넥터 노출</strong> 스위치를 켭니다. 누르는 즉시 적용됩니다. 순서는 <a class="" href="/deep-agent-platform/docs/deep-docurator/practice-batch/">실습 4</a>의 2단계와 같습니다.</li>
 </ol>
 
 
@@ -238,10 +239,10 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>업로드 화면의 파이프라인 목록에 흐름이 없습니다.</td><td>배포 스위치를 켜고 저장하지 않았습니다.</td><td>1단계 4번을 다시 하고 업로드 화면을 새로 엽니다.</td></tr><tr><td>기본 파이프라인으로 올라갔습니다.</td><td>업로드 화면에서 파이프라인을 바꾸지 않았습니다.</td><td>문서의 <strong>다시 적재</strong>에서 파이프라인을 바꿔 다시 처리합니다.</td></tr><tr><td>에이전트가 문서를 찾지 못한다고 답합니다.</td><td>에이전트의 검색 도구가 이 컬렉션을 읽을 권한이 없거나 처리가 끝나지 않았습니다.</td><td>문서 목록의 청크 수가 채워졌는지, MCP 토큰의 컬렉션 범위에 사내 규정이 있는지 확인합니다.</td></tr><tr><td>답이 원본과 다릅니다.</td><td>청크가 조건 문장 중간에서 잘렸습니다.</td><td>흐름의 청크 크기를 키우거나 전략을 바꾸고 문서를 다시 적재합니다.</td></tr></tbody></table>
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>업로드 화면의 파이프라인 목록에 흐름이 없습니다.</td><td>버전으로 저장하지 않았거나 <strong>커넥터 노출</strong>을 켜지 않았습니다.</td><td>설정 화면의 <strong>커넥터 노출</strong> 스위치가 눌리지 않으면 1단계 4번부터, 눌리면 5번만 다시 한 뒤 업로드 화면을 새로 엽니다.</td></tr><tr><td>기본 파이프라인으로 올라갔습니다.</td><td>업로드 화면에서 파이프라인을 바꾸지 않았습니다.</td><td>문서의 <strong>다시 적재</strong>에서 파이프라인을 바꿔 다시 처리합니다.</td></tr><tr><td>에이전트가 문서를 찾지 못한다고 답합니다.</td><td>에이전트의 검색 도구가 이 컬렉션을 읽을 권한이 없거나 처리가 끝나지 않았습니다.</td><td>문서 목록의 청크 수가 채워졌는지, MCP 토큰의 컬렉션 범위에 사내 규정이 있는지 확인합니다.</td></tr><tr><td>답이 원본과 다릅니다.</td><td>청크가 조건 문장 중간에서 잘렸습니다.</td><td>흐름의 청크 크기를 키우거나 전략을 바꾸고, <strong>저장</strong>으로 새 버전을 만든 뒤 문서를 다시 적재합니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
-<li class="">메타데이터의 규정항목 필드에 허용 값(일비, 숙박비, 사전 승인, 정산 기한, 교통)을 넣고 다시 적재해, Deep Connector 검색 화면의 메타데이터 필터로 쓰는지 보세요.</li>
+<li class="">메타데이터의 규정항목 필드에 허용 값(일비, 숙박비, 사전 승인, 정산 기한, 교통)을 넣고 <strong>저장</strong>으로 새 버전을 만든 뒤 다시 적재해, Deep Connector 검색 화면의 메타데이터 필터로 쓰는지 보세요.</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/practice-pii-cleanup/">실습 8</a>의 개인정보 가리기 흐름을 고객지원 컬렉션에 배포해, 에이전트 답변에 고객 이름이 나오지 않는지 확인하세요.</li>
 <li class="">같은 질문을 옛 규정(출장비규정-2025.pdf)도 올린 상태에서 물어 두 규정이 섞이지 않는지 점검하세요.</li>
 </ol>
