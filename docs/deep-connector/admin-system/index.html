@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 관리자: 시스템 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 관리자: 시스템 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 Deep Connector 전체에 걸리는 운영 화면 네 가지를 다룹니다. 관리자 사이드바의 모니터링에 있는 저장공간과 감사 로그, 설정에 있는 브랜드 설정과 시스템 설정입니다. 예시는 AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 각 화면에서 무엇을 확인하고 바꾸는지 보여 줍니다."><meta data-rh="true" property="og:description" content="이 페이지는 Deep Connector 전체에 걸리는 운영 화면 네 가지를 다룹니다. 관리자 사이드바의 모니터링에 있는 저장공간과 감사 로그, 설정에 있는 브랜드 설정과 시스템 설정입니다. 예시는 AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 각 화면에서 무엇을 확인하고 바꾸는지 보여 줍니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"관리자: 시스템","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-system"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.5f53b721.js" defer="defer"></script>
-<script src="/deep-agent-platform/assets/js/main.495900a7.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.cf4f93d3.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/main.17a5d2c8.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -15,7 +15,7 @@
 <p>이 페이지는 Deep Connector 전체에 걸리는 운영 화면 네 가지를 다룹니다. 관리자 사이드바의 <strong>모니터링</strong>에 있는 <strong>저장공간</strong>과 <strong>감사 로그</strong>, <strong>설정</strong>에 있는 <strong>브랜드 설정</strong>과 <strong>시스템 설정</strong>입니다. 예시는 AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 각 화면에서 무엇을 확인하고 바꾸는지 보여 줍니다.</p>
 <p><strong>이 페이지에서 할 수 있는 일</strong></p>
 <ul>
-<li class="">팀스페이스와 사용자별 저장 용량을 확인합니다.</li>
+<li class="">폴더와 컬렉션별 저장 용량을 확인하고 CSV 파일로 내보냅니다.</li>
 <li class="">누가 언제 무엇을 했는지 감사 로그에서 찾습니다.</li>
 <li class="">제품명, 회사명, 색상 같은 화면 브랜드를 바꿉니다.</li>
 <li class="">로그인 없이 원본을 여는 문서 링크의 유효시간, 청크 메타데이터 기본값, 전역 검색 필터, 에이전트 검색 도구의 기본 검색 방식을 정합니다.</li>
@@ -47,8 +47,7 @@
 
 <table><thead><tr><th>항목</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td><strong>모니터링</strong></td><td><strong>사용량</strong> 구획의 <strong>저장공간</strong>, <strong>감사</strong> 구획의 <strong>감사 로그</strong></td><td>저장 용량 현황과 작업 기록 화면입니다.</td><td>용량을 점검하거나 작업 이력을 추적할 때</td></tr><tr><td><strong>설정</strong></td><td><strong>브랜드 설정</strong>, <strong>시스템 설정</strong></td><td>화면 브랜드와 배포 전체 설정 화면입니다.</td><td>회사 로고·이름을 바꾸거나 링크 유효시간을 정할 때</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="저장공간">저장공간<a href="#저장공간" class="hash-link" aria-label="저장공간에 대한 직접 링크" title="저장공간에 대한 직접 링크" translate="no">​</a></h2>
-<p><strong>모니터링</strong> &gt; <strong>저장공간</strong>은 문서가 차지하는 용량을 팀스페이스별, 사용자별로 보여 줍니다.</p>
-<p><span class="manual-shot" role="figure" aria-label="저장공간"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/admin-storage-ed227acebce0402e10042b15c9c81670.png" target="_blank" rel="noopener"><img width="2079" height="1508" src="/deep-agent-platform/assets/images/admin-storage-ed227acebce0402e10042b15c9c81670.png" alt="총 사용량, 팀스페이스별 사용량, 저장공간 상위 사용자 표에 번호를 붙인 저장공간 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">저장공간</span></span></p>
+<p><strong>모니터링</strong> &gt; <strong>저장공간</strong>은 문서가 차지하는 용량을 폴더와 컬렉션별로 보여 줍니다. 맨 위 줄에 전체 합계, 컬렉션 수, 문서 수와 집계 시각이 나오고, 그 아래에 도구 줄과 표가 있습니다.</p>
 
 
 
@@ -78,9 +77,46 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>총 사용량</td><td>모든 문서 원본이 차지하는 용량입니다.</td><td>저장소 증설 시기를 가늠할 때</td></tr><tr><td>2</td><td>팀스페이스별</td><td>팀스페이스마다 쓴 용량과 한도, 사용률 막대입니다. 사용률이 80% 이상이면 노란색, 100% 이상이면 빨간색으로 바뀝니다. 팀스페이스 기능을 쓰는 배포에서만 보입니다.</td><td>한도에 가까운 부서를 찾을 때</td></tr><tr><td>3</td><td>저장공간 상위 사용자</td><td>용량을 많이 쓰는 사용자 순서로 이메일, 사용량, 한도, 사용률을 보여 줍니다.</td><td>대용량 파일을 많이 올린 사용자를 찾을 때</td></tr></tbody></table>
-<p>한도를 바꾸는 곳은 이 화면이 아니라 <a class="" href="/deep-agent-platform/docs/deep-connector/admin-users/">사용자와 팀스페이스</a>입니다.</p>
-<p><strong>이럴 때 쓰세요</strong>: 김그루 사원이 &quot;AI혁신팀 업로드가 막혔다&quot;고 알려 오면, 강혁신 팀장은 먼저 저장공간에서 AI혁신팀 막대가 찼는지 보고, 찼다면 팀스페이스 상세에서 한도를 올립니다.</p>
+
+<table><thead><tr><th>도구</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td><strong>폴더, 컬렉션 이름 검색</strong></td><td>이름에 검색어가 든 폴더와 컬렉션, 그리고 그 위 폴더만 남깁니다. 폴더의 합계는 검색과 상관없이 전체 값입니다.</td><td>특정 컬렉션의 용량만 볼 때</td></tr><tr><td><strong>집계 대상</strong></td><td>합계에 넣을 저장소를 고릅니다. <strong>NAS</strong>(원본 파일)는 항상 들어가고, <strong>RDB</strong>(데이터베이스)와 <strong>VDB</strong>(벡터 저장소)는 눌러서 더합니다.</td><td>원본 파일 말고도 얼마나 쓰는지 가늠할 때</td></tr><tr><td><strong>모두 펼치기</strong>·<strong>모두 접기</strong></td><td>폴더를 한꺼번에 펼치거나 접습니다.</td><td>하위 컬렉션까지 훑을 때</td></tr><tr><td><strong>내보내기</strong></td><td>표를 CSV 파일로 내려받습니다. 접어 둔 폴더의 내용도 들어가고, 검색 중이면 화면에 남은 폴더와 컬렉션만 들어갑니다.</td><td>용량 현황을 보고할 때</td></tr></tbody></table>
+<p>NAS 용량은 지금 파일과 교체하고 남은 이전 버전 파일의 크기를 더한 값입니다. RDB와 VDB 용량은 문서, 요소, 청크 수로 계산한 추정값이라 실제 사용량과 다를 수 있습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>열</th><th>내용</th></tr></thead><tbody><tr><td><strong>이름</strong></td><td>폴더와 컬렉션입니다. 폴더 행을 누르면 펼치거나 접고, 컬렉션 행을 누르면 그 컬렉션이 열립니다.</td></tr><tr><td><strong>컬렉션</strong>·<strong>문서</strong></td><td>컬렉션 수와 문서 수입니다. 폴더는 하위 폴더까지 더한 값입니다.</td></tr><tr><td><strong>NAS</strong></td><td>원본 파일 용량입니다.</td></tr><tr><td><strong>RDB (추정)</strong>·<strong>VDB (추정)</strong>·<strong>합계</strong></td><td>집계 대상에서 RDB나 VDB를 고르면 고른 저장소의 열과 합계 열이 나타납니다.</td></tr><tr><td><strong>전체 대비</strong></td><td>집계 대상에 고른 저장소의 전체 합에서 차지하는 비율과 막대입니다.</td></tr><tr><td><strong>최근 적재</strong></td><td>그 폴더나 컬렉션에 가장 최근에 등록된 문서의 등록 시각입니다. 기존 문서를 다시 적재해도 바뀌지 않습니다.</td></tr></tbody></table>
+<p>처음에는 용량이 큰 순서로 나옵니다. <strong>전체 대비</strong>를 뺀 열 제목을 누르면 그 열로 정렬하고, 다시 누르면 순서가 뒤집힙니다.</p>
+<p>팀스페이스별, 사용자별 사용량과 한도는 이 화면이 아니라 <a class="" href="/deep-agent-platform/docs/deep-connector/admin-users/">사용자와 팀스페이스</a>에서 보고 바꿉니다.</p>
+<p><strong>이럴 때 쓰세요</strong>: 저장소 증설을 검토하는 강혁신 팀장은 용량이 가장 큰 폴더를 펼쳐 어느 컬렉션이 자리를 차지하는지 보고, <strong>내보내기</strong>로 받은 CSV를 증설 요청서에 붙입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="감사-로그">감사 로그<a href="#감사-로그" class="hash-link" aria-label="감사 로그에 대한 직접 링크" title="감사 로그에 대한 직접 링크" translate="no">​</a></h2>
 <p><strong>모니터링</strong> &gt; <strong>감사 로그</strong>는 Deep Connector에서 일어난 조회·변경 작업을 최신 기록부터 보여 줍니다. 처음 열면 최근 7일 기록이 한 쪽에 20건씩 나옵니다.</p>
 <p>화면 맨 위 도구 줄은 왼쪽부터 검색칸, <strong>필터</strong> 버튼, 걸려 있는 조건, 보기 전환 순서입니다.</p>
