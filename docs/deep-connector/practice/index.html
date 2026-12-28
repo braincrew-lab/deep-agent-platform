@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 실습 묶음 안내 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 실습 묶음 안내 | Deep Platform"><meta data-rh="true" name="description" content="이 묶음은 컬렉션을 하나 새로 만들어 문서를 올리는 것부터, 청크 확인, 검색과 AI 답변, RAG 평가, MCP 토큰 발급, Deep Agent Builder 에이전트 연결까지 여섯 가지 실습을 한 흐름으로 잇습니다. 앞 실습에서 만든 컬렉션과 토큰을 다음 실습이 그대로 이어 씁니다. 실습마다 목표, 준비물, 단계별 화면과 번호 표, 설정값 표, 실제 결과, 흔한 실수, 응용 과제가 있습니다. 예시 인물은 브레인크루 AI혁신팀 김그루 사원이고, 회의록과 보고서, 계약서의 회사와 금액은 모두 연습용 가상 자료입니다."><meta data-rh="true" property="og:description" content="이 묶음은 컬렉션을 하나 새로 만들어 문서를 올리는 것부터, 청크 확인, 검색과 AI 답변, RAG 평가, MCP 토큰 발급, Deep Agent Builder 에이전트 연결까지 여섯 가지 실습을 한 흐름으로 잇습니다. 앞 실습에서 만든 컬렉션과 토큰을 다음 실습이 그대로 이어 씁니다. 실습마다 목표, 준비물, 단계별 화면과 번호 표, 설정값 표, 실제 결과, 흔한 실수, 응용 과제가 있습니다. 예시 인물은 브레인크루 AI혁신팀 김그루 사원이고, 회의록과 보고서, 계약서의 회사와 금액은 모두 연습용 가상 자료입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 묶음 안내","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/practice"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.c86791b7.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.fce1fcd0.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -156,7 +156,15 @@
 
 
 
-<table><thead><tr><th>하고 싶은 일</th><th>방법</th></tr></thead><tbody><tr><td>컬렉션 열기</td><td>사이드바 <strong>컬렉션</strong>에서 컬렉션 이름을 누릅니다. <strong>문서</strong> 탭이 먼저 열립니다.</td></tr><tr><td>실험 메뉴 열기</td><td>사이드바 <strong>실험</strong>을 눌러 펼치고 <strong>검색</strong>, <strong>RAG 진단</strong>, <strong>RAG 평가</strong>, <strong>MCP 도구 테스트</strong> 중에서 고릅니다. 처음이면 실험 공간 안내의 세 항목을 확인합니다.</td></tr><tr><td>바꾼 설정 저장</td><td>화면 아래에 나타나는 <strong>저장</strong>을 누릅니다. &quot;컬렉션이 성공적으로 수정되었습니다&quot;가 나오면 저장된 것입니다.</td></tr><tr><td>처리 상태 보기</td><td>문서 목록의 청크 수가 0보다 크면 처리가 끝난 것입니다. 빨간 경고 표시는 처리 실패입니다.</td></tr><tr><td>화면 공유 전 가리기</td><td>이메일, 토큰, 커넥션 ID가 보이는 칸은 캡처나 화면 공유 전에 가립니다.</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+<table><thead><tr><th>하고 싶은 일</th><th>방법</th></tr></thead><tbody><tr><td>컬렉션 열기</td><td>사이드바 <strong>컬렉션</strong>에서 컬렉션 이름을 누릅니다. <strong>문서</strong> 탭이 먼저 열립니다.</td></tr><tr><td>다른 컬렉션으로 가기</td><td>탭 줄 맨 앞의 <strong>컬렉션 목록</strong>을 누르면 지금 컬렉션이 든 폴더의 목록이 열립니다. 화면이 넓어 왼쪽에 폴더 트리가 보이면 거기서 다른 컬렉션을 바로 눌러도 됩니다.</td></tr><tr><td>실험 메뉴 열기</td><td>사이드바 <strong>실험</strong>을 누르면 검색 화면이 열리고 사이드바가 <strong>검색</strong>, <strong>RAG 진단</strong>, <strong>RAG 평가</strong>, <strong>MCP 도구 테스트</strong> 목록으로 바뀝니다. 여기서 고릅니다. 처음이면 실험 공간 안내의 세 항목을 먼저 확인합니다.</td></tr><tr><td>실험 메뉴에서 나오기</td><td>목록 맨 위에 왼쪽 화살표와 함께 보이는 <strong>실험</strong>을 누르면 <strong>컬렉션</strong>이 있는 기본 메뉴로 돌아갑니다. 보고 있던 화면은 그대로입니다.</td></tr><tr><td>바꾼 설정 저장</td><td>화면 아래에 나타나는 <strong>저장</strong>을 누릅니다. &quot;컬렉션이 성공적으로 수정되었습니다&quot;가 나오면 저장된 것입니다.</td></tr><tr><td>처리 상태 보기</td><td>문서 목록의 청크 수가 0보다 크면 처리가 끝난 것입니다. 빨간 경고 표시는 처리 실패입니다.</td></tr><tr><td>화면 공유 전 가리기</td><td>이메일, 토큰, 커넥션 ID가 보이는 칸은 캡처나 화면 공유 전에 가립니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="연습-파일-만들기">연습 파일 만들기<a href="#연습-파일-만들기" class="hash-link" aria-label="연습 파일 만들기에 대한 직접 링크" title="연습 파일 만들기에 대한 직접 링크" translate="no">​</a></h2>
 <p>실습 1에서 올리는 파일 12개입니다. 내용만 비슷하면 이름과 수치는 바꿔도 됩니다. 실제 고객 정보나 영업 비밀이 들어 있는 문서로 연습하지 마세요.</p>
 
