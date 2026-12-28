@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">스킬 만들기와 업로드 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/custom-skills/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="스킬 만들기와 업로드 | Deep Platform"><meta data-rh="true" name="description" content="스킬은 에이전트가 일하는 순서와 기준을 적어 둔 업무 매뉴얼 파일입니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 팀 공통 &quot;브레인크루 보고서 작성 규칙&quot;을 스킬로 올리고, 에이전트에 연결해 대화에서 쓰고, 팀원과 나누거나 ZIP으로 내보내는 과정을 화면 순서대로 설명합니다."><meta data-rh="true" property="og:description" content="스킬은 에이전트가 일하는 순서와 기준을 적어 둔 업무 매뉴얼 파일입니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 팀 공통 &quot;브레인크루 보고서 작성 규칙&quot;을 스킬로 올리고, 에이전트에 연결해 대화에서 쓰고, 팀원과 나누거나 ZIP으로 내보내는 과정을 화면 순서대로 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/custom-skills/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/custom-skills/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/custom-skills/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"스킬 만들기와 업로드","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/custom-skills"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.f577e2fb.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.75df1367.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -23,7 +23,140 @@
 <li class="">에이전트 편집 화면의 <strong>스킬</strong> 탭에서 <strong>문서 작성 스킬</strong>을 ZIP으로 올리고, 스킬을 켜고 끕니다.</li>
 <li class="">대화 화면 입력란 아래 왼쪽의 <strong>스킬</strong> 버튼으로 스킬을 골라 답을 받고, 실행 기록에서 스킬을 읽었는지 확인합니다.</li>
 <li class=""><strong>배포 관리</strong>로 스킬을 워크스페이스에 배포하고, <strong>ZIP 내보내기</strong>로 스킬을 내려받습니다.</li>
+<li class="">새 화면에서는 <strong>내 에셋 설정</strong>에서 스킬을 만들고 고치며, 마켓에 등록해 팀과 나눕니다.</li>
 </ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-스킬-쓰기">새 화면에서 스킬 쓰기<a href="#새-화면에서-스킬-쓰기" class="hash-link" aria-label="새 화면에서 스킬 쓰기에 대한 직접 링크" title="새 화면에서 스킬 쓰기에 대한 직접 링크" translate="no">​</a></h2>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있으면 새 화면입니다. 스킬 파일의 구성은 같지만 만드는 자리, 이름 규칙, 나누는 방법이 바뀌었습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>하려는 일</th><th>이전 화면</th><th>새 화면</th></tr></thead><tbody><tr><td>스킬 목록 열기</td><td><strong>에셋설정</strong> &gt; <strong>스킬</strong> 탭</td><td>사이드바 맨 아래 내 이름 &gt; <strong>내 에셋 설정</strong> &gt; <strong>내 스킬 설정</strong></td></tr><tr><td>대화로 만들기</td><td><strong>AI 스킬 어시스턴트</strong></td><td><strong>스킬 만들기</strong> &gt; <strong>대화로 쉽게 만들기</strong></td></tr><tr><td>파일로 올리기</td><td><strong>스킬 업로드</strong>, 편집 화면의 <strong>ZIP 업로드</strong></td><td><strong>스킬 만들기</strong> &gt; <strong>파일 업로드하기</strong></td></tr><tr><td>빈 칸에 직접 쓰기</td><td><strong>스킬 생성</strong> 창</td><td>메뉴가 없음. 대화로 만든 뒤 <strong>직접 수정</strong>으로 다듬음</td></tr><tr><td>내용 고치기</td><td>스킬 파일 창</td><td>스킬을 눌러 연 상세 창의 <strong>수정</strong> &gt; <strong>직접 수정</strong> 또는 <strong>대화로 수정</strong></td></tr><tr><td>문서 작성용과 일반용 구분</td><td><strong>스킬 종류</strong></td><td>구분하는 항목이 없음</td></tr><tr><td>팀과 나누기</td><td><strong>배포 관리</strong></td><td><strong>마켓</strong> &gt; <strong>스킬</strong> 탭 &gt; <strong>스킬 등록</strong></td></tr><tr><td>ZIP으로 내려받기</td><td><strong>ZIP 내보내기</strong></td><td>메뉴가 없음. 원본 파일을 따로 보관</td></tr><tr><td>에이전트에서 켜기</td><td>편집 화면의 <strong>스킬</strong> 탭</td><td>에이전트 수정 화면의 <strong>스킬</strong> 탭. 켜고 끄는 즉시 저장됨</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-올릴-때의-규칙">새 화면에서 올릴 때의 규칙<a href="#새-화면에서-올릴-때의-규칙" class="hash-link" aria-label="새 화면에서 올릴 때의 규칙에 대한 직접 링크" title="새 화면에서 올릴 때의 규칙에 대한 직접 링크" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>.md 파일</th><th>.zip 파일</th></tr></thead><tbody><tr><td>개수와 크기</td><td>최대 30개, 파일마다 10MB까지. SKILL.md가 꼭 있어야 함</td><td>한 번에 하나, 50MB까지. 압축을 풀면 500MB, 파일 5,000개까지</td></tr><tr><td>스킬 이름</td><td><strong>스킬 이름</strong> 칸에 적음. 최대 64자</td><td>ZIP 안 SKILL.md의 name에서 가져옴</td></tr><tr><td>이름에 쓸 수 있는 글자</td><td>영문 소문자로 시작하고 소문자, 숫자, 밑줄(_)만</td><td>왼쪽과 같음</td></tr><tr><td>같은 이름이 있을 때</td><td><strong>동일한 이름의 내 스킬을 덮어쓰기</strong>를 체크</td><td>&quot;같은 이름의 내 스킬이 있어요. 덮어쓸까요?&quot;에서 <strong>덮어쓰기</strong></td></tr></tbody></table>
+<p>ZIP으로 올린 스킬은 .md 파일로 덮어쓸 수 없습니다. 고친 ZIP을 다시 올립니다.</p>
+<p>새 화면에서는 이름에 하이픈(-)을 쓸 수 없습니다. 이 페이지의 예시 이름 braincrew-report-rules는 braincrew_report_rules로 바꿔 적습니다. ZIP으로 올린다면 압축하기 전에 SKILL.md의 name도 같이 바꿉니다.</p>
+<p>ZIP 안에는 md, txt, json, yaml, yml, csv, docx, pptx, xlsx, png, jpg, jpeg, gif, py, sh 파일만 넣습니다. pdf, html, js처럼 이전 화면 설명에 있던 형식도 새 화면에서는 거부될 수 있으니 빼고 압축합니다. 거부되면 &quot;압축 파일을 등록하지 못했어요:&quot; 뒤에 이유가 나옵니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-따라-해-보기-보고서-작성-규칙-스킬">새 화면에서 따라 해 보기: 보고서 작성 규칙 스킬<a href="#새-화면에서-따라-해-보기-보고서-작성-규칙-스킬" class="hash-link" aria-label="새 화면에서 따라 해 보기: 보고서 작성 규칙 스킬에 대한 직접 링크" title="새 화면에서 따라 해 보기: 보고서 작성 규칙 스킬에 대한 직접 링크" translate="no">​</a></h3>
+<ol>
+<li class="">
+<p>아래 &quot;스킬 파일의 구성&quot; 표대로 SKILL.md를 만듭니다. name은 braincrew_report_rules로 적습니다.</p>
+</li>
+<li class="">
+<p>사이드바 맨 아래 내 이름을 누르고 <strong>내 에셋 설정</strong> &gt; <strong>내 스킬 설정</strong>을 엽니다.</p>
+</li>
+<li class="">
+<p><strong>스킬 만들기</strong> &gt; <strong>파일 업로드하기</strong>를 누르고 SKILL.md를 끌어다 놓습니다.</p>
+</li>
+<li class="">
+<p><strong>스킬 이름</strong>에 braincrew_report_rules를, <strong>스킬 설명</strong>에 &quot;브레인크루 보고서 작성 규칙&quot;을 적고 <strong>업로드</strong>를 누릅니다. 이름은 만든 뒤에 바꿀 수 없습니다.</p>
+</li>
+<li class="">
+<p>주간 업무 보고서 도우미의 대화 화면 위쪽 연필 버튼(<strong>에이전트 수정</strong>)을 누르고, <strong>스킬</strong> 탭에서 braincrew_report_rules 스위치를 켭니다. <strong>저장</strong>은 누르지 않아도 됩니다.</p>
+</li>
+<li class="">
+<p><strong>대화로 돌아가기</strong>를 누르고 <strong>새 스레드</strong>에서 입력란의 + 버튼(<strong>파일 첨부</strong>)으로 업무 메모를 붙인 뒤 아래처럼 보냅니다.</p>
+<blockquote>
+<p>프롬프트: 첨부한 메모로 이번 주 업무 보고서를 써 주세요. braincrew_report_rules 스킬의 규칙을 따라 주세요.</p>
+</blockquote>
+</li>
+<li class="">
+<p>답변의 작업 기록에 <strong>스킬 불러오기</strong>가 있는지, 첫 줄이 결론 한 문장인지 봅니다.</p>
+</li>
+</ol>
+<p>입력란 아래 <strong>스킬&amp;커맨드</strong>는 스킬을 켜고 끄는 곳이고, 여기서 스킬을 눌러도 요청이 전송되지는 않습니다. 스킬을 골라 바로 답을 받으려면 대화 화면 오른쪽 위 <strong>더보기</strong> &gt; <strong>에이전트 리소스 보기</strong> &gt; <strong>스킬</strong>에서 스킬 이름을 누릅니다. 이 요청은 <strong>문서 작성</strong> 스위치와 관계없이 일반 대화로 전송되므로, 스킬의 양식으로 문서를 받으려면 스위치를 켜고 요청에 스킬 이름을 직접 적습니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-고치고-지우기">새 화면에서 고치고 지우기<a href="#새-화면에서-고치고-지우기" class="hash-link" aria-label="새 화면에서 고치고 지우기에 대한 직접 링크" title="새 화면에서 고치고 지우기에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>직접 수정</strong>은 SKILL.md만 고칩니다. ZIP으로 올린 스킬의 참고 파일을 바꾸려면 ZIP을 고쳐 다시 올리고 덮어씁니다. 여러 .md 파일로 올린 스킬은 <strong>직접 수정</strong>과 <strong>대화로 수정</strong>으로 저장할 수 없습니다. 고친 .md 파일을 모두 다시 올리고 <strong>동일한 이름의 내 스킬을 덮어쓰기</strong>를 체크합니다. <strong>대화로 수정</strong>은 바꾸고 싶은 점을 말하면 수정안을 보여 주며, <strong>적용</strong>을 눌러야 저장됩니다. 어느 쪽이든 저장하면 이 스킬을 쓰는 에이전트에 바로 반영됩니다.</p>
+<p><strong>삭제</strong>를 누르면 확인 창에 이 스킬을 쓰는 에이전트 수가 나옵니다. 지우면 그 에이전트에서도 연결이 끊깁니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-팀과-나누기">새 화면에서 팀과 나누기<a href="#새-화면에서-팀과-나누기" class="hash-link" aria-label="새 화면에서 팀과 나누기에 대한 직접 링크" title="새 화면에서 팀과 나누기에 대한 직접 링크" translate="no">​</a></h3>
+<ol>
+<li class="">사이드바의 <strong>마켓</strong>에서 <strong>스킬</strong> 탭을 열고 <strong>스킬 등록</strong>을 누릅니다.</li>
+<li class="">등록할 스킬, 등록 스페이스, 카테고리를 고르고, 소개와 릴리즈 노트를 각각 20자 이상 적습니다.</li>
+<li class=""><strong>마켓에 등록</strong>을 누릅니다. 버튼 이름이 <strong>등록 요청</strong>이면 관리자가 승인한 뒤 마켓에 보입니다.</li>
+</ol>
+<p>내 스킬을 고쳐도 마켓에는 반영되지 않습니다. 마켓에서 내 스킬을 열고 <strong>업데이트</strong>로 새 버전을 올립니다. 이미 추가해 간 동료의 스킬은 그대로 남고 새 버전 알림만 가므로, 바뀐 규칙을 써야 하는 동료에게는 새 버전을 추가하라고 알립니다. 고객 정보나 내부 수치가 든 스킬은 등록하지 마세요.</p>
+<p>아래 &quot;스킬 탭&quot; 절부터의 그림, 버튼 이름, 이름 규칙, 허용 확장자, 순서는 이전 화면 기준입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="스킬-파일의-구성">스킬 파일의 구성<a href="#스킬-파일의-구성" class="hash-link" aria-label="스킬 파일의 구성에 대한 직접 링크" title="스킬 파일의 구성에 대한 직접 링크" translate="no">​</a></h2>
 <p>스킬은 폴더 하나이고, 그 안의 SKILL.md가 진입 파일입니다. SKILL.md 맨 앞에는 세 개의 하이픈(---) 줄로 감싼 머리말이 있고, 머리말에 name(스킬 이름)과 description(스킬 설명)을 적습니다. 머리말 아래에는 에이전트가 따를 규칙을 평범한 글로 씁니다.</p>
 <p>김그루 사원이 만든 SKILL.md의 내용은 다음과 같습니다.</p>
@@ -67,7 +200,7 @@
 <table><thead><tr><th>부분</th><th>적은 내용</th></tr></thead><tbody><tr><td>name</td><td>braincrew-report-rules</td></tr><tr><td>description</td><td>브레인크루 보고서 작성 규칙. 주간 보고, 시장 조사 리포트, 회의 결과 보고를 쓸 때 사용한다.</td></tr><tr><td>규칙 1</td><td>첫 줄에 결론을 한 문장으로 쓴다(두괄식).</td></tr><tr><td>규칙 2</td><td>요약은 번호를 붙인 3줄 이내로 쓴다.</td></tr><tr><td>규칙 3</td><td>금액은 만원 단위로 쓰고 천 단위에 쉼표를 넣는다.</td></tr><tr><td>규칙 4</td><td>표는 5열 이하로 만들고 마지막 열에 출처를 적는다. 자료에 없는 값은 &quot;자료에 없음&quot;으로 적는다.</td></tr><tr><td>규칙 5</td><td>마지막에 &quot;다음 행동&quot; 절을 두고 담당과 기한을 적는다.</td></tr></tbody></table>
 <p>스킬 이름은 다음 규칙을 지켜야 합니다.</p>
 <ul>
-<li class="">영문 소문자로 시작하고, 소문자 영문, 숫자, 밑줄(_), 하이픈(-)만 씁니다.</li>
+<li class="">영문 소문자로 시작하고, 소문자 영문, 숫자, 밑줄(_), 하이픈(-)만 씁니다. 새 화면에서는 하이픈을 쓸 수 없습니다.</li>
 <li class="">최대 64자입니다.</li>
 <li class="">anthropic, claude라는 단어는 넣을 수 없습니다.</li>
 </ul>
@@ -561,6 +694,7 @@
 </blockquote>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="정리">정리<a href="#정리" class="hash-link" aria-label="정리에 대한 직접 링크" title="정리에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
+<li class="">새 화면에서는 <strong>내 에셋 설정</strong>에서 스킬을 올리고, 이름에 하이픈을 쓰지 않으며, 팀과는 <strong>마켓</strong>으로 나눕니다. 아래 항목은 이전 화면 기준입니다.</li>
 <li class="">스킬은 SKILL.md가 든 폴더이며, <strong>에셋</strong> 화면의 <strong>스킬</strong> 탭에서 .md 파일 또는 .zip 파일(최대 50MB)로 올립니다.</li>
 <li class="">ZIP 안에는 md, txt, json, yaml, yml, csv, py, sh, js, ts, html, xml, toml, docx, pptx, xlsx, pdf, png, jpg, jpeg, gif 확장자만 넣을 수 있습니다.</li>
 <li class="">에이전트 편집 화면 <strong>스킬</strong> 탭에서 켜고 <strong>저장</strong>하면, 대화의 <strong>스킬</strong> 버튼으로 골라 쓸 수 있습니다.</li>
@@ -573,6 +707,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/document-agent/">PPT·문서 만들기</a> — 문서작성 에이전트로 문서와 PPT를 만드는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/">사례: 주간 업무 보고서 작성</a> — 주간 업무 보고서 도우미로 보고서를 만드는 전체 과정</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/commands-reuse/">커맨드와 재사용</a> — 자주 쓰는 요청을 커맨드로 저장해 다시 쓰는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/utilities/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">유틸리티</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/mcp-agent/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">MCP와 에이전트의 MCP화</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#스킬-파일의-구성" class="table-of-contents__link toc-highlight">스킬 파일의 구성</a></li><li><a href="#스킬-탭" class="table-of-contents__link toc-highlight">스킬 탭</a><ul><li><a href="#스킬-생성-창" class="table-of-contents__link toc-highlight">스킬 생성 창</a></li><li><a href="#스킬-삭제하기" class="table-of-contents__link toc-highlight">스킬 삭제하기</a></li></ul></li><li><a href="#스킬-업로드-창" class="table-of-contents__link toc-highlight">스킬 업로드 창</a><ul><li><a href="#zip이-거부될-때" class="table-of-contents__link toc-highlight">ZIP이 거부될 때</a></li><li><a href="#따라-해-보기-보고서-작성-규칙-스킬-올리기" class="table-of-contents__link toc-highlight">따라 해 보기: 보고서 작성 규칙 스킬 올리기</a></li></ul></li><li><a href="#스킬-파일-창과-zip-내보내기" class="table-of-contents__link toc-highlight">스킬 파일 창과 ZIP 내보내기</a></li><li><a href="#스킬-배포-관리" class="table-of-contents__link toc-highlight">스킬 배포 관리</a></li><li><a href="#에이전트에-스킬-연결하기" class="table-of-contents__link toc-highlight">에이전트에 스킬 연결하기</a><ul><li><a href="#문서-작성-스킬-zip-업로드" class="table-of-contents__link toc-highlight">문서 작성 스킬 ZIP 업로드</a></li></ul></li><li><a href="#대화에서-스킬-쓰기" class="table-of-contents__link toc-highlight">대화에서 스킬 쓰기</a><ul><li><a href="#따라-해-보기-스킬을-켜고-주간-보고-받기" class="table-of-contents__link toc-highlight">따라 해 보기: 스킬을 켜고 주간 보고 받기</a></li></ul></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/utilities/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">유틸리티</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/mcp-agent/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">MCP와 에이전트의 MCP화</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#새-화면에서-스킬-쓰기" class="table-of-contents__link toc-highlight">새 화면에서 스킬 쓰기</a><ul><li><a href="#새-화면에서-올릴-때의-규칙" class="table-of-contents__link toc-highlight">새 화면에서 올릴 때의 규칙</a></li><li><a href="#새-화면에서-따라-해-보기-보고서-작성-규칙-스킬" class="table-of-contents__link toc-highlight">새 화면에서 따라 해 보기: 보고서 작성 규칙 스킬</a></li><li><a href="#새-화면에서-고치고-지우기" class="table-of-contents__link toc-highlight">새 화면에서 고치고 지우기</a></li><li><a href="#새-화면에서-팀과-나누기" class="table-of-contents__link toc-highlight">새 화면에서 팀과 나누기</a></li></ul></li><li><a href="#스킬-파일의-구성" class="table-of-contents__link toc-highlight">스킬 파일의 구성</a></li><li><a href="#스킬-탭" class="table-of-contents__link toc-highlight">스킬 탭</a><ul><li><a href="#스킬-생성-창" class="table-of-contents__link toc-highlight">스킬 생성 창</a></li><li><a href="#스킬-삭제하기" class="table-of-contents__link toc-highlight">스킬 삭제하기</a></li></ul></li><li><a href="#스킬-업로드-창" class="table-of-contents__link toc-highlight">스킬 업로드 창</a><ul><li><a href="#zip이-거부될-때" class="table-of-contents__link toc-highlight">ZIP이 거부될 때</a></li><li><a href="#따라-해-보기-보고서-작성-규칙-스킬-올리기" class="table-of-contents__link toc-highlight">따라 해 보기: 보고서 작성 규칙 스킬 올리기</a></li></ul></li><li><a href="#스킬-파일-창과-zip-내보내기" class="table-of-contents__link toc-highlight">스킬 파일 창과 ZIP 내보내기</a></li><li><a href="#스킬-배포-관리" class="table-of-contents__link toc-highlight">스킬 배포 관리</a></li><li><a href="#에이전트에-스킬-연결하기" class="table-of-contents__link toc-highlight">에이전트에 스킬 연결하기</a><ul><li><a href="#문서-작성-스킬-zip-업로드" class="table-of-contents__link toc-highlight">문서 작성 스킬 ZIP 업로드</a></li></ul></li><li><a href="#대화에서-스킬-쓰기" class="table-of-contents__link toc-highlight">대화에서 스킬 쓰기</a><ul><li><a href="#따라-해-보기-스킬을-켜고-주간-보고-받기" class="table-of-contents__link toc-highlight">따라 해 보기: 스킬을 켜고 주간 보고 받기</a></li></ul></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
