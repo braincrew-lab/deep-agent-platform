@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 실험: RAG 진단 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-lab/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 실험: RAG 진단 | Deep Platform"><meta data-rh="true" name="description" content="사이드바 실험 &gt; RAG 진단은 질문 하나로 질문 재작성, 검색, 답변에 쓸 청크 고르기, 답변 생성까지 단계별로 보여 주는 화면입니다. 에이전트가 이 컬렉션으로 어떻게 답할지 미리 볼 수 있습니다. 답변 생성은 컬렉션 설정에 LLM 커넥션이 연결되어 있어야 동작합니다(컬렉션과 폴더 참고)."><meta data-rh="true" property="og:description" content="사이드바 실험 &gt; RAG 진단은 질문 하나로 질문 재작성, 검색, 답변에 쓸 청크 고르기, 답변 생성까지 단계별로 보여 주는 화면입니다. 에이전트가 이 컬렉션으로 어떻게 답할지 미리 볼 수 있습니다. 답변 생성은 컬렉션 설정에 LLM 커넥션이 연결되어 있어야 동작합니다(컬렉션과 폴더 참고)."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-lab/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-lab/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-lab/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실험: RAG 진단","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/rag-lab"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.f587bdee.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.1af84ca6.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -250,6 +250,7 @@
 <p><strong>이럴 때 쓰세요</strong>: &quot;사내 규정 Q&amp;A 비서&quot;가 규정에 없는 내용까지 추측해 답한다는 의견을 받은 강혁신 팀장은, RAG 진단에서 <strong>엄격한 근거</strong> 샘플을 불러와 같은 질문을 실행해 봅니다. 근거에 없는 질문에는 &quot;제공된 근거로는 답할 수 없습니다&quot;라고 답하는지 확인한 뒤, 에이전트 지침에 같은 규칙을 넣도록 김그루 사원에게 안내합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="설정-항목과-기본값">설정 항목과 기본값<a href="#설정-항목과-기본값" class="hash-link" aria-label="설정 항목과 기본값에 대한 직접 링크" title="설정 항목과 기본값에 대한 직접 링크" translate="no">​</a></h2>
 <p>컬렉션을 고르면 아래 검색 파라미터가 그 컬렉션의 검색 설정으로 채워집니다. 컬렉션에 저장된 값이 없으면 다음 기본값을 씁니다. 여기서 바꾼 값은 이번 진단에만 쓰이고 컬렉션 설정은 바뀌지 않습니다.</p>
+<p>키워드 검색이 꺼진 컬렉션에서는 검색 방식에서 keyword와 hybrid를 고를 수 없습니다. 컬렉션 검색 설정에 두 방식이 저장되어 있어도 semantic으로 채워집니다. 다른 검색 파라미터는 그대로 채워집니다.</p>
 
 
 
