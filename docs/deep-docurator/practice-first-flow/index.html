@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 실습 1: 가장 단순한 흐름 만들기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-first-flow/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 실습 1: 가장 단순한 흐름 만들기 | Deep Platform"><meta data-rh="true" name="description" content="이 실습은 빈 캔버스에서 시작해 입력 노드와 파싱 노드를 직접 놓고 선으로 이은 뒤, 회의록 한 개를 읽어 결과를 확인합니다. 시작하기는 내장 프리셋으로 노드가 이미 연결된 상태에서 출발하지만, 이 실습은 노드를 고르고 놓고 잇는 손동작을 처음부터 익히는 것이 목표입니다."><meta data-rh="true" property="og:description" content="이 실습은 빈 캔버스에서 시작해 입력 노드와 파싱 노드를 직접 놓고 선으로 이은 뒤, 회의록 한 개를 읽어 결과를 확인합니다. 시작하기는 내장 프리셋으로 노드가 이미 연결된 상태에서 출발하지만, 이 실습은 노드를 고르고 놓고 잇는 손동작을 처음부터 익히는 것이 목표입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-first-flow/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-first-flow/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-first-flow/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 1: 가장 단순한 흐름","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-first-flow"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.9039bb20.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.996bd707.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -160,6 +160,7 @@
 
 
 <table><thead><tr><th>번호</th><th>항목</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td>입력 노드</td><td>파일 이름 회의록-영업본부-11월2주.docx와 36 KB가 보입니다.</td></tr><tr><td>2</td><td>파싱 노드</td><td>왼쪽 연결점이 입력 노드의 오른쪽 연결점과 선으로 이어져 있습니다.</td></tr><tr><td>3</td><td><strong>입력 파일</strong></td><td>작업 사이드바에 DOCX / 36 KB가 보입니다.</td></tr><tr><td>4</td><td><strong>파이프라인 실행</strong></td><td>파일을 넣은 뒤 누릅니다.</td></tr></tbody></table>
+<p>이 화면은 이전 판에서 찍은 것이라 <strong>저장</strong>과 <strong>되돌리기</strong> 버튼이 보이지 않습니다. 이 실습은 <strong>저장</strong>을 누르지 않아도 끝까지 할 수 있습니다. 편집한 내용은 자동으로 임시저장되고, 실행은 지금 캔버스 그대로 됩니다.</p>
 <ol>
 <li class="">입력 노드 오른쪽의 작은 원(연결점)을 눌러 파싱 노드 왼쪽 연결점까지 끌어 놓습니다. 화면 아래 상태 표시줄이 노드: 2, 연결: 1로 바뀝니다.</li>
 <li class="">입력 노드를 누르고 작업 사이드바의 <strong>옵션 &amp; 미리보기</strong> 탭을 엽니다.</li>
@@ -258,7 +259,12 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>▶를 눌렀는데 상태 표시줄에 &quot;실행 실패: 입력 파일이 없어요. 입력 노드에 문서를 넣은 뒤 다시 실행해 주세요.&quot;가 나옵니다.</td><td>입력 노드에 파일이 없습니다. 이 안내는 실행을 시작하기 전에 나옵니다.</td><td>입력 노드의 <strong>옵션 &amp; 미리보기</strong>에서 파일을 넣고 다시 실행합니다.</td></tr><tr><td>파싱 노드가 대기에서 움직이지 않습니다.</td><td>연결선이 없어 파싱 노드가 실행 대상이 아닙니다.</td><td>상태 표시줄의 연결 수가 1인지 보고, 연결점을 다시 끌어 잇습니다.</td></tr><tr><td>연결선이 만들어지지 않습니다.</td><td>연결점이 아닌 노드 본문에서 끌었습니다.</td><td>노드 오른쪽 가장자리의 작은 원에서 시작해 다음 노드 왼쪽 원에 놓습니다.</td></tr><tr><td>노드가 겹쳐 하나만 보입니다.</td><td>같은 자리에 연달아 추가되었습니다.</td><td>위쪽 노드의 머리글을 끌어 옮기거나 캔버스 도구의 화면 맞춤을 누릅니다.</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>▶를 눌렀는데 상태 표시줄에 &quot;실행 실패: 입력 파일이 없어요. 입력 노드에 문서를 넣은 뒤 다시 실행해 주세요.&quot;가 나옵니다.</td><td>입력 노드에 파일이 없습니다. 이 안내는 실행을 시작하기 전에 나옵니다.</td><td>입력 노드의 <strong>옵션 &amp; 미리보기</strong>에서 파일을 넣고 다시 실행합니다.</td></tr><tr><td>파싱 노드가 대기에서 움직이지 않습니다.</td><td>연결선이 없어 파싱 노드가 실행 대상이 아닙니다.</td><td>상태 표시줄의 연결 수가 1인지 보고, 연결점을 다시 끌어 잇습니다.</td></tr><tr><td>연결선이 만들어지지 않습니다.</td><td>연결점이 아닌 노드 본문에서 끌었습니다.</td><td>노드 오른쪽 가장자리의 작은 원에서 시작해 다음 노드 왼쪽 원에 놓습니다.</td></tr><tr><td>노드를 실수로 지웠습니다.</td><td>노드를 고른 상태에서 Delete나 Backspace를 눌렀거나 <strong>노드 삭제</strong>를 눌렀습니다.</td><td>캔버스 오른쪽 위 <strong>되돌리기</strong>를 누릅니다. 입력란 밖에서 ⌘Z(Windows는 Ctrl+Z)를 눌러도 됩니다. 실행 중에는 되돌릴 수 없으니 끝난 뒤 누릅니다.</td></tr><tr><td>노드가 겹쳐 하나만 보입니다.</td><td>같은 자리에 연달아 추가되었습니다.</td><td>위쪽 노드의 머리글을 끌어 옮기거나 캔버스 도구의 화면 맞춤을 누릅니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class="">같은 플로우에서 입력 파일을 회의메모-AI혁신팀-11월2주.txt로 바꿔 블록 수가 어떻게 달라지는지 비교해 보세요.</li>

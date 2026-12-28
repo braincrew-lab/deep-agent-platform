@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 프리셋과 템플릿 플로우 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/presets/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 프리셋과 템플릿 플로우 | Deep Platform"><meta data-rh="true" name="description" content="프리셋은 자주 쓰는 노드 구성을 이름 붙여 저장해 둔 것입니다. 한 번 검토를 마친 구성을 프리셋으로 남겨 두면, 다음 문서에서는 노드를 다시 놓지 않고 같은 기준으로 바로 시작할 수 있습니다. 이 페이지는 내장 프리셋 5가지, 내 프리셋을 저장하고 쓰는 법, YAML 파일로 주고받는 법, 템플릿 플로우를 설명합니다."><meta data-rh="true" property="og:description" content="프리셋은 자주 쓰는 노드 구성을 이름 붙여 저장해 둔 것입니다. 한 번 검토를 마친 구성을 프리셋으로 남겨 두면, 다음 문서에서는 노드를 다시 놓지 않고 같은 기준으로 바로 시작할 수 있습니다. 이 페이지는 내장 프리셋 5가지, 내 프리셋을 저장하고 쓰는 법, YAML 파일로 주고받는 법, 템플릿 플로우를 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/presets/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/presets/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/presets/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"프리셋과 템플릿 플로우","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/presets"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.9039bb20.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.996bd707.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -80,9 +80,33 @@
 
 
 <table><thead><tr><th>위치</th><th>방법</th><th>미리보기</th></tr></thead><tbody><tr><td>새 플로우 만들기</td><td><strong>시작점</strong>에서 <strong>프리셋</strong>을 누르고 프리셋 선택 상자에서 고릅니다. 내장 프리셋은 &quot;내장:&quot;, 내가 저장한 것은 &quot;내 프리셋:&quot;이 앞에 붙습니다.</td><td><strong>프리셋 미리보기</strong>에 노드 순서와 노드 수가 보입니다.</td></tr><tr><td>편집기의 노드 추가 패널</td><td>패널 아래 <strong>프리셋</strong> 영역의 프리셋 선택 상자에서 고르고 <strong>캔버스에 적용</strong>을 누릅니다. 내가 저장한 것은 커스텀 아래에 있습니다.</td><td>내장 프리셋은 <strong>프리셋 미리보기</strong>로 구성을 보여 줍니다. 내 프리셋은 미리보기가 없습니다.</td></tr></tbody></table>
-<p>편집 중인 캔버스에 프리셋을 적용하면 &quot;현재 캔버스의 내용이 대체됩니다.&quot;라는 확인이 나옵니다. 지금 캔버스의 노드와 결과를 남기고 싶다면 새 플로우를 만들어 그곳에 적용하세요.</p>
+<p>편집 중인 캔버스에 프리셋을 적용하면 &quot;현재 캔버스의 내용이 대체됩니다. 계속하시겠습니까?&quot;라는 확인이 나옵니다. 지금 캔버스의 노드와 결과를 남기고 싶다면 새 플로우를 만들어 그곳에 적용하세요. 잘못 적용했다면 바로 캔버스 오른쪽 위 <strong>되돌리기</strong>를 눌러 이전 노드 구성으로 돌아갑니다. 편집기를 나가거나 버전으로 저장한 뒤에는 되돌릴 수 없습니다. 바뀐 캔버스는 자동으로 임시저장되지만, <strong>저장</strong>으로 새 버전을 만들기 전에는 Deep Connector가 쓰는 버전이 바뀌지 않습니다.</p>
+<p><strong>노드 추가</strong>는 플로우의 소유자나 관리자에게만 보입니다. 다른 사람의 플로우에는 프리셋을 적용할 수 없으므로 새 플로우를 만들어 시작합니다.</p>
 <p>프리셋은 노드와 옵션만 담습니다. 입력 노드의 파일은 따라오지 않으므로, 프리셋으로 만든 플로우에서는 파일을 새로 넣고 실행합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="내-프리셋으로-저장하기">내 프리셋으로 저장하기<a href="#내-프리셋으로-저장하기" class="hash-link" aria-label="내 프리셋으로 저장하기에 대한 직접 링크" title="내 프리셋으로 저장하기에 대한 직접 링크" translate="no">​</a></h2>
+<p>편집기 위쪽에는 저장 버튼이 두 가지 있습니다. 하는 일이 다르니 목적에 맞게 고릅니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>버튼</th><th>남는 것</th><th>이런 때</th></tr></thead><tbody><tr><td><strong>프리셋으로 저장</strong></td><td>노드 구성을 내 프리셋 목록에 따로 남깁니다. 지금 플로우의 버전은 바뀌지 않습니다.</td><td>다른 문서나 새 플로우에서 같은 구성으로 시작할 때</td></tr><tr><td><strong>저장</strong></td><td>지금 플로우의 새 버전을 만듭니다. 프리셋 목록에는 생기지 않습니다.</td><td>Deep Connector 처리에 쓸 구성을 확정할 때</td></tr></tbody></table>
+<p><strong>저장</strong>으로 버전을 만드는 순서는 <a class="" href="/deep-agent-platform/docs/deep-docurator/core-features/">메뉴 안내</a>의 버전으로 저장하기에 있습니다. 아래는 프리셋으로 저장하는 순서입니다.</p>
 <ol>
 <li class="">결과 검토를 마친 플로우를 엽니다.</li>
 <li class="">편집기 위쪽 <strong>프리셋으로 저장</strong>을 누릅니다.</li>
