@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 실습 7: 조건 분기 흐름 만들기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-router/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 실습 7: 조건 분기 흐름 만들기 | Deep Platform"><meta data-rh="true" name="description" content="부서 공유 폴더에는 규정 문서와 엑셀 표가 섞여 있습니다. 표는 행 하나씩, 문서는 글자 수 단위로 나눠야 검색이 잘 됩니다. 이 실습은 라우터 노드로 파일 확장자를 보고 경로를 갈라, 표 파일은 라벨 행 전략으로, 그 밖의 문서는 재귀 전략으로 나누는 흐름을 만듭니다. 이렇게 만든 흐름 하나를 실습 4처럼 배포하면 섞인 파일을 한 번에 올려도 종류별로 알맞게 처리됩니다."><meta data-rh="true" property="og:description" content="부서 공유 폴더에는 규정 문서와 엑셀 표가 섞여 있습니다. 표는 행 하나씩, 문서는 글자 수 단위로 나눠야 검색이 잘 됩니다. 이 실습은 라우터 노드로 파일 확장자를 보고 경로를 갈라, 표 파일은 라벨 행 전략으로, 그 밖의 문서는 재귀 전략으로 나누는 흐름을 만듭니다. 이렇게 만든 흐름 하나를 실습 4처럼 배포하면 섞인 파일을 한 번에 올려도 종류별로 알맞게 처리됩니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-router/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-router/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-router/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 7: 조건 분기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-router"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.fdafac71.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.7ecb0c6d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -166,7 +166,8 @@
 
 
 <table><thead><tr><th>번호</th><th>항목</th><th>하는 일</th></tr></thead><tbody><tr><td>1</td><td><strong>후속 노드</strong></td><td>이 경로로 갈 다음 노드입니다. 표 자료 경로는 위 청킹 노드를 고릅니다.</td></tr><tr><td>2</td><td><strong>조건 결합</strong></td><td>하나 이상 만족 (OR)이면 조건 중 하나만 맞아도 이 경로를 고릅니다.</td></tr><tr><td>3</td><td>조건</td><td>판정할 값(파일 확장자), <strong>비교 방식</strong>(같음), <strong>비교 값</strong>(csv)입니다. × 로 조건을 지웁니다.</td></tr></tbody></table>
-<p>경로는 위에서부터 검사해 처음 맞는 하나를 고르고, 맞는 경로가 없으면 기본 경로로 갑니다. 화살표(↑↓)로 우선순위를 바꿉니다.</p>
+<p>새 조건의 <strong>비교 방식</strong>은 값이 있음이라 비교 값 칸이 보이지 않습니다. 이미 정한 조건에서 입력 필드를 다시 골라도 값이 있음으로 돌아갑니다. <strong>비교 방식</strong>을 같음으로 바꾸면 칸이 보이므로, 입력 필드 → <strong>비교 방식</strong> → <strong>비교 값</strong> 순서로 정합니다.</p>
+<p>경로는 위에서부터 검사해 처음 맞는 하나를 고르고, 맞는 경로가 없으면 기본 경로로 갑니다. 화살표(↑↓)로 우선순위를 바꿉니다. 기본 경로에는 조건을 넣는 칸이 없습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3단계-노드별-설정값과-실행">3단계. 노드별 설정값과 실행<a href="#3단계-노드별-설정값과-실행" class="hash-link" aria-label="3단계. 노드별 설정값과 실행에 대한 직접 링크" title="3단계. 노드별 설정값과 실행에 대한 직접 링크" translate="no">​</a></h2>
 
 
@@ -255,10 +256,15 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>&quot;실행 전에 이 경로의 후속 노드를 연결하세요.&quot;가 보입니다.</td><td>경로 하나에 다음 노드가 없습니다.</td><td>모든 경로(기본 경로 포함)에 후속 노드를 하나씩 고릅니다.</td></tr><tr><td>&quot;여러 노드에 연결되어 있습니다.&quot;가 보입니다.</td><td>한 경로에 노드를 두 개 이었습니다.</td><td>경로마다 노드 하나만 남깁니다.</td></tr><tr><td>&quot;Router에는 상위 결과 하나만 연결할 수 있습니다.&quot;가 보입니다.</td><td>라우터 앞에 노드를 두 개 이었습니다.</td><td>앞 노드 하나만 남깁니다.</td></tr><tr><td>csv인데 일반 문서 경로로 갑니다.</td><td>비교 값에 점을 붙였거나(.csv) 대문자로 적었습니다.</td><td>비교 값을 csv처럼 점 없이 소문자로 적습니다.</td></tr><tr><td>조건을 둘 다 넣었는데 아무것도 맞지 않습니다.</td><td><strong>조건 결합</strong>이 모든 조건 만족 (AND)입니다.</td><td>하나 이상 만족 (OR)으로 바꿉니다.</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>&quot;실행 전에 이 경로의 후속 노드를 연결하세요.&quot;가 보입니다.</td><td>경로 하나에 다음 노드가 없습니다.</td><td>모든 경로(기본 경로 포함)에 후속 노드를 하나씩 고릅니다.</td></tr><tr><td>&quot;여러 노드에 연결되어 있습니다.&quot;가 보입니다.</td><td>한 경로에 노드를 두 개 이었습니다.</td><td>경로마다 노드 하나만 남깁니다.</td></tr><tr><td>&quot;Router에는 상위 결과 하나만 연결할 수 있습니다.&quot;가 보입니다.</td><td>라우터 앞에 노드를 두 개 이었습니다.</td><td>앞 노드 하나만 남깁니다.</td></tr><tr><td>csv인데 일반 문서 경로로 갑니다.</td><td>비교 값에 점을 붙였거나(.csv) 대문자로 적었습니다.</td><td>비교 값을 csv처럼 점 없이 소문자로 적습니다.</td></tr><tr><td>pdf를 넣었는데도 표 자료 경로로 갑니다.</td><td><strong>비교 방식</strong>이 값이 있음으로 남아 있습니다. 확장자가 있는 파일은 모두 이 조건에 맞습니다.</td><td><strong>비교 방식</strong>을 같음으로 바꾸고 비교 값을 적습니다.</td></tr><tr><td>조건을 둘 다 넣었는데 아무것도 맞지 않습니다.</td><td><strong>조건 결합</strong>이 모든 조건 만족 (AND)입니다.</td><td>하나 이상 만족 (OR)으로 바꿉니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
-<li class=""><strong>분류 방식</strong>을 LLM으로 바꾸고, 경로마다 <strong>이 경로로 분류할 기준</strong>에 &quot;계약서&quot;, &quot;회의록&quot;처럼 문장을 적어 내용으로 갈라 보세요. <strong>분류에 사용할 입력</strong>에 파싱 › 본문을 추가해야 합니다.</li>
+<li class=""><strong>분류 방식</strong>을 LLM으로 바꾸고, 기본 경로를 뺀 경로마다 <strong>이 경로로 분류할 기준</strong>에 &quot;계약 당사자와 계약 금액이 적힌 계약서&quot;처럼 문장을 적어 내용으로 갈라 보세요. <strong>분류에 사용할 입력</strong>에 파싱 › 본문을 추가해야 합니다. 본문이 <strong>최대 문자 수</strong>(처음 값 20000)를 넘는 긴 문서는 실행이 실패하므로 <strong>판정 범위</strong>를 앞부분만으로 바꿉니다.</li>
 <li class="">일반 문서 경로 뒤에 메타데이터 노드를, 표 자료 경로 뒤에 <a class="" href="/deep-agent-platform/docs/deep-docurator/practice-field-extract/">실습 3</a>의 필드 추출 메타데이터 노드를 이어 경로별로 다른 필드를 뽑아 보세요.</li>
 <li class="">이 흐름을 배포하고 Deep Connector에 csv와 pdf를 한 번에 올려 문서별 청크 수를 비교해 보세요.</li>
 </ol>
