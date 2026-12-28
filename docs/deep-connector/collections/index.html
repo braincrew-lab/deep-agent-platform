@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 컬렉션과 폴더 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/collections/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 컬렉션과 폴더 | Deep Platform"><meta data-rh="true" name="description" content="컬렉션은 문서를 묶는 보관함이자 검색 범위이고, 폴더는 컬렉션을 정리하는 분류입니다. 이 페이지는 컬렉션 목록을 읽는 법, 폴더로 정리하는 법, 컬렉션 설정 탭에서 기본 파이프라인과 검색 방식, AI 답변을 정하는 법을 설명합니다."><meta data-rh="true" property="og:description" content="컬렉션은 문서를 묶는 보관함이자 검색 범위이고, 폴더는 컬렉션을 정리하는 분류입니다. 이 페이지는 컬렉션 목록을 읽는 법, 폴더로 정리하는 법, 컬렉션 설정 탭에서 기본 파이프라인과 검색 방식, AI 답변을 정하는 법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/collections/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/collections/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/collections/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"컬렉션과 폴더","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/collections"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.ad64ac23.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.6d77a95c.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -18,7 +18,7 @@
 <li class="">컬렉션 목록의 열과 버튼이 무엇을 뜻하는지 압니다.</li>
 <li class="">폴더를 만들고 컬렉션을 폴더로 옮깁니다.</li>
 <li class="">컬렉션 이름, 설명, 태그, 기본 파이프라인을 고칩니다.</li>
-<li class="">검색 분석기, 사용자 사전, LLM 검색 보강을 설정합니다.</li>
+<li class="">검색 기본값, 검색 분석기, 사용자 사전, LLM 검색 보강을 설정합니다.</li>
 <li class="">(관리자) 문서 메타데이터를 청크에 싣는 방식을 정하고, 청크 메타데이터를 검색 저장소와 맞춥니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="컬렉션-목록">컬렉션 목록<a href="#컬렉션-목록" class="hash-link" aria-label="컬렉션 목록에 대한 직접 링크" title="컬렉션 목록에 대한 직접 링크" translate="no">​</a></h2>
@@ -223,7 +223,8 @@
 
 
 <table><thead><tr><th>새 컬렉션 항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>컬렉션 이름</td><td>목록과 검색에 보일 이름</td><td>비어 있음(필수)</td></tr><tr><td>설명</td><td>컬렉션 용도. 에이전트가 컬렉션을 고를 때 참고</td><td>비어 있음</td></tr><tr><td>위치(폴더)</td><td>컬렉션을 둘 폴더</td><td>분류 없음(맨 위)</td></tr><tr><td>기본 파이프라인</td><td>업로드 때 따로 고르지 않으면 쓰는 처리 방식. 문서를 나누는 방식(청킹)과 표·이미지 처리는 파이프라인이 정합니다.</td><td>지정 안 함(관리자가 정한 전역 기본 파이프라인을 씀)</td></tr><tr><td>메타데이터</td><td>컬렉션에 붙이는 관리 정보</td><td>없음</td></tr><tr><td>접근 수준</td><td>누가 볼 수 있는지</td><td>비공개(만든 뒤 공유/권한 탭에서 바꿈)</td></tr></tbody></table>
-<p>문서를 숫자로 바꾸는 임베딩 모델과 벡터 저장소는 배포 전체 설정이라 화면에서 고르지 않습니다. 컬렉션 화면 오른쪽 위 배지(예: qdrant)에서 어느 저장소에 들어 있는지 볼 수 있습니다.</p>
+<p>메타데이터에서 숫자, 불리언, 배열, 객체 타입을 고르고 값을 비워 두면 만들기 전에 <strong>빈 값 저장 확인</strong> 창이 나옵니다. <strong>확인</strong>을 누르면 빈 문자열로 저장합니다. 설정 탭에서 저장할 때도 같습니다.</p>
+<p>문서를 숫자로 바꾸는 임베딩 모델은 이 화면에서 고르지 않습니다. 벡터 저장소는 서버가 두 종류 이상을 제공할 때만 <strong>고급 설정</strong>에 <strong>벡터 데이터베이스</strong> 선택이 나옵니다. 컬렉션 화면 오른쪽 위 배지(예: qdrant)에서 어느 저장소에 들어 있는지 볼 수 있습니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 김그루 사원이 사내 규정 조항을 한 조씩 나눠 검색되게 하고 싶다면, 새 컬렉션을 만들 때 기본 파이프라인으로 &quot;사내 규정 조항 청킹&quot;을 고릅니다. 파이프라인은 Deep Docurator에서 만든 플로우입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="폴더-만들기와-정리">폴더 만들기와 정리<a href="#폴더-만들기와-정리" class="hash-link" aria-label="폴더 만들기와 정리에 대한 직접 링크" title="폴더 만들기와 정리에 대한 직접 링크" translate="no">​</a></h2>
 <p>목록 위 도구 줄의 <strong>새 폴더</strong>를 누르면 아래 창이 열립니다. 새 폴더는 지금 보고 있는 폴더 아래에 만들어지고, 창 위에 &#x27;&quot;경영지원&quot; 아래에 만듭니다.&#x27;처럼 만들 위치가 적힙니다. <strong>전체</strong>를 보고 있는 등 폴더를 고르지 않았거나 고른 폴더를 관리할 권한이 없으면 &quot;최상위에 만듭니다.&quot;가 보이고 최상위에 만들어집니다. 폴더는 3단계까지라서 관리할 수 있는 3단계 폴더를 보고 있으면 버튼이 꺼지고, 마우스를 올리면 &quot;폴더는 최대 3단계까지만 만들 수 있습니다&quot;가 나옵니다.</p>
@@ -405,7 +406,7 @@
 <table><thead><tr><th>설정 항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>숨김</td><td>관리자만 목록에서 볼 수 있게 함</td><td>꺼짐</td></tr><tr><td>숨김 컬렉션 보기</td><td>관리자 목록에 숨김 컬렉션을 함께 보여 줌</td><td>꺼짐(감춘 상태)</td></tr></tbody></table>
 <p><strong>이럴 때 쓰세요</strong>: 강혁신 팀장은 다음 주 경영 회의 자료를 미리 정리하려고 &quot;임원 보고 준비 자료&quot; 컬렉션을 <strong>숨김</strong>으로 만듭니다. 회의가 끝나면 <strong>설정</strong> 탭에서 숨김을 풀고 접근 수준을 정해 직원들에게 엽니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="컬렉션-설정-탭">컬렉션 설정 탭<a href="#컬렉션-설정-탭" class="hash-link" aria-label="컬렉션 설정 탭에 대한 직접 링크" title="컬렉션 설정 탭에 대한 직접 링크" translate="no">​</a></h2>
-<p>컬렉션을 열고 <strong>설정</strong> 탭을 누르면 컬렉션의 기본 정보와 검색 방식을 정하는 화면이 나옵니다. 탭은 컬렉션을 고칠 권한이 있는 사람에게 보이고, 그중 아래 &quot;검색 분석기와 사전&quot;과 &quot;LLM 검색 보강&quot; 구역은 컬렉션 소유자에게만, &quot;청크 메타데이터&quot; 구역은 관리자에게만 보입니다. 값을 바꾸면 아래에 &quot;변경 사항은 저장을 눌러야 적용됩니다.&quot;와 <strong>저장</strong> 버튼이 나타납니다.</p>
+<p>컬렉션을 열고 <strong>설정</strong> 탭을 누르면 컬렉션의 기본 정보와 검색 방식을 정하는 화면이 나옵니다. 탭은 컬렉션을 고칠 권한이 있는 사람에게 보이고, 그중 아래 &quot;검색 기본값&quot;, &quot;검색 분석기와 사전&quot;, &quot;LLM 검색 보강&quot; 구역은 컬렉션 소유자에게만, &quot;청크 메타데이터&quot; 구역은 관리자에게만 보입니다. 값을 바꾸면 아래에 &quot;변경 사항은 저장을 눌러야 적용됩니다.&quot;와 <strong>저장</strong> 버튼이 나타납니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="컬렉션 설정 탭(기본 정보)"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/collections-settings-basic-2333981980a513a4b9257a95aa95dc4e.png" target="_blank" rel="noopener"><img width="2400" height="933" src="/deep-agent-platform/assets/images/collections-settings-basic-2333981980a513a4b9257a95aa95dc4e.png" alt="설정 탭, 컬렉션 이름, 설명, 태그에 번호를 붙인 설정 탭 위쪽" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">컬렉션 설정 탭(기본 정보)</span></span></p>
 
 
@@ -480,6 +481,65 @@
 
 
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>JSON으로 편집</strong></td><td>컬렉션 메타데이터를 JSON 형식으로 직접 고칩니다.</td><td>메타데이터를 한꺼번에 붙여 넣을 때</td></tr><tr><td>2</td><td><strong>필드 추가</strong></td><td>메타데이터 항목을 하나 추가합니다. 새 항목은 문자열로 저장됩니다.</td><td>&quot;관리부서: 경영지원팀&quot;을 붙일 때</td></tr><tr><td>3</td><td><strong>기본 파이프라인</strong></td><td>업로드 때 따로 고르지 않으면 쓰는 처리 방식입니다.</td><td>컬렉션 문서를 같은 방식으로 처리하게 할 때</td></tr><tr><td>4</td><td><strong>저장</strong></td><td>바꾼 내용을 저장합니다.</td><td>변경을 마쳤을 때</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="검색-기본값">검색 기본값<a href="#검색-기본값" class="hash-link" aria-label="검색 기본값에 대한 직접 링크" title="검색 기본값에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>검색 기본값</strong> 구역에서는 검색 요청에 값이 없을 때 이 컬렉션에 쓰는 값을 정합니다. 검색 화면은 컬렉션을 고를 때 이 값으로 채워지고, 에이전트가 검색 방식을 정하지 않고 찾을 때도 이 값을 씁니다. 화면에 <strong>기본값</strong>이라고 보이는 칸은 따로 정하지 않은 상태입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>설정 항목</th><th>뜻</th><th>넣을 수 있는 값</th></tr></thead><tbody><tr><td>기본 검색 방식</td><td>검색 방식을 정하지 않았을 때 쓰는 방식. 정하지 않으면 시맨틱 검색</td><td>시맨틱 검색, 키워드 검색, 하이브리드 검색</td></tr><tr><td>점수 임계값</td><td>이 점수보다 낮은 결과를 뺌</td><td>0~1</td></tr><tr><td>하이브리드 결합 방식</td><td>하이브리드 검색에서 두 결과를 합치는 방식</td><td>RRF, DBSF, Weighted</td></tr><tr><td>RRF k, 시맨틱 가중치 (alpha)</td><td>고른 결합 방식의 세부 값. RRF를 고르면 RRF k, Weighted를 고르면 시맨틱 가중치 칸이 나옴</td><td>RRF k는 1 이상의 정수, 시맨틱 가중치는 0~1</td></tr><tr><td>리랭커</td><td>이 컬렉션이 쓰는 리랭커. 보기만 할 수 있고 관리자가 <strong>컬렉션 관리</strong>에서 바꿈</td><td>–</td></tr><tr><td>리랭크 사용</td><td>결과 순서를 다시 매길지</td><td>체크 또는 해제</td></tr><tr><td>후보 수</td><td>다시 순위를 매길 후보 수</td><td>1~200</td></tr><tr><td>남길 수</td><td>순위를 다시 매긴 뒤 남길 결과 수</td><td>1~100</td></tr></tbody></table>
+<ul>
+<li class="">범위를 벗어난 숫자를 적으면 칸 아래에 &quot;1 이상 200 이하의 정수여야 합니다.&quot;처럼 이유가 나오고 저장할 수 없습니다.</li>
+<li class="">리랭커가 <strong>사용 안 함</strong>이면 리랭크 사용, 후보 수, 남길 수 칸이 보이지 않습니다.</li>
+<li class="">키워드 검색이 꺼진 컬렉션에서는 <strong>키워드 검색</strong>과 <strong>하이브리드 검색</strong>을 새로 고를 수 없습니다. 검색 화면에서도 마찬가지입니다. 벡터 저장소에 따라 처음부터 꺼져 있을 수 있으며, 켤 수 있는지는 관리자에게 문의합니다.</li>
+</ul>
+<p><strong>이럴 때 쓰세요</strong>: 에이전트가 &quot;E103&quot; 같은 오류 코드를 물었을 때 근거를 잘 못 찾는다면, 김그루 사원은 키워드 검색이 켜진 제품 매뉴얼 컬렉션의 <strong>기본 검색 방식</strong>을 <strong>하이브리드 검색</strong>으로 바꿔 저장하고 같은 질문을 다시 해 봅니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="검색-분석기와-사전">검색 분석기와 사전<a href="#검색-분석기와-사전" class="hash-link" aria-label="검색 분석기와 사전에 대한 직접 링크" title="검색 분석기와 사전에 대한 직접 링크" translate="no">​</a></h3>
 <p>설정 탭 가운데에는 키워드 검색에 쓰는 한국어 분석기와 사전이 있습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="컬렉션 설정 탭(검색 분석기)"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/collections-settings-search-b62b1e94581ead44fa7377ef428f113c.png" target="_blank" rel="noopener"><img width="1730" height="472" src="/deep-agent-platform/assets/images/collections-settings-search-b62b1e94581ead44fa7377ef428f113c.png" alt="현재 분석기, 분석기, 실패 정책에 번호를 붙인 검색 분석기 구역" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">컬렉션 설정 탭(검색 분석기)</span></span></p>
@@ -686,13 +746,13 @@
 
 
 <table><thead><tr><th>설정 항목</th><th>뜻</th><th>기본값</th></tr></thead><tbody><tr><td>문서 메타데이터 포함</td><td><strong>전역 설정 따름</strong>, <strong>켜기</strong>, <strong>끄기</strong> 중에서 고릅니다. 전역 설정 따름 옆 괄호에 지금 전역 값(켜짐·꺼짐)이 보입니다.</td><td>전역 설정 따름(전역 값의 기본은 꺼짐)</td></tr></tbody></table>
-<p>바꾼 값은 저장한 뒤 새로 적재하거나 수정하는 문서부터 적용됩니다. 꺼도 이미 청크에 실린 값은 지워지지 않습니다. 이미 들어 있는 문서에도 적용하려면 저장한 뒤 <strong>기존 문서에 반영</strong>을 누릅니다. &quot;이 컬렉션의 문서 N건에 대해 문서 메타데이터를 청크 메타데이터에 반영합니다.&quot;와 &quot;청크에 반영한 값은 되돌릴 수 없습니다.&quot;가 나오고, <strong>반영</strong>을 누르면 작업이 시작됩니다. 진행 상황은 관리자 <strong>적재 현황</strong>의 <strong>배치</strong> 탭에서 봅니다. 저장하지 않은 변경이 있으면 버튼을 누를 수 없습니다. 배포 전체 기본값은 <a class="" href="/deep-agent-platform/docs/deep-connector/admin-system/">관리자: 시스템</a>의 시스템 설정에서 바꿉니다.</p>
+<p>바꾼 값은 저장한 뒤 새로 적재하거나 수정하는 문서부터 적용됩니다. 꺼도 이미 청크에 실린 값은 지워지지 않습니다. 이미 들어 있는 문서에도 적용하려면 저장한 뒤 <strong>기존 문서에 반영</strong>을 누릅니다. &quot;이 컬렉션의 문서 N건에 대해 문서 메타데이터를 청크 메타데이터에 반영합니다.&quot;와 &quot;청크에 반영한 값은 되돌릴 수 없습니다.&quot;가 나오고, <strong>반영</strong>을 누르면 작업이 시작됩니다. 진행 상황은 관리자 메뉴의 <strong>모니터링</strong> &gt; <strong>배치 작업</strong>에서 봅니다. 저장하지 않은 변경이 있으면 버튼을 누를 수 없습니다. 배포 전체 기본값은 <strong>컬렉션 관리</strong> &gt; <strong>컬렉션 설정</strong>의 <strong>기본값 설정</strong>에서 바꿉니다(<a class="" href="/deep-agent-platform/docs/deep-connector/admin/">관리자 메뉴</a>).</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="메타데이터-동기화">메타데이터 동기화<a href="#메타데이터-동기화" class="hash-link" aria-label="메타데이터 동기화에 대한 직접 링크" title="메타데이터 동기화에 대한 직접 링크" translate="no">​</a></h3>
 <p>문서를 고칠 권한이 있는 사람에게는 설정 탭에 <strong>메타데이터 동기화</strong> 구역이 보입니다. 저장된 청크 메타데이터와 검색 저장소에 실린 값을 비교해, 다른 청크만 다시 씁니다. 임베딩은 다시 계산하지 않습니다.</p>
 <ol>
 <li class=""><strong>메타데이터 동기화</strong>를 누르면 창이 열리고 &quot;청크 120 / 480건 비교 중&quot;처럼 비교가 진행됩니다.</li>
 <li class="">비교가 끝나면 &quot;청크 N건이 업데이트 됩니다&quot;와 함께 문서, 청크, 항목, 현재 값, 바뀔 값 표가 나옵니다. 목록이 길면 앞부분만 보입니다. 다른 청크가 없으면 &quot;검색 저장소와 다른 청크가 없습니다.&quot;가 나옵니다.</li>
-<li class=""><strong>동기화</strong>를 누르면 작업이 시작되고, 진행 상황은 관리자 <strong>적재 현황</strong>의 <strong>배치</strong> 탭에 표시됩니다.</li>
+<li class=""><strong>동기화</strong>를 누르면 작업이 시작되고, 진행 상황은 관리자 메뉴의 <strong>모니터링</strong> &gt; <strong>배치 작업</strong>에 표시됩니다.</li>
 </ol>
 <p>검색 저장소에 아예 없는 청크는 동기화로 고칠 수 없다는 안내가 나옵니다. 이때는 그 문서의 임베딩을 다시 해야 합니다(재시도). 같은 문서가 다른 작업에서 차례를 기다리고 있으면 &quot;다른 배치에서 차례를 기다리는 문서가 있어 시작하지 않았습니다.&quot;가 나오니, 그 작업이 끝난 뒤 다시 누르세요. 배치 처리를 쓰지 않는 배포에서는 <strong>메타데이터 동기화</strong> 구역과 <strong>기존 문서에 반영</strong> 버튼이 보이지 않습니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 강혁신 팀장이 사내 규정 문서마다 &quot;관리부서&quot; 메타데이터를 붙였는데 검색 조건으로 걸리지 않는다면, 청크 메타데이터 구역에서 <strong>켜기</strong>로 저장하고 <strong>기존 문서에 반영</strong>을 누릅니다. 반영이 끝난 뒤에도 검색 결과가 어긋나면 <strong>메타데이터 동기화</strong>로 검색 저장소의 값을 맞춥니다.</p>
@@ -700,6 +760,6 @@
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/upload-documents/">문서 올리기</a> — 컬렉션에 문서를 넣는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/permissions/">권한·공유·접근 요청</a> — 컬렉션을 다른 사람과 함께 쓰는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/workspaces/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">워크스페이스</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/upload-documents/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">문서 올리기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#컬렉션-목록" class="table-of-contents__link toc-highlight">컬렉션 목록</a></li><li><a href="#새-컬렉션-만들기" class="table-of-contents__link toc-highlight">새 컬렉션 만들기</a></li><li><a href="#폴더-만들기와-정리" class="table-of-contents__link toc-highlight">폴더 만들기와 정리</a><ul><li><a href="#따라-해-보기-컬렉션을-폴더로-옮기기" class="table-of-contents__link toc-highlight">따라 해 보기: 컬렉션을 폴더로 옮기기</a></li></ul></li><li><a href="#숨김-컬렉션관리자" class="table-of-contents__link toc-highlight">숨김 컬렉션(관리자)</a></li><li><a href="#컬렉션-설정-탭" class="table-of-contents__link toc-highlight">컬렉션 설정 탭</a><ul><li><a href="#검색-분석기와-사전" class="table-of-contents__link toc-highlight">검색 분석기와 사전</a></li><li><a href="#llm-검색-보강" class="table-of-contents__link toc-highlight">LLM 검색 보강</a></li><li><a href="#청크-메타데이터관리자" class="table-of-contents__link toc-highlight">청크 메타데이터(관리자)</a></li><li><a href="#메타데이터-동기화" class="table-of-contents__link toc-highlight">메타데이터 동기화</a></li></ul></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/workspaces/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">워크스페이스</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/upload-documents/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">문서 올리기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#컬렉션-목록" class="table-of-contents__link toc-highlight">컬렉션 목록</a></li><li><a href="#새-컬렉션-만들기" class="table-of-contents__link toc-highlight">새 컬렉션 만들기</a></li><li><a href="#폴더-만들기와-정리" class="table-of-contents__link toc-highlight">폴더 만들기와 정리</a><ul><li><a href="#따라-해-보기-컬렉션을-폴더로-옮기기" class="table-of-contents__link toc-highlight">따라 해 보기: 컬렉션을 폴더로 옮기기</a></li></ul></li><li><a href="#숨김-컬렉션관리자" class="table-of-contents__link toc-highlight">숨김 컬렉션(관리자)</a></li><li><a href="#컬렉션-설정-탭" class="table-of-contents__link toc-highlight">컬렉션 설정 탭</a><ul><li><a href="#검색-기본값" class="table-of-contents__link toc-highlight">검색 기본값</a></li><li><a href="#검색-분석기와-사전" class="table-of-contents__link toc-highlight">검색 분석기와 사전</a></li><li><a href="#llm-검색-보강" class="table-of-contents__link toc-highlight">LLM 검색 보강</a></li><li><a href="#청크-메타데이터관리자" class="table-of-contents__link toc-highlight">청크 메타데이터(관리자)</a></li><li><a href="#메타데이터-동기화" class="table-of-contents__link toc-highlight">메타데이터 동기화</a></li></ul></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
