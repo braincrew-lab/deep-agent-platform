@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 운영 설정 (관리자) | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 운영 설정 (관리자) | Deep Platform"><meta data-rh="true" name="description" content="운영 설정은 Deep Docurator의 모든 서비스에 함께 적용되는 서버 값을 바꾸는 관리자 화면입니다. 동시 처리 수, 모델 연결, 파싱 대기 시간, 청크 크기 기본값, 데이터 보존기간 같은 값이 여기 있습니다. 일반 사용자는 이 화면을 쓰지 않지만, 처리 속도나 모델 연결 문제를 운영 담당자에게 요청할 때 어떤 값이 어디 있는지 알아 두면 대화가 빨라집니다."><meta data-rh="true" property="og:description" content="운영 설정은 Deep Docurator의 모든 서비스에 함께 적용되는 서버 값을 바꾸는 관리자 화면입니다. 동시 처리 수, 모델 연결, 파싱 대기 시간, 청크 크기 기본값, 데이터 보존기간 같은 값이 여기 있습니다. 일반 사용자는 이 화면을 쓰지 않지만, 처리 속도나 모델 연결 문제를 운영 담당자에게 요청할 때 어떤 값이 어디 있는지 알아 두면 대화가 빨라집니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"운영 설정 (관리자)","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/runtime-settings"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.1af84ca6.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.a10db1b2.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -167,7 +167,7 @@
 
 
 
-<table><thead><tr><th>탭</th><th>설정 묶음</th><th>다루는 값</th></tr></thead><tbody><tr><td>실행</td><td>작업 동시 처리, 문서 후처리, 작업 대기열, 실행과 복구</td><td>동시에 처리할 작업 수, 대화형 작업 예약 슬롯, 대기열 크기와 최대 대기 시간, 실행 시간 한도와 재시도</td></tr><tr><td>LLM</td><td>모델 연결, 우선·대체 모델, Amazon Bedrock, LLM 요청, 토큰과 입력 한도, LLM 재시도</td><td>대화·임베딩 모델과 주소, 대체 모델, Bedrock 리전, 동시 호출 수, 입력·출력 토큰 한도, 재시도와 일시 차단</td></tr><tr><td>파싱</td><td>문서 파싱, 파서 상태 확인, 파서 복구</td><td>파서 호출 제한 시간, 상태 확인 간격, 문서 크기별 대기 시간, 복구 시도 횟수</td></tr><tr><td>청킹</td><td>청킹, 청크 크기, Universal 청킹</td><td>청킹 방식별 처리 옵션, 텍스트·제목·엑셀 분할 크기, 범용 전략의 토크나이저와 토큰 범위</td></tr><tr><td>메타데이터</td><td>메타데이터 추출</td><td>추출 요청의 묶음 크기, 모델 옵션, 동시 처리 수</td></tr><tr><td>보존·캐시</td><td>데이터 보존, 캐시</td><td>처리 결과 보존기간, 산출물 캐시의 사용 여부·연결 수·항목 최대 크기·보존기간</td></tr><tr><td>연결·로그</td><td>데이터베이스 연결, 스토리지 연결, 네트워크 요청, 로그</td><td>DB 연결 풀 크기, 파일 저장소 연결 수와 대기 시간, HTTP·다운로드 대기 시간, 로그 수준과 시간대</td></tr><tr><td>고급</td><td>에이전트와 평가, 판단 모델, 결과 평가, 문서 분석, 기타 설정</td><td>편집기 에이전트 실행 옵션, 판단 모델과 한도, 평가 노드의 동시성·토큰 한도, 목차·표·태그 분석 범위, 업로드와 파이프라인 표시 같은 공통 동작</td></tr></tbody></table>
+<table><thead><tr><th>탭</th><th>설정 묶음</th><th>다루는 값</th></tr></thead><tbody><tr><td>실행</td><td>작업 동시 처리, 문서 후처리, 작업 대기열, 실행과 복구</td><td>동시에 처리할 작업 수, 대화형 작업 예약 슬롯, 대기열 크기와 최대 대기 시간, 실행 시간 한도와 재시도</td></tr><tr><td>LLM</td><td>모델 연결, 우선·대체 모델, Amazon Bedrock, LLM 요청, 토큰과 입력 한도, LLM 재시도</td><td>대화·임베딩 모델과 주소, 임베딩 서버 종류, 대체 모델, Bedrock 리전, 대화 모델 추론 사용 여부, 동시 호출 수, 입력·출력 토큰 한도, 재시도와 일시 차단</td></tr><tr><td>파싱</td><td>문서 파싱, 파서 상태 확인, 파서 복구</td><td>파서 호출 제한 시간, 상태 확인 간격, 문서 크기별 대기 시간, 복구 시도 횟수</td></tr><tr><td>청킹</td><td>청킹, 청크 크기, Universal 청킹</td><td>청킹 방식별 처리 옵션, 텍스트·제목·엑셀 분할 크기, 범용 전략의 토크나이저와 토큰 범위</td></tr><tr><td>메타데이터</td><td>메타데이터 추출</td><td>추출 요청의 묶음 크기, 모델 옵션, 동시 처리 수, 추출 요청을 동시에 접수하는 수, 멈춘 추출 작업을 실패로 판정하는 시간</td></tr><tr><td>보존·캐시</td><td>데이터 보존, 캐시</td><td>처리 결과 보존기간, 산출물 캐시의 사용 여부·연결 수·항목 최대 크기·보존기간</td></tr><tr><td>연결·로그</td><td>데이터베이스 연결, 스토리지 연결, 네트워크 요청, 로그</td><td>DB 연결 풀 크기, 파일 저장소 연결 수와 대기 시간, HTTP·다운로드 대기 시간, 로그 수준과 시간대</td></tr><tr><td>고급</td><td>에이전트와 평가, 판단 모델, 결과 평가, 문서 분석, 기타 설정</td><td>편집기 에이전트 실행 옵션, 판단 모델과 한도, 평가 노드의 동시성·토큰 한도, 목차·표·태그 분석 범위, 업로드와 파이프라인 표시 같은 공통 동작</td></tr></tbody></table>
 <p>캐시 묶음에는 산출물 캐시 항목만 있습니다. 묶음 설명에는 처리 결과도 함께 적혀 있지만, 파싱·청킹·메타데이터 결과를 캐시에 두는 기능은 없어졌습니다. 그래서 결과 캐시 보존기간, 파싱 캐시 버전, 청킹 캐시 버전 항목은 운영 설정에서 빠졌습니다. 이 항목들에 예전에 저장해 둔 값이 남아 있어도 서버가 무시하므로 다른 설정에는 영향이 없습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="사용자가-요청할-때-참고할-값">사용자가 요청할 때 참고할 값<a href="#사용자가-요청할-때-참고할-값" class="hash-link" aria-label="사용자가 요청할 때 참고할 값에 대한 직접 링크" title="사용자가 요청할 때 참고할 값에 대한 직접 링크" translate="no">​</a></h2>
 
@@ -211,7 +211,15 @@
 
 
 
-<table><thead><tr><th>사용자가 겪는 일</th><th>운영 담당자가 볼 탭</th></tr></thead><tbody><tr><td>실행 버튼을 눌러도 오래 대기에 머뭅니다.</td><td>실행 탭의 작업 동시 처리, 작업 대기열</td></tr><tr><td>큰 PDF가 파싱 중 시간 초과로 실패합니다.</td><td>파싱 탭의 파서 상태 확인, 파서 복구</td></tr><tr><td>메타데이터·평가 노드가 모델 오류로 실패합니다.</td><td>LLM 탭의 모델 연결, LLM 재시도. 고급 탭의 결과 평가</td></tr><tr><td>업로드할 수 있는 파일 크기를 바꾸고 싶습니다.</td><td>고급 탭의 기타 설정</td></tr><tr><td>지난 실행 결과가 사라졌습니다.</td><td>보존·캐시 탭의 데이터 보존</td></tr><tr><td>같은 플로우를 다시 열었는데 지난 실행 결과가 노드에 보이지 않습니다.</td><td>보존·캐시 탭의 데이터 보존(결과 데이터 보존기간)</td></tr><tr><td>파일을 올리자 &quot;파일 업로드 실패: 504&quot; 뒤 괄호에 &quot;오브젝트 스토리지 응답 시간 초과&quot;가 보입니다.</td><td>연결·로그 탭의 스토리지 연결(스토리지 작업 전체 제한 시간)</td></tr><tr><td>PII 노드를 NER 모델 방식으로 쓰는데 처리에 쓰는 CPU를 늘리거나 줄이고 싶습니다.</td><td>고급 탭의 기타 설정(PII NER 추론 스레드 수)</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+<table><thead><tr><th>사용자가 겪는 일</th><th>운영 담당자가 볼 탭</th></tr></thead><tbody><tr><td>실행 버튼을 눌러도 오래 대기에 머뭅니다.</td><td>실행 탭의 작업 동시 처리, 작업 대기열</td></tr><tr><td>큰 PDF가 파싱 중 시간 초과로 실패합니다.</td><td>파싱 탭의 파서 상태 확인, 파서 복구</td></tr><tr><td>메타데이터·평가 노드가 모델 오류로 실패합니다.</td><td>LLM 탭의 모델 연결, LLM 재시도. 고급 탭의 결과 평가</td></tr><tr><td>메타데이터 추출 중에 서비스가 다시 시작된 뒤 노드가 계속 실행 중에 머뭅니다.</td><td>메타데이터 탭의 메타데이터 추출(메타데이터 잡 소유자 무응답 판정 시간). 0이면 멈춘 작업을 찾아내지 않습니다.</td></tr><tr><td>임베딩 서버를 바꾼 뒤 임베딩 요청이 실패합니다.</td><td>LLM 탭의 모델 연결(임베딩 API 주소, 임베딩 서버 종류)</td></tr><tr><td>업로드할 수 있는 파일 크기를 바꾸고 싶습니다.</td><td>고급 탭의 기타 설정</td></tr><tr><td>지난 실행 결과가 사라졌습니다.</td><td>보존·캐시 탭의 데이터 보존</td></tr><tr><td>같은 플로우를 다시 열었는데 지난 실행 결과가 노드에 보이지 않습니다.</td><td>보존·캐시 탭의 데이터 보존(결과 데이터 보존기간)</td></tr><tr><td>파일을 올리자 &quot;파일 업로드 실패: 504&quot; 뒤 괄호에 &quot;오브젝트 스토리지 응답 시간 초과&quot;가 보입니다.</td><td>연결·로그 탭의 스토리지 연결(스토리지 작업 전체 제한 시간)</td></tr><tr><td>PII 노드를 NER 모델 방식으로 쓰는데 처리에 쓰는 CPU를 늘리거나 줄이고 싶습니다.</td><td>고급 탭의 기타 설정(PII NER 추론 스레드 수)</td></tr></tbody></table>
 <p>이 매뉴얼의 연습 환경에서 김그루 사원(일반 사용자) 계정으로 열면 권한 안내만 보였고, 관리자 계정으로 열었을 때 위 화면이 나왔습니다. 서버에서 운영 설정 기능이 꺼져 있으면 관리자 계정이어도 &quot;운영 설정을 불러오지 못했습니다. 잠시 후 다시 시도하세요.&quot;가 보이므로, 이때는 서버 설정 담당자에게 기능 사용 여부를 확인합니다. 값은 운영 환경마다 다르므로, 바꾸기 전에 <strong>자세히</strong>의 허용 범위와 적용 시점을 먼저 확인하세요.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="처음-값을-알아-두면-좋은-항목">처음 값을 알아 두면 좋은 항목<a href="#처음-값을-알아-두면-좋은-항목" class="hash-link" aria-label="처음 값을 알아 두면 좋은 항목에 대한 직접 링크" title="처음 값을 알아 두면 좋은 항목에 대한 직접 링크" translate="no">​</a></h2>
 <p>운영 담당자가 따로 정하지 않았을 때 쓰이는 값입니다. 서버에서 다른 값을 정해 두었다면 그 값이 보입니다. 위 화면의 작업 동시 실행 수 5도 연습 환경에서 정한 값입니다.</p>
@@ -262,7 +270,31 @@
 
 
 
-<table><thead><tr><th>항목</th><th>탭과 설정 묶음</th><th>따로 정하지 않았을 때</th><th>적용 시점</th></tr></thead><tbody><tr><td><strong>작업 동시 실행 수</strong></td><td>실행 › 작업 동시 처리</td><td>4</td><td>신규 진입부터</td></tr><tr><td><strong>결과 데이터 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>604800초(7일)</td><td>새 데이터부터</td></tr><tr><td><strong>복구 데이터 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>자동. 결과 데이터 보존기간을 따릅니다.</td><td>새 데이터부터</td></tr><tr><td><strong>실행 기록 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>90일. 0이면 기간 제한 없이 보관합니다.</td><td>새 데이터부터</td></tr><tr><td><strong>스토리지 작업 전체 제한 시간</strong></td><td>연결·로그 › 스토리지 연결</td><td>300초. 업로드, 다운로드, 삭제, 조회, 목록 작업 한 건을 재시도까지 포함해 기다리는 최대 시간이며, 0이면 제한하지 않습니다.</td><td>새 실행부터</td></tr><tr><td><strong>PII NER 추론 스레드 수</strong></td><td>고급 › 기타 설정</td><td>1(최소 1). PII 노드의 NER 모델 방식이 쓰는 CPU 스레드 수입니다.</td><td>새 실행부터</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>탭과 설정 묶음</th><th>따로 정하지 않았을 때</th><th>적용 시점</th></tr></thead><tbody><tr><td><strong>작업 동시 실행 수</strong></td><td>실행 › 작업 동시 처리</td><td>4</td><td>신규 진입부터</td></tr><tr><td><strong>임베딩 서버 종류</strong></td><td>LLM › 모델 연결</td><td>빈칸. 임베딩 요청을 보낼 주소가 v1로 끝나면 OpenAI 호환 방식으로, 그 밖의 주소면 TEI 방식으로 요청합니다. 임베딩 API 주소를 비워 두면 대화 모델의 API 주소로 판단합니다. 주소만으로 맞지 않을 때 tei, vllm, openai 중에서 고르며, vllm과 openai는 모두 OpenAI 호환 방식입니다. Amazon Bedrock으로 임베딩할 때는 쓰이지 않습니다.</td><td>새 실행부터</td></tr><tr><td><strong>대화 모델 추론 사용</strong></td><td>LLM › LLM 요청</td><td>자동. 자체 호스팅 서버(vLLM)에서는 추론을 끄고, 그 외에는 모델의 기본 동작을 따릅니다.</td><td>새 실행부터</td></tr><tr><td><strong>메타데이터 엔드포인트 동시 요청 수</strong></td><td>메타데이터 › 메타데이터 추출</td><td>16(최소 1). 추출 요청을 접수하는 동안에만 세는 한도이며, 접수된 뒤 추출이 진행되는 시간은 세지 않습니다.</td><td>신규 진입부터</td></tr><tr><td><strong>메타데이터 잡 소유자 무응답 판정 시간</strong></td><td>메타데이터 › 메타데이터 추출</td><td>120초. 추출을 맡은 서비스가 다시 시작되거나 중단되어 이 시간 넘게 신호가 없으면 그 추출 작업을 실패로 처리하고, 실패한 작업은 자동 재시도 대상이 됩니다. 0이면 판정하지 않습니다.</td><td>신규 진입부터</td></tr><tr><td><strong>결과 데이터 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>604800초(7일)</td><td>새 데이터부터</td></tr><tr><td><strong>복구 데이터 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>자동. 결과 데이터 보존기간을 따릅니다.</td><td>새 데이터부터</td></tr><tr><td><strong>실행 기록 보존기간</strong></td><td>보존·캐시 › 데이터 보존</td><td>90일. 0이면 기간 제한 없이 보관합니다.</td><td>새 데이터부터</td></tr><tr><td><strong>스토리지 작업 전체 제한 시간</strong></td><td>연결·로그 › 스토리지 연결</td><td>300초. 업로드, 다운로드, 삭제, 조회, 목록 작업 한 건을 재시도까지 포함해 기다리는 최대 시간이며, 0이면 제한하지 않습니다.</td><td>새 실행부터</td></tr><tr><td><strong>PII NER 추론 스레드 수</strong></td><td>고급 › 기타 설정</td><td>1(최소 1). PII 노드의 NER 모델 방식이 쓰는 CPU 스레드 수입니다.</td><td>새 실행부터</td></tr></tbody></table>
 <p>보존기간을 줄여도 이미 만들어진 데이터의 만료 시점은 그대로이고, 바꾼 뒤 새로 만들어지는 데이터부터 새 기간이 적용됩니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="이럴-때-쓰세요">이럴 때 쓰세요<a href="#이럴-때-쓰세요" class="hash-link" aria-label="이럴 때 쓰세요에 대한 직접 링크" title="이럴 때 쓰세요에 대한 직접 링크" translate="no">​</a></h2>
 <p>브레인크루 AI혁신팀 김그루 사원이 실제로 이 화면을 여는 순간들입니다.</p>
