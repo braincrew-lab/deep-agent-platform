@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 문서와 청크 확인 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 문서와 청크 확인 | Deep Platform"><meta data-rh="true" name="description" content="문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문서와 청크 확인","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.b855a627.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.f8fa4c26.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -461,8 +461,13 @@
 
 
 
-<table><thead><tr><th>버튼</th><th>자리</th><th>대상</th></tr></thead><tbody><tr><td><strong>목차 추출</strong></td><td>컬렉션의 <strong>문서</strong> 탭이나 사이드바 <strong>문서</strong> 화면에서 행을 골랐을 때</td><td>고른 문서</td></tr><tr><td><strong>컬렉션 전체 목차 추출</strong></td><td>컬렉션의 <strong>문서</strong> 탭 위쪽. 문서 목록 지정을 걸었거나 행을 고른 동안에는 보이지 않고, 목차 추출이 진행 중이면 누를 수 없습니다.</td><td>상태·확장자 같은 필터와 상관없이 그 컬렉션에서 적재가 끝난 모든 문서. 다른 배치에서 차례를 기다리는 문서는 빠집니다.</td></tr></tbody></table>
-<p>확인 창에서 <strong>실행</strong>을 누르면 문서마다 미리 보여 주지 않고 새 목차를 바로 저장해 기존 목차를 바꿉니다. 결과가 없거나 실패한 문서는 기존 목차를 유지하고, 문서를 다시 적재하지는 않습니다.</p>
+
+
+
+
+
+<table><thead><tr><th>버튼</th><th>자리</th><th>대상</th></tr></thead><tbody><tr><td><strong>목차 추출</strong></td><td>컬렉션의 <strong>문서</strong> 탭이나 사이드바 <strong>문서</strong> 화면에서 행을 골랐을 때</td><td>고른 문서</td></tr><tr><td><strong>목차 추출</strong>(관리자)</td><td><strong>모니터링</strong> &gt; <strong>적재 현황</strong>에서 행을 골랐을 때, <strong>배치 작업</strong>에서 배치의 항목을 골랐을 때(<a class="" href="/deep-agent-platform/docs/deep-connector/admin/">관리자 메뉴</a>)</td><td>고른 문서</td></tr><tr><td><strong>컬렉션 전체 목차 추출</strong></td><td>컬렉션의 <strong>문서</strong> 탭 위쪽. 문서 목록 지정을 걸었거나 행을 고른 동안에는 보이지 않고, 목차 추출이 진행 중이면 누를 수 없습니다.</td><td>상태·확장자 같은 필터와 상관없이 그 컬렉션에서 적재가 끝난 모든 문서. 다른 배치에서 차례를 기다리는 문서는 빠집니다.</td></tr></tbody></table>
+<p>확인 창에서 <strong>목차 추출</strong>을 누르면 문서마다 미리 보여 주지 않고 새 목차를 바로 저장해 기존 목차를 바꿉니다. 결과가 없거나 실패한 문서는 기존 목차를 유지하고, 문서를 다시 적재하지는 않습니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 200쪽짜리 취업규칙에서 휴가 규정을 자주 찾는 김그루 사원은 목차를 추출해 저장해 두고, 목차에서 &quot;휴가&quot;를 눌러 그 쪽으로 바로 갑니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="분산-처리-진단">분산 처리 진단<a href="#분산-처리-진단" class="hash-link" aria-label="분산 처리 진단에 대한 직접 링크" title="분산 처리 진단에 대한 직접 링크" translate="no">​</a></h2>
 <p>문서를 여러 조각으로 나눠 처리하는 배포에서는, 처리 진단 정보가 남은 문서의 상세 화면 위쪽에 <strong>분산 처리 진단</strong> 구역이 나타납니다. 문서 목록에서도 이런 문서는 상태 아이콘 대신 <strong>처리 완료</strong> 또는 <strong>처리 미완료</strong> 배지가 보이고, 배지를 누르면 문서 상세로 갑니다.</p>
