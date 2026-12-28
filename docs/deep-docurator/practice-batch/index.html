@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 실습 4: 여러 문서 일괄 처리 흐름 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-batch/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 실습 4: 여러 문서 일괄 처리 흐름 | Deep Platform"><meta data-rh="true" name="description" content="편집기의 입력 노드는 파일 한 개만 받습니다. 같은 기준으로 문서 여러 개를 한 번에 처리하려면, Deep Docurator에서 흐름을 만들어 시험한 뒤 버전으로 저장하고 커넥터 노출로 공개하고, Deep Connector 컬렉션에 파일 여러 개를 한 번에 올려 그 흐름으로 처리합니다. 이 실습은 회의록 네 개를 &quot;회의록 일괄 정리&quot; 흐름 하나로 처리하는 과정을 처음부터 끝까지 따라 합니다."><meta data-rh="true" property="og:description" content="편집기의 입력 노드는 파일 한 개만 받습니다. 같은 기준으로 문서 여러 개를 한 번에 처리하려면, Deep Docurator에서 흐름을 만들어 시험한 뒤 버전으로 저장하고 커넥터 노출로 공개하고, Deep Connector 컬렉션에 파일 여러 개를 한 번에 올려 그 흐름으로 처리합니다. 이 실습은 회의록 네 개를 &quot;회의록 일괄 정리&quot; 흐름 하나로 처리하는 과정을 처음부터 끝까지 따라 합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-batch/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-batch/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-batch/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 4: 여러 문서 일괄 처리","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-batch"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.fce1fcd0.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.f64c287d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -15,8 +15,8 @@
 <p>편집기의 입력 노드는 파일 한 개만 받습니다. 같은 기준으로 문서 여러 개를 한 번에 처리하려면, Deep Docurator에서 흐름을 만들어 시험한 뒤 버전으로 저장하고 <strong>커넥터 노출</strong>로 공개하고, Deep Connector 컬렉션에 파일 여러 개를 한 번에 올려 그 흐름으로 처리합니다. 이 실습은 회의록 네 개를 &quot;회의록 일괄 정리&quot; 흐름 하나로 처리하는 과정을 처음부터 끝까지 따라 합니다.</p>
 <p><strong>이 페이지에서 할 수 있는 일</strong></p>
 <ul>
-<li class="">문서 한 개로 흐름을 시험한 뒤 Deep Connector에 배포합니다.</li>
-<li class="">배포한 흐름을 컬렉션의 기본 파이프라인으로 지정합니다.</li>
+<li class="">문서 한 개로 흐름을 시험한 뒤 버전으로 저장하고 Deep Connector에 공개합니다.</li>
+<li class="">공개한 흐름을 컬렉션의 기본 파이프라인으로 지정합니다.</li>
 <li class="">파일 여러 개를 한 번에 올려 같은 흐름으로 처리합니다.</li>
 <li class="">문서별 청크 수로 처리 결과를 확인합니다.</li>
 </ul>
@@ -46,7 +46,7 @@
 
 
 
-<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>만들 흐름</td><td>입력 → 파싱 → 청킹(재귀 600자) → 메타데이터(summary, 결정사항, 담당자)</td></tr><tr><td>결과물</td><td>회의록 여러 개가 같은 기준으로 청크와 메타데이터가 붙은 Deep Connector 컬렉션</td></tr><tr><td>걸리는 시간</td><td>흐름 시험 5분, 배포·업로드 5분, 처리 1~3분</td></tr><tr><td>난이도</td><td>★★★☆☆</td></tr></tbody></table>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>만들 흐름</td><td>입력 → 파싱 → 청킹(재귀 600자) → 메타데이터(summary, 결정사항, 담당자)</td></tr><tr><td>결과물</td><td>회의록 여러 개가 같은 기준으로 청크와 메타데이터가 붙은 Deep Connector 컬렉션</td></tr><tr><td>걸리는 시간</td><td>흐름 시험 5분, 버전 저장·업로드 5분, 처리 1~3분</td></tr><tr><td>난이도</td><td>★★★☆☆</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="준비물">준비물<a href="#준비물" class="hash-link" aria-label="준비물에 대한 직접 링크" title="준비물에 대한 직접 링크" translate="no">​</a></h2>
 
 
@@ -98,7 +98,7 @@
 
 
 <table><thead><tr><th>제품</th><th>받는 확장자</th></tr></thead><tbody><tr><td>Deep Docurator 입력 노드</td><td>pdf, doc, docx, hwp, hwpx, pptx, xlsx, xlsm, xlsb, xls, txt, csv, md, html, htm, png, jpg, jpeg, tiff, tif, bmp, webp</td></tr><tr><td>Deep Connector 업로드</td><td>pdf, png, jpg, jpeg, webp, tiff, tif, bmp, doc, docx, pptx, md, html, htm, xlsx, xlsm, xlsb, xls, hwp, hwpx</td></tr></tbody></table>
-<p>txt와 csv는 Deep Docurator에서는 처리되지만 Deep Connector 지원 형식이 아닙니다. 이 실습에서는 일부러 txt를 함께 골라 보았는데, 업로드 화면에서는 제외 0개로 통과했지만 처리된 문서 목록에는 들어오지 않았습니다. 실제 업무에서는 txt를 md로, csv를 xlsx로 저장해 올리세요.</p>
+<p>txt와 csv는 Deep Docurator에서는 처리되지만 Deep Connector 지원 형식이 아닙니다. 보통은 업로드 화면에서 &quot;지원하지 않는 형식&quot;으로 제외됩니다. 이 실습에서는 일부러 txt를 함께 골랐고, 예시 환경은 업로드 화면이 txt도 받도록 설정되어 있어 제외 0개로 통과했습니다. 그래도 서버가 받지 않아 문서 목록에는 들어오지 않았습니다. 실제 업무에서는 txt를 md로, csv를 xlsx로 저장해 올리세요.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1단계-문서-한-개로-흐름-시험하기">1단계. 문서 한 개로 흐름 시험하기<a href="#1단계-문서-한-개로-흐름-시험하기" class="hash-link" aria-label="1단계. 문서 한 개로 흐름 시험하기에 대한 직접 링크" title="1단계. 문서 한 개로 흐름 시험하기에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class=""><strong>빈 캔버스</strong>로 새 플로우를 만듭니다. 이름: 회의록 일괄 정리. 설명: 회의록·회의 메모를 600자 청크로 나누고 요약·결정사항·담당자를 붙이는 흐름.</li>
@@ -136,8 +136,8 @@
 
 
 <table><thead><tr><th>노드</th><th>설정</th><th>값</th></tr></thead><tbody><tr><td>청킹</td><td><strong>전략</strong> / <strong>최대 청크 길이 (글자)</strong> / <strong>최대 목표 겹침 (글자 수)</strong></td><td>재귀 (마크다운 인식) / 600 / 50</td></tr><tr><td>메타데이터</td><td>필드 summary(문자열)</td><td>이 청크 내용을 한국어 한 문장으로 요약</td></tr><tr><td>메타데이터</td><td>필드 결정사항(배열(문자열))</td><td>청크에 적힌 결정 사항. 없으면 빈 배열</td></tr><tr><td>메타데이터</td><td>필드 담당자(배열(문자열))</td><td>후속 조치를 맡은 사람이나 부서 이름. 없으면 빈 배열</td></tr></tbody></table>
-<p>예시는 3초 안에 끝났고, 메타데이터 노드에 summary &quot;AI혁신팀 주간 회의에서 회의록 양식 통합, 보고서 검토 절차 개선, 견적서 비교 방법 시범 도입을 논의…&quot;, 결정사항 세 개, 담당자 &quot;김그루&quot;가 붙었습니다. 결과가 기대와 다르면 여기서 설정을 고친 뒤 배포합니다.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="2단계-deep-connector에-배포하기">2단계. Deep Connector에 배포하기<a href="#2단계-deep-connector에-배포하기" class="hash-link" aria-label="2단계. Deep Connector에 배포하기에 대한 직접 링크" title="2단계. Deep Connector에 배포하기에 대한 직접 링크" translate="no">​</a></h2>
+<p>예시는 3초 안에 끝났고, 메타데이터 노드에 summary &quot;AI혁신팀 주간 회의에서 회의록 양식 통합, 보고서 검토 절차 개선, 견적서 비교 방법 시범 도입을 논의…&quot;, 결정사항 세 개, 담당자 &quot;김그루&quot;가 붙었습니다. 결과가 기대와 다르면 여기서 설정을 고친 뒤 2단계로 갑니다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="2단계-버전으로-저장하고-deep-connector에-공개하기">2단계. 버전으로 저장하고 Deep Connector에 공개하기<a href="#2단계-버전으로-저장하고-deep-connector에-공개하기" class="hash-link" aria-label="2단계. 버전으로 저장하고 Deep Connector에 공개하기에 대한 직접 링크" title="2단계. 버전으로 저장하고 Deep Connector에 공개하기에 대한 직접 링크" translate="no">​</a></h2>
 <p>Deep Connector는 버전으로 저장한 흐름만 쓰므로, 먼저 버전을 만들고 공개합니다.</p>
 <ol>
 <li class="">편집기 위쪽 <strong>저장</strong>을 누릅니다. &quot;v1 버전으로 저장&quot; 창이 열리면 <strong>변경 사유</strong>에 &quot;회의록 일괄 정리 첫 버전&quot;을 적고 <strong>저장</strong>을 누릅니다.</li>
@@ -178,7 +178,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>항목</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td>파일 확인 결과</td><td>&quot;전체 4개 중 4개 업로드 (43.3 KB), 제외 0개&quot;와 파일마다 확인됨. txt도 여기서는 제외되지 않았습니다.</td></tr><tr><td>2</td><td><strong>파이프라인</strong></td><td>회의록 일괄 정리 (기본). 컬렉션 기본값이 미리 골라져 있습니다.</td></tr><tr><td>3</td><td><strong>문서 업로드 (4)</strong></td><td>누르면 네 파일이 대기열에 들어가 차례로 처리됩니다.</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>항목</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td>파일 확인 결과</td><td>&quot;전체 4개 중 4개 업로드 (43.3 KB), 제외 0개&quot;와 파일마다 확인됨. 예시 환경에서는 txt도 확인됨으로 보였습니다. 보통은 &quot;지원하지 않는 형식&quot;으로 제외되어 3개만 올라갑니다.</td></tr><tr><td>2</td><td><strong>파이프라인</strong></td><td>회의록 일괄 정리 (기본). 컬렉션 기본값이 미리 골라져 있습니다.</td></tr><tr><td>3</td><td><strong>문서 업로드 (4)</strong></td><td>누르면 파일이 대기열에 들어가 차례로 처리됩니다. 괄호 안의 숫자는 올릴 파일 수입니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="4단계-처리-결과-확인하기">4단계. 처리 결과 확인하기<a href="#4단계-처리-결과-확인하기" class="hash-link" aria-label="4단계. 처리 결과 확인하기에 대한 직접 링크" title="4단계. 처리 결과 확인하기에 대한 직접 링크" translate="no">​</a></h2>
 <p><span class="manual-shot" role="figure" aria-label="일괄 처리 뒤 문서 목록"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/practice-batch-documents-60d241ccf375d5b3a16e83060fe58b9d.png" target="_blank" rel="noopener"><img width="2591" height="1620" src="/deep-agent-platform/assets/images/practice-batch-documents-60d241ccf375d5b3a16e83060fe58b9d.png" alt="총 3개 문서와 문서별 청크 수에 번호를 붙인 Deep Connector 문서 목록" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">일괄 처리 뒤 문서 목록</span></span></p>
 
@@ -237,17 +237,17 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>Deep Connector 파이프라인 목록에 흐름이 없습니다.</td><td><strong>커넥터 노출</strong>을 켜지 않았거나, <strong>일반</strong> 탭의 스위치만 켜고 <strong>저장</strong>을 누르지 않았습니다.</td><td>2단계를 다시 하고 업로드 화면을 새로 엽니다.</td></tr><tr><td>올린 파일 수보다 문서 수가 적습니다.</td><td>Deep Connector 지원 형식이 아닌 파일(txt, csv, ppt 등)이 섞였습니다. 업로드 화면에서 제외로 표시되지 않아도 처리되지 않을 수 있습니다.</td><td>txt는 md, csv는 xlsx, ppt는 pptx로 저장해 다시 올립니다.</td></tr><tr><td>흐름을 고친 뒤에도 예전 결과가 남아 있습니다.</td><td>고친 흐름을 버전으로 저장하지 않았거나, 이미 처리된 문서라 자동으로 다시 처리되지 않았습니다.</td><td>편집기에서 <strong>저장</strong>으로 새 버전을 만든 뒤 Deep Connector 문서 목록에서 <strong>다시 적재</strong>를 누릅니다.</td></tr><tr><td>입력 노드에 파일 여러 개를 끌어 놓았는데 하나만 들어갑니다.</td><td>입력 노드는 파일 한 개만 받습니다.</td><td>여러 문서는 이 실습처럼 Deep Connector 업로드로 처리합니다.</td></tr></tbody></table>
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>Deep Connector 파이프라인 목록에 흐름이 없습니다.</td><td><strong>커넥터 노출</strong>을 켜지 않았거나, <strong>일반</strong> 탭의 스위치만 켜고 <strong>저장</strong>을 누르지 않았습니다.</td><td>2단계를 다시 하고 업로드 화면을 새로 엽니다.</td></tr><tr><td>올린 파일 수보다 문서 수가 적습니다.</td><td>Deep Connector 지원 형식이 아닌 파일(txt, csv, ppt 등)이 섞였습니다. 업로드 화면에서 확인됨으로 보였어도 서버가 받지 않으면 목록에 들어오지 않습니다.</td><td>Deep Connector 화면 오른쪽 아래 <strong>문서 업로드 대기열</strong>을 펼쳐 실패한 파일과 사유를 봅니다. txt는 md, csv는 xlsx, ppt는 pptx로 저장해 다시 올립니다.</td></tr><tr><td>흐름을 고친 뒤에도 예전 결과가 남아 있습니다.</td><td>고친 흐름을 버전으로 저장하지 않았거나, 이미 처리된 문서라 자동으로 다시 처리되지 않았습니다.</td><td>편집기에서 <strong>저장</strong>으로 새 버전을 만든 뒤 Deep Connector 문서 목록에서 <strong>다시 적재</strong>를 누릅니다.</td></tr><tr><td>입력 노드에 파일 여러 개를 끌어 놓았는데 하나만 들어갑니다.</td><td>입력 노드는 파일 한 개만 받습니다.</td><td>여러 문서는 이 실습처럼 Deep Connector 업로드로 처리합니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
-<li class="">업로드 화면의 <strong>공통 메타데이터</strong>에 &quot;부서: AI혁신팀&quot;을 붙여 올리고, 흐름이 붙인 필드와 함께 검색 필터로 쓰는지 보세요.</li>
+<li class="">메타데이터 노드에 필드 department(문자열, 허용 값 &quot;AI혁신팀, 영업본부&quot;)를 더하고 <strong>저장</strong>으로 새 버전을 만드세요. 문서를 <strong>다시 적재</strong>한 뒤 Deep Connector 검색 화면의 <strong>메타데이터 필터</strong>에서 department로 결과가 좁혀지는지 봅니다. 검색 필터로 쓸 필드 이름에는 영문, 숫자, 밑줄만 씁니다. 결정사항, 담당자처럼 한글 이름인 필드는 청크에 값이 붙어도 필터로 고르면 검색이 실패합니다.</li>
 <li class=""><strong>폴더 추가</strong>로 회의록 폴더를 통째로 올려 보세요.</li>
-<li class="">흐름의 청킹 노드에서 **최대 청크 길이 (글자)**를 600에서 400으로 바꾸고 <strong>저장</strong>으로 v2를 만든 뒤, 문서 하나를 <strong>다시 적재</strong>해 청크 수가 어떻게 바뀌는지 비교하세요.</li>
+<li class="">흐름의 청킹 노드에서 **최대 청크 길이 (글자)**를 600에서 400으로 바꾸고 <strong>저장</strong>으로 새 버전을 만든 뒤, 문서 하나를 <strong>다시 적재</strong>해 청크 수가 어떻게 바뀌는지 비교하세요.</li>
 </ol>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/practice-presets-yaml/">실습 5: 프리셋 저장·불러오기와 YAML</a> — 검토한 흐름을 다른 사람에게 전달하기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/results-export/">결과 확인과 내보내기</a> — 커넥터 노출의 화면 설명</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/practice-field-extract/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">실습 3: 표와 필드 추출</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/practice-presets-yaml/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">실습 5: 프리셋과 YAML</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#목표" class="table-of-contents__link toc-highlight">목표</a></li><li><a href="#준비물" class="table-of-contents__link toc-highlight">준비물</a></li><li><a href="#1단계-문서-한-개로-흐름-시험하기" class="table-of-contents__link toc-highlight">1단계. 문서 한 개로 흐름 시험하기</a></li><li><a href="#2단계-deep-connector에-배포하기" class="table-of-contents__link toc-highlight">2단계. Deep Connector에 배포하기</a></li><li><a href="#3단계-컬렉션-만들고-파일-네-개-한-번에-올리기" class="table-of-contents__link toc-highlight">3단계. 컬렉션 만들고 파일 네 개 한 번에 올리기</a></li><li><a href="#4단계-처리-결과-확인하기" class="table-of-contents__link toc-highlight">4단계. 처리 결과 확인하기</a></li><li><a href="#흔한-실수와-해결" class="table-of-contents__link toc-highlight">흔한 실수와 해결</a></li><li><a href="#응용-과제" class="table-of-contents__link toc-highlight">응용 과제</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/practice-field-extract/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">실습 3: 표와 필드 추출</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/practice-presets-yaml/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">실습 5: 프리셋과 YAML</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#목표" class="table-of-contents__link toc-highlight">목표</a></li><li><a href="#준비물" class="table-of-contents__link toc-highlight">준비물</a></li><li><a href="#1단계-문서-한-개로-흐름-시험하기" class="table-of-contents__link toc-highlight">1단계. 문서 한 개로 흐름 시험하기</a></li><li><a href="#2단계-버전으로-저장하고-deep-connector에-공개하기" class="table-of-contents__link toc-highlight">2단계. 버전으로 저장하고 Deep Connector에 공개하기</a></li><li><a href="#3단계-컬렉션-만들고-파일-네-개-한-번에-올리기" class="table-of-contents__link toc-highlight">3단계. 컬렉션 만들고 파일 네 개 한 번에 올리기</a></li><li><a href="#4단계-처리-결과-확인하기" class="table-of-contents__link toc-highlight">4단계. 처리 결과 확인하기</a></li><li><a href="#흔한-실수와-해결" class="table-of-contents__link toc-highlight">흔한 실수와 해결</a></li><li><a href="#응용-과제" class="table-of-contents__link toc-highlight">응용 과제</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

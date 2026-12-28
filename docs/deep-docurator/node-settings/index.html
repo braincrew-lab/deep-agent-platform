@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 노드별 설정 항목 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 노드별 설정 항목 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 노드 추가 패널의 노드 14가지를 하나씩 열어, 작업 사이드바의 설정 탭에 보이는 항목을 빠짐없이 표로 정리한 참조 페이지입니다. 노드가 하는 일과 조합은 노드 안내, 청킹 전략별 차이는 청킹 전략과 옵션에 있습니다. 화면을 직접 따라 하며 익히려면 흐름 만들기 실습부터 보세요."><meta data-rh="true" property="og:description" content="이 페이지는 노드 추가 패널의 노드 14가지를 하나씩 열어, 작업 사이드바의 설정 탭에 보이는 항목을 빠짐없이 표로 정리한 참조 페이지입니다. 노드가 하는 일과 조합은 노드 안내, 청킹 전략별 차이는 청킹 전략과 옵션에 있습니다. 화면을 직접 따라 하며 익히려면 흐름 만들기 실습부터 보세요."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"노드별 설정 항목","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.fce1fcd0.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.f64c287d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -425,8 +425,14 @@
 
 
 
-<table><thead><tr><th>항목</th><th>처음 값</th><th>내용</th></tr></thead><tbody><tr><td><strong>평가 메트릭</strong></td><td>비어 있음</td><td>점수에 쓸 평가 지표 이름을 쉼표로 적습니다. 비우면 앞 평가 노드의 지표를 모두 씁니다.</td></tr><tr><td><strong>동점 우선순위 (후보 이름, 앞이 우선)</strong></td><td>비어 있음</td><td>점수가 같을 때 고를 평가 노드나 청킹 노드 이름을 앞에서부터 적습니다.</td></tr></tbody></table>
-<p>여러 평가 노드를 이 노드 하나에 연결합니다. 결과에는 후보별 점수표와 &quot;베스트: 전략 이름&quot;이 보이고, 고른 후보의 청크가 그대로 다음 노드로 넘어갑니다.</p>
+<table><thead><tr><th>항목</th><th>처음 값</th><th>내용</th></tr></thead><tbody><tr><td><strong>평가 메트릭</strong></td><td>비어 있음</td><td>종합 점수에 넣을 지표를 structure(제목 위치), semantic(의미 기반), preservation(정보 보존) 가운데 골라 영문 소문자로, 쉼표로 이어 적습니다. 비우면 셋 가운데 앞 평가 노드에서 잰 지표를 모두 씁니다. 원문 보존, Statistics, Boundary, Independence는 점수에 들어가지 않습니다.</td></tr><tr><td><strong>동점 우선순위 (후보 이름, 앞이 우선)</strong></td><td>비어 있음</td><td>점수가 같을 때 고를 평가 노드나 청킹 노드 이름을 먼저 고를 순서대로 쉼표로 이어 적습니다. 1등이 동점인데 비어 있으면 실행이 실패합니다.</td></tr></tbody></table>
+<p>청킹마다 평가 노드를 하나씩 잇고, 그 평가 노드들을 모두 이 노드 하나에 연결합니다. 이 노드는 스스로 채점하지 않으므로 청킹 노드를 바로 이으면 실행이 실패합니다. 후보는 다음 순서로 고릅니다.</p>
+<ol>
+<li class="">평가 노드들의 지표, 표본 수, 예산 같은 설정이 같은지 봅니다. 다르면 비교하지 않고 실행이 실패합니다.</li>
+<li class="">원문이 20자 이상 이어서 빠졌거나 최대 길이를 넘는 청크가 있는 후보를 뺍니다. 남는 후보가 없으면 실행이 실패합니다.</li>
+<li class="">남은 후보의 종합 점수를 비교해 가장 높은 후보의 청크를 바꾸지 않고 다음 노드로 넘깁니다.</li>
+</ol>
+<p>결과에는 후보별 점수표와 &quot;베스트:&quot; 뒤에 고른 후보가 보입니다. 후보는 청킹 전략 이름으로 표시되고, 전략 정보가 없으면 평가 노드 이름으로 표시됩니다. 점수 비중과 예시 계산은 <a class="" href="/deep-agent-platform/docs/deep-docurator/practice-chunk-compare/">실습 2</a>의 &quot;종합 점수를 읽는 법&quot;에 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="메타데이터">메타데이터<a href="#메타데이터" class="hash-link" aria-label="메타데이터에 대한 직접 링크" title="메타데이터에 대한 직접 링크" translate="no">​</a></h2>
 
 
@@ -459,7 +465,7 @@
 
 
 <table><thead><tr><th>항목</th><th>처음 값</th><th>내용</th></tr></thead><tbody><tr><td><strong>배치 모드</strong></td><td>수동</td><td>수동은 한 번에 정한 개수씩, 자동은 모델 예산에 맞춰 묶어 보냅니다.</td></tr><tr><td><strong>배치당 최대 항목 수</strong></td><td>30</td><td>수동일 때 한 번에 보내는 청크 수입니다.</td></tr><tr><td><strong>문서 구조</strong></td><td>선택</td><td>필수로 바꾸면 앞에 목차 정보가 있어야 합니다.</td></tr><tr><td><strong>필드</strong></td><td>title, summary, keywords, category</td><td><strong>고급 설정</strong>의 추출 필드입니다. 줄마다 필드 이름, 타입, 설명, 허용 값을 정하고 <strong>필드 추가</strong>, <strong>제거</strong>로 늘리거나 줄입니다.</td></tr></tbody></table>
-<p>필드의 타입은 문자열, 숫자, 정수, 불리언, 배열(문자열), 배열(숫자), 배열(정수), 배열(불리언) 중 하나입니다. 허용 값은 &quot;값=설명&quot; 형식으로 적고, 비우면 자유값이 되어 검색 필터에는 쓰이지 않습니다. 숫자·불리언 필드에 허용 값을 넣으면 &quot;이 타입엔 안 씀&quot;이 표시되고 그대로 실행하면 실패합니다. 필드가 하나도 없으면 &quot;추출 필드를 하나 이상 추가하세요.&quot;가 보입니다.</p>
+<p>필드의 타입은 문자열, 숫자, 정수, 불리언, 배열(문자열), 배열(숫자), 배열(정수), 배열(불리언) 중 하나입니다. 허용 값은 &quot;값=설명&quot; 형식으로 적습니다. 비우면 자유값이 되어 같은 뜻이 여러 표현으로 나올 수 있으므로, 검색 필터로 쓸 문자열·배열(문자열) 필드에는 허용 값을 넣습니다. 숫자·불리언 필드는 허용 값을 비워 둡니다. Deep Connector 검색 필터로 쓸 필드 이름에는 영문, 숫자, 밑줄만 씁니다. 한글 이름도 값은 뽑히지만 필터로 고르면 검색이 실패합니다. 숫자·불리언 필드에 허용 값을 넣으면 &quot;이 타입엔 안 씀&quot;이 표시되고 그대로 실행하면 실패합니다. 필드가 하나도 없으면 &quot;추출 필드를 하나 이상 추가하세요.&quot;가 보입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="라우터">라우터<a href="#라우터" class="hash-link" aria-label="라우터에 대한 직접 링크" title="라우터에 대한 직접 링크" translate="no">​</a></h2>
 
 
