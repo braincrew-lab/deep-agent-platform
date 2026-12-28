@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 문서 올리기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/upload-documents/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 문서 올리기 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 컬렉션에 문서를 올리는 방법을 자세히 설명합니다. 지원하는 확장자 20가지와 형식별 처리 방식, 파이프라인 선택, 파일별·공통 메타데이터, 중복 확인, 업로드만 하기 옵션, 업로드 대기열, 관리자가 서버 저장소의 폴더를 통째로 들여오는 방법을 다룹니다. 첫 업로드를 따라 해 보려면 시작하기를, 형식이 다른 파일 12개를 한꺼번에 올려 보려면 실습 1을 보세요."><meta data-rh="true" property="og:description" content="이 페이지는 컬렉션에 문서를 올리는 방법을 자세히 설명합니다. 지원하는 확장자 20가지와 형식별 처리 방식, 파이프라인 선택, 파일별·공통 메타데이터, 중복 확인, 업로드만 하기 옵션, 업로드 대기열, 관리자가 서버 저장소의 폴더를 통째로 들여오는 방법을 다룹니다. 첫 업로드를 따라 해 보려면 시작하기를, 형식이 다른 파일 12개를 한꺼번에 올려 보려면 실습 1을 보세요."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/upload-documents/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/upload-documents/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/upload-documents/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문서 올리기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/upload-documents"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.75df1367.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.fdafac71.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -364,7 +364,35 @@
 <table><thead><tr><th>상태</th><th>뜻</th><th>검색 가능 여부</th></tr></thead><tbody><tr><td>처리 대기중</td><td>업로드 대기열에 들어가 차례를 기다립니다.</td><td>안 됨</td></tr><tr><td>처리중</td><td>파이프라인이 문서를 읽고 나누는 중입니다.</td><td>안 됨</td></tr><tr><td>완료</td><td>청크가 만들어져 검색할 수 있습니다.</td><td>됨</td></tr><tr><td>처리 실패, 업로드 실패</td><td>처리 중 오류가 났습니다. 문서 이름 옆에 빨간 표시가 붙습니다.</td><td>안 됨</td></tr></tbody></table>
 <p>업로드한 직후 다른 화면으로 이동하면 &quot;업로드가 진행 중입니다. 이동하면 업로드가 취소될 수 있습니다.&quot; 경고가 나옵니다. 큰 파일은 업로드가 끝날 때까지 화면을 그대로 두세요.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="사용량-한도">사용량 한도<a href="#사용량-한도" class="hash-link" aria-label="사용량 한도에 대한 직접 링크" title="사용량 한도에 대한 직접 링크" translate="no">​</a></h2>
-<p>업로드 건수와 저장공간에는 사용자별, 팀스페이스별 한도가 있습니다. 사이드바 아래 사용량 막대에서 남은 양을 봅니다. 한도에 닿으면 업로드 화면 위에 &quot;할당량 제한으로 업로드가 차단되었습니다&quot;가 나오고 <strong>문서 업로드</strong> 버튼이 동작하지 않습니다. 대처 방법은 <a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a>에 있습니다.</p>
+<p>업로드 건수와 저장공간에는 사용자별, 팀스페이스별 한도가 있습니다. 사이드바 아래 사용량 막대에서 얼마나 썼는지 봅니다. 저장공간은 쓴 양과 한도가 함께 나오고, 월간 업로드는 이번 달에 올린 건수만 나오므로 막대 색으로 판단합니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>막대 색</th><th>뜻</th><th>업로드 화면에서 일어나는 일</th></tr></thead><tbody><tr><td>초록</td><td>한도의 80% 미만</td><td>안내 없이 올릴 수 있습니다.</td></tr><tr><td>노랑</td><td>한도의 80% 이상</td><td>화면을 열 때 &quot;한도에 근접했습니다.&quot;로 끝나는 알림이 한 번 나옵니다. 업로드는 됩니다.</td></tr><tr><td>빨강</td><td>한도에 닿았거나 거의 다 참(반올림해 100%)</td><td>화면 위에 &quot;할당량 제한으로 업로드가 차단되었습니다&quot;가 나오고 <strong>문서 업로드</strong> 버튼이 눌리지 않습니다.</td></tr></tbody></table>
+<p>막대가 빨간색이 아니어도 올리는 도중 한도를 넘으면, 한도 안의 파일은 올라가고 넘는 파일만 서버가 받지 않습니다. 받지 않은 파일은 업로드 대기열에서 확인합니다. 파일을 많이 올리기 전에는 관리자에게 남은 건수를 확인합니다. 대처 방법은 <a class="" href="/deep-agent-platform/docs/deep-connector/troubleshooting/">문제 해결</a>에 있습니다.</p>
+<p>할당량 기능을 끈 배포에서는 사용량 막대가 보이지 않고 이 한도로 업로드를 막지 않습니다. 업로드 화면이 200 MB를 넘는 파일을 제외하는 것은 그대로입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/documents-and-chunks/">문서와 청크 확인</a> — 처리 결과를 원본과 대조하는 방법</li>
