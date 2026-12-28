@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">세부 설정과 메모리 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="세부 설정과 메모리 | Deep Platform"><meta data-rh="true" name="description" content="에이전트 하나하나의 실행 방식은 에이전트 편집 화면의 설정 탭에서, 모든 대화에 걸쳐 나를 기억하는 방식은 에셋 화면의 메모리 탭에서, 화면 모양과 언어는 환경설정에서 정합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 주간 업무 보고서 도우미의 실행 설정을 다듬고, 메모리에 보고서 작성 선호를 남기고, 화면을 자기에게 맞게 바꾸는 과정을 설명합니다."><meta data-rh="true" property="og:description" content="에이전트 하나하나의 실행 방식은 에이전트 편집 화면의 설정 탭에서, 모든 대화에 걸쳐 나를 기억하는 방식은 에셋 화면의 메모리 탭에서, 화면 모양과 언어는 환경설정에서 정합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 주간 업무 보고서 도우미의 실행 설정을 다듬고, 메모리에 보고서 작성 선호를 남기고, 화면을 자기에게 맞게 바꾸는 과정을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"세부 설정과 메모리","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/environment-settings"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.996bd707.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.4f5941c5.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -15,13 +15,151 @@
 <p>에이전트 하나하나의 실행 방식은 에이전트 편집 화면의 <strong>설정</strong> 탭에서, 모든 대화에 걸쳐 나를 기억하는 방식은 <strong>에셋</strong> 화면의 <strong>메모리</strong> 탭에서, 화면 모양과 언어는 <strong>환경설정</strong>에서 정합니다. 이 페이지는 브레인크루 AI혁신팀 김그루 사원이 <strong>주간 업무 보고서 도우미</strong>의 실행 설정을 다듬고, 메모리에 보고서 작성 선호를 남기고, 화면을 자기에게 맞게 바꾸는 과정을 설명합니다.</p>
 <p><strong>이 페이지에서 할 수 있는 일</strong></p>
 <ul>
-<li class="">에이전트 편집 화면 <strong>설정</strong> 탭의 구성(에이전트 모드, Recursion Limit, MCP 서버, Webhook, Context Compaction)과 묶음마다 값을 저장하는 버튼을 압니다.</li>
+<li class="">에이전트마다 정하는 실행 설정이 어디에 있고, 묶음마다 값을 어떻게 저장하는지 압니다.</li>
 <li class=""><strong>Recursion Limit</strong>의 최대 처리 단계 수를 1부터 1000 사이로 정합니다(기본 500).</li>
-<li class=""><strong>Context Compaction</strong>으로 긴 대화를 자동 요약하는 시점(10부터 95%까지)과 남길 최근 메시지 수(2개부터 100개까지)를 정합니다.</li>
-<li class=""><strong>에셋</strong> 화면의 <strong>메모리</strong> 탭에서 메모리를 켜고 <strong>추출 모델</strong>을 고르고, <strong>메모리 편집</strong> 창에서 기억된 내용을 고칩니다.</li>
-<li class=""><strong>환경설정</strong>에서 컬러 테마, 서체, 글자 크기, 표시 언어, 푸시 알림을 바꿉니다.</li>
-<li class=""><strong>프로필</strong>에서 계정 정보와 기본 워크스페이스를 확인하고, 닉네임과 비밀번호를 바꿉니다.</li>
+<li class=""><strong>Context Compaction</strong>으로 긴 대화를 자동 요약하는 시점(10부터 95%까지)과 남길 최근 메시지 수(2개부터 100개까지)를 정합니다(이전 화면).</li>
+<li class="">메모리를 켜고 기억된 내용을 고칩니다. <strong>추출 모델</strong>은 이전 화면에서만 고릅니다.</li>
+<li class="">표시 언어와 푸시 알림을 바꿉니다. 새 화면에서는 화면 모드를, 이전 화면에서는 컬러 테마, 서체, 글자 크기를 고릅니다.</li>
+<li class=""><strong>프로필</strong>에서 계정 정보와 기본 워크스페이스를 확인합니다. 새 화면의 프로필 설정에서는 닉네임과 비밀번호를 바꿀 수 없습니다.</li>
 </ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-설정-찾기">새 화면에서 설정 찾기<a href="#새-화면에서-설정-찾기" class="hash-link" aria-label="새 화면에서 설정 찾기에 대한 직접 링크" title="새 화면에서 설정 찾기에 대한 직접 링크" translate="no">​</a></h2>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있으면 새 화면입니다. 이 페이지에서 다루는 설정은 새 화면에서 다음 자리에 있습니다. 사용자 메뉴는 사이드바 맨 아래 내 이름을 누르면 열립니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>설정</th><th>이전 화면</th><th>새 화면</th></tr></thead><tbody><tr><td>처리 단계 한도(Recursion Limit), MCP 서버, 웹훅</td><td>에이전트 편집 화면 <strong>설정</strong> 탭</td><td>에이전트 수정 화면 오른쪽 탭 줄 끝의 <strong>더보기</strong> &gt; <strong>에이전트 설정</strong></td></tr><tr><td>문서로 받기</td><td><strong>설정</strong> 탭의 <strong>에이전트 모드</strong></td><td>대화 화면 입력란 아래 <strong>문서 작성</strong> 스위치. 요청마다 켜고 끕니다.</td></tr><tr><td>긴 대화 요약(Context Compaction)</td><td><strong>설정</strong> 탭</td><td>조정하는 항목이 없음</td></tr><tr><td>모든 에이전트가 참고하는 메모리</td><td><strong>에셋</strong> 화면 <strong>메모리</strong> 탭</td><td>사용자 메뉴의 <strong>메모리 설정</strong></td></tr><tr><td>이 에이전트만 참고하는 메모리</td><td>없음</td><td>에이전트 수정 화면의 <strong>더보기</strong> &gt; <strong>메모리</strong></td></tr><tr><td>화면 모드, 언어, 알림</td><td><strong>환경설정</strong></td><td>사용자 메뉴의 <strong>앱 설정</strong></td></tr><tr><td>계정 정보</td><td><strong>프로필</strong></td><td>사용자 메뉴의 <strong>프로필 설정</strong></td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면의-에이전트-설정">새 화면의 에이전트 설정<a href="#새-화면의-에이전트-설정" class="hash-link" aria-label="새 화면의 에이전트 설정에 대한 직접 링크" title="새 화면의 에이전트 설정에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>에이전트 설정</strong>에는 <strong>기본 정보</strong>, <strong>처리 단계 한도</strong>, <strong>MCP 서버</strong>, <strong>웹훅</strong>이 차례로 있습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>묶음</th><th>정하는 것</th><th>저장하는 방법</th></tr></thead><tbody><tr><td><strong>기본 정보</strong></td><td>이름(100자까지), 설명(500자까지)</td><td>화면 맨 위 <strong>저장</strong></td></tr><tr><td><strong>처리 단계 한도</strong></td><td><strong>최대 처리 단계 수</strong>. 1부터 1000까지의 정수, 기본값 500</td><td><strong>에이전트 설정</strong> 위쪽의 <strong>저장</strong></td></tr><tr><td><strong>MCP 서버</strong></td><td>서버 이름(소문자로 시작, 소문자·숫자·하이픈, 3~50자)과 설명</td><td><strong>MCP 서버 활성화</strong>. 켠 뒤 고칠 때는 <strong>MCP 설정 업데이트</strong></td></tr><tr><td><strong>웹훅</strong></td><td><strong>웹훅 사용</strong> 스위치. 켜면 <strong>웹훅 주소</strong>가 보임</td><td>바꾸는 즉시</td></tr></tbody></table>
+<p>최대 처리 단계 수를 바꾸면 <strong>저장</strong> 왼쪽에 &quot;변경사항 있음&quot;이 보입니다. 저장되면 버튼이 잠깐 &quot;저장됨&quot;으로 바뀝니다. 범위를 벗어난 값을 넣으면 &quot;1에서 1000 사이의 정수를 입력해 주세요.&quot;가 나오고 저장할 수 없습니다.</p>
+<p>Context Compaction을 조정하는 항목은 없지만 긴 대화를 요약하는 동작은 그대로 있습니다. 이전 화면에서 저장한 값은 쓰이지 않고, 대화가 모델 컨텍스트의 80%를 넘으면 최근 메시지 15개를 뺀 앞부분을 요약합니다. 컨텍스트 길이를 알 수 없는 모델은 고정된 기준을 씁니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면의-메모리-설정">새 화면의 메모리 설정<a href="#새-화면의-메모리-설정" class="hash-link" aria-label="새 화면의 메모리 설정에 대한 직접 링크" title="새 화면의 메모리 설정에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>메모리 설정</strong>에 저장한 내용은 어떤 에이전트와 대화해도 반영됩니다. 이전 화면처럼 글 한 덩어리를 고치는 대신, 한 줄짜리 메모리를 하나씩 더하고 지웁니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>설명</th></tr></thead><tbody><tr><td><strong>전체 메모리 사용</strong></td><td>끄면 모든 에이전트가 아래 메모리를 참고하지 않습니다. 한 번도 바꾸지 않았다면 워크스페이스 기본값을 따릅니다.</td></tr><tr><td><strong>대화에서 자동으로 기억</strong></td><td>처음에는 꺼져 있습니다. 지금은 켜고 끈 상태만 저장되고, 화면 설명에 있는 메모리 후보 제안은 아직 동작하지 않습니다.</td></tr><tr><td>입력란과 <strong>추가</strong></td><td>메모리를 한 번에 하나, 120자까지 적습니다. 모두 합쳐 2,000자까지 저장됩니다.</td></tr><tr><td><strong>저장된 메모리</strong></td><td>줄마다 <strong>삭제</strong>가 있고, <strong>전체 삭제</strong>로 한꺼번에 지웁니다. 지운 메모리는 되돌릴 수 없습니다.</td></tr></tbody></table>
+<p>추출 모델을 고르는 칸은 없습니다. <strong>전체 메모리 사용</strong>을 켤 때 &quot;기본 메모리 모델이 없어 켤 수 없어요&quot;가 나오면 관리자에게 워크스페이스의 기본 메모리 모델을 정해 달라고 요청합니다. 대화 내용이 메모리에 저절로 쌓이는지는 설치 환경에 따라 다르므로, 꼭 기억해야 할 내용은 직접 추가합니다.</p>
+<p><strong>새 화면에서 따라 해 보기</strong></p>
+<ol>
+<li class="">
+<p>사용자 메뉴에서 <strong>메모리 설정</strong>을 누르고, <strong>전체 메모리 사용</strong>이 꺼져 있으면 켭니다.</p>
+</li>
+<li class="">
+<p>아래 문장을 한 줄씩 입력하고 그때마다 <strong>추가</strong>를 누릅니다.</p>
+<blockquote>
+<p>프롬프트: 답변은 한국어 존댓말로 쓴다.</p>
+</blockquote>
+<blockquote>
+<p>프롬프트: 결론을 먼저 적고 표로 정리한다.</p>
+</blockquote>
+<blockquote>
+<p>프롬프트: 금액은 만원 단위로 적는다.</p>
+</blockquote>
+</li>
+<li class="">
+<p>새 스레드에서 &quot;이번 주 업무를 정리해 주세요&quot;를 보내 결론이 먼저 나오는지 봅니다.</p>
+</li>
+</ol>
+<p>한 에이전트에만 적용할 내용은 그 에이전트의 <strong>더보기</strong> &gt; <strong>메모리</strong>에 적습니다. <strong>수정</strong>을 눌러 5,000자까지 쓸 수 있고, 스위치로 켜고 끕니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면의-앱-설정과-프로필-설정">새 화면의 앱 설정과 프로필 설정<a href="#새-화면의-앱-설정과-프로필-설정" class="hash-link" aria-label="새 화면의 앱 설정과 프로필 설정에 대한 직접 링크" title="새 화면의 앱 설정과 프로필 설정에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>앱 설정</strong>에서는 <strong>화면 모드</strong>(라이트 모드, 다크 모드), <strong>표시 언어</strong>(한국어, 영어), <strong>푸시 알림</strong>을 바꿉니다. 바꾸는 즉시 저장되고, 푸시 알림을 끈 상태도 유지됩니다. 컬러 테마, 서체, 글자 크기를 고르는 항목은 없습니다. <strong>정보</strong>에는 버전과 <strong>릴리스 노트</strong> 버튼이 있습니다.</p>
+<p><strong>프로필 설정</strong>에서 바꿀 수 있는 것은 프로필 사진뿐입니다. 캐릭터를 고르거나 5MB 이하 PNG, JPG 사진을 올립니다. 이메일, 닉네임, 워크스페이스, 부서 같은 정보는 보기만 할 수 있고 닉네임이나 비밀번호를 바꾸는 버튼은 없습니다. 바꿔야 하면 관리자에게 문의합니다.</p>
+<p>아래 절의 그림, 버튼 이름, 순서는 이전 화면 기준입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="에이전트-편집-화면의-설정-탭">에이전트 편집 화면의 설정 탭<a href="#에이전트-편집-화면의-설정-탭" class="hash-link" aria-label="에이전트 편집 화면의 설정 탭에 대한 직접 링크" title="에이전트 편집 화면의 설정 탭에 대한 직접 링크" translate="no">​</a></h2>
 <p>에이전트 편집 화면 오른쪽 탭 줄 끝의 <strong>설정</strong>을 누르면 &quot;에이전트 실행 설정을 관리합니다&quot; 화면이 열립니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="설정 탭"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/environment-settings-settings-tab-8b6c73f62cb678097e4c9198b8e3c19b.png" target="_blank" rel="noopener"><img width="1312" height="1508" src="/deep-agent-platform/assets/images/environment-settings-settings-tab-8b6c73f62cb678097e4c9198b8e3c19b.png" alt="에이전트 편집 화면 설정 탭에서 설정 탭, 에이전트 모드, 최대 처리 단계 수, 저장에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">설정 탭</span></span></p>
@@ -462,6 +600,7 @@
 <p><strong>이럴 때 쓰세요</strong>: 김그루 사원은 주간 업무 보고서 도우미를 복제해 월간 보고용으로 바꿨는데, 복제한 쪽만 답이 중간에 멈추는 일이 잦았습니다. 두 에이전트의 <strong>설정</strong> 탭을 나란히 열어 이 표의 처음 값과 비교해 보니 복제본의 최대 처리 단계 수만 낮게 바뀌어 있어, 500으로 되돌리고 탭 맨 위 <strong>저장</strong>을 누른 뒤 헤더 <strong>저장</strong>으로 현재 버전에 기록했습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="정리">정리<a href="#정리" class="hash-link" aria-label="정리에 대한 직접 링크" title="정리에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
+<li class="">새 화면에서는 에이전트별 실행 방식을 <strong>더보기</strong> &gt; <strong>에이전트 설정</strong>에서, 메모리와 화면 설정을 사용자 메뉴에서 정합니다. 아래 항목은 이전 화면 기준입니다.</li>
 <li class="">에이전트별 실행 방식은 에이전트 편집 화면 <strong>설정</strong> 탭에서 정합니다. Recursion Limit은 1부터 1000까지(기본 500)이고 탭 맨 위 <strong>저장</strong>으로, Context Compaction은 비율 10부터 95%까지와 최근 메시지 2개부터 100개까지(처음 값 80%, 10개)이고 묶음 안의 <strong>저장</strong>으로 저장합니다. Recursion Limit은 작업이 중간에 멈추지 않게 하는 안전 한도입니다.</li>
 <li class="">내 계정 기준의 기억은 <strong>에셋</strong> 화면의 <strong>메모리</strong> 탭에서 켜고 <strong>메모리 편집</strong> 창에서 고칩니다.</li>
 <li class="">화면 모양과 언어는 <strong>환경설정</strong>에서 바꿉니다. <strong>프로필</strong>에서는 계정 정보를 확인하고 닉네임과 비밀번호를 바꾸며, 기본 워크스페이스는 보기만 할 수 있습니다.</li>
@@ -472,6 +611,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/mcp-agent/">MCP와 에이전트의 MCP화</a> — 설정 탭의 MCP 서버 묶음</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/code-snippets/">코드 스니펫과 외부 API</a> — 설정 탭의 Webhook 묶음과 API 키</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/scheduling/">스케줄링과 백그라운드 모드</a> — 단계가 많은 작업을 자동으로 실행하는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/models/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">모델 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/middleware/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">미들웨어와 개인정보 보호</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-편집-화면의-설정-탭" class="table-of-contents__link toc-highlight">에이전트 편집 화면의 설정 탭</a><ul><li><a href="#context-compaction" class="table-of-contents__link toc-highlight">Context Compaction</a></li><li><a href="#따라-해-보기-주간-업무-보고서-도우미-실행-설정-다듬기" class="table-of-contents__link toc-highlight">따라 해 보기: 주간 업무 보고서 도우미 실행 설정 다듬기</a></li></ul></li><li><a href="#에셋-화면의-메모리-탭" class="table-of-contents__link toc-highlight">에셋 화면의 메모리 탭</a><ul><li><a href="#메모리-편집-창" class="table-of-contents__link toc-highlight">메모리 편집 창</a></li><li><a href="#따라-해-보기-보고서-작성-선호-남기기" class="table-of-contents__link toc-highlight">따라 해 보기: 보고서 작성 선호 남기기</a></li></ul></li><li><a href="#환경설정" class="table-of-contents__link toc-highlight">환경설정</a></li><li><a href="#프로필" class="table-of-contents__link toc-highlight">프로필</a></li><li><a href="#처음-값-한눈에-보기" class="table-of-contents__link toc-highlight">처음 값 한눈에 보기</a></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/models/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">모델 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/middleware/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">미들웨어와 개인정보 보호</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#새-화면에서-설정-찾기" class="table-of-contents__link toc-highlight">새 화면에서 설정 찾기</a><ul><li><a href="#새-화면의-에이전트-설정" class="table-of-contents__link toc-highlight">새 화면의 에이전트 설정</a></li><li><a href="#새-화면의-메모리-설정" class="table-of-contents__link toc-highlight">새 화면의 메모리 설정</a></li><li><a href="#새-화면의-앱-설정과-프로필-설정" class="table-of-contents__link toc-highlight">새 화면의 앱 설정과 프로필 설정</a></li></ul></li><li><a href="#에이전트-편집-화면의-설정-탭" class="table-of-contents__link toc-highlight">에이전트 편집 화면의 설정 탭</a><ul><li><a href="#context-compaction" class="table-of-contents__link toc-highlight">Context Compaction</a></li><li><a href="#따라-해-보기-주간-업무-보고서-도우미-실행-설정-다듬기" class="table-of-contents__link toc-highlight">따라 해 보기: 주간 업무 보고서 도우미 실행 설정 다듬기</a></li></ul></li><li><a href="#에셋-화면의-메모리-탭" class="table-of-contents__link toc-highlight">에셋 화면의 메모리 탭</a><ul><li><a href="#메모리-편집-창" class="table-of-contents__link toc-highlight">메모리 편집 창</a></li><li><a href="#따라-해-보기-보고서-작성-선호-남기기" class="table-of-contents__link toc-highlight">따라 해 보기: 보고서 작성 선호 남기기</a></li></ul></li><li><a href="#환경설정" class="table-of-contents__link toc-highlight">환경설정</a></li><li><a href="#프로필" class="table-of-contents__link toc-highlight">프로필</a></li><li><a href="#처음-값-한눈에-보기" class="table-of-contents__link toc-highlight">처음 값 한눈에 보기</a></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">에이전트 수정 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="에이전트 수정 | Deep Platform"><meta data-rh="true" name="description" content="에이전트를 쓰다 보면 지침에 규칙을 더하거나, 모델과 연결 항목을 바꾸거나, 답이 달라진 원인을 찾아 이전 상태로 돌아가야 할 때가 있습니다. 이 페이지는 에이전트 편집 화면의 메뉴를 헤더, 가운데 편집 영역, 오른쪽 탭 순서로 설명하고, 김그루 사원이 주간 업무 보고서 도우미의 지침에 규칙을 더해 새 버전으로 저장하고 되돌리는 과정을 따라 합니다."><meta data-rh="true" property="og:description" content="에이전트를 쓰다 보면 지침에 규칙을 더하거나, 모델과 연결 항목을 바꾸거나, 답이 달라진 원인을 찾아 이전 상태로 돌아가야 할 때가 있습니다. 이 페이지는 에이전트 편집 화면의 메뉴를 헤더, 가운데 편집 영역, 오른쪽 탭 순서로 설명하고, 김그루 사원이 주간 업무 보고서 도우미의 지침에 규칙을 더해 새 버전으로 저장하고 되돌리는 과정을 따라 합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트 수정","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/agent-editing"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.996bd707.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.4f5941c5.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -17,11 +17,144 @@
 <ul>
 <li class="">에이전트 편집 화면의 헤더, 폼·비주얼 편집 영역, 오른쪽 탭에 있는 메뉴가 각각 무엇을 바꾸는지 확인합니다.</li>
 <li class="">헤더의 <strong>저장</strong>을 눌러야 저장되는 항목, 바꾸는 즉시 반영되는 항목, 설정 탭 카드의 버튼으로 저장하는 항목을 구분합니다.</li>
-<li class="">모델 설정 창에서 모델과 파라미터를 확인하고, <strong>변경 사항 확인</strong> 창에서 바뀌는 값을 확인한 뒤 저장합니다.</li>
-<li class="">설정 탭에서 에이전트 모드, Recursion Limit, MCP 서버, Webhook, Context Compaction을 조정합니다.</li>
-<li class="">지침을 고친 뒤 새 버전으로 저장하고, 버전 목록에서 이전 버전으로 되돌립니다.</li>
+<li class="">모델 설정 창에서 모델과 파라미터를 확인하고 저장합니다. 이전 화면에서는 <strong>변경 사항 확인</strong> 창에서 바뀌는 값을 한 번 더 확인합니다.</li>
+<li class="">설정 탭에서 처리 단계 한도(Recursion Limit), MCP 서버, 웹훅을 조정합니다. 이전 화면에서는 에이전트 모드와 Context Compaction도 여기서 정합니다.</li>
+<li class="">지침을 고쳐 저장합니다. 새 버전으로 저장하고 버전 목록에서 되돌리는 기능은 이전 화면에만 있습니다.</li>
 <li class="">에이전트를 복제하거나 삭제하고, 워크스페이스에 등록을 요청합니다.</li>
 </ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-에이전트-수정하기">새 화면에서 에이전트 수정하기<a href="#새-화면에서-에이전트-수정하기" class="hash-link" aria-label="새 화면에서 에이전트 수정하기에 대한 직접 링크" title="새 화면에서 에이전트 수정하기에 대한 직접 링크" translate="no">​</a></h2>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있으면 새 화면입니다. 대화 화면 위쪽의 연필 버튼(<strong>에이전트 수정</strong>)을 누르면 수정 화면이 열립니다. 왼쪽에서 지침과 연결 항목을 고치고, 오른쪽 탭에서 대화로 고치거나 시험합니다.</p>
+<p>이전 화면과 달라진 점은 다음과 같습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>하려는 일</th><th>이전 화면</th><th>새 화면</th></tr></thead><tbody><tr><td>수정 화면 열기</td><td>사이드바의 <strong>에이전트 설정</strong></td><td>대화 화면 위쪽의 연필 버튼</td></tr><tr><td>지침 고치기</td><td>입력란에 바로 입력</td><td><strong>편집</strong>을 누르거나 지침 본문을 눌러 입력. <strong>미리보기</strong>로 돌아옴</td></tr><tr><td>미들웨어 붙이기</td><td><strong>미들웨어</strong>의 <strong>+ 미들웨어</strong></td><td>맨 아래 <strong>고급</strong>을 펼쳐 <strong>동작 방식</strong>에서 추가</td></tr><tr><td>말로 고치기</td><td><strong>Fix 에이전트</strong> 탭</td><td><strong>대화로 수정</strong> 탭</td></tr><tr><td>문서로 받기</td><td><strong>설정</strong> 탭의 <strong>에이전트 모드</strong></td><td>수정 화면에 설정이 없음. 대화 화면 입력란 아래 <strong>문서 작성</strong> 스위치를 켜고 요청</td></tr><tr><td>실행 설정 열기</td><td>오른쪽 <strong>설정</strong> 탭</td><td>오른쪽 탭 줄 끝의 <strong>더보기</strong> &gt; <strong>에이전트 설정</strong></td></tr><tr><td>긴 대화 요약 조정</td><td><strong>설정</strong> 탭의 <strong>Context Compaction</strong></td><td>조정하는 항목이 없음</td></tr><tr><td>모델 저장</td><td><strong>변경 사항 확인</strong> 창을 거쳐 저장</td><td>모델 설정 창에서 <strong>저장</strong>을 누르면 바로 저장</td></tr><tr><td>새 버전 만들기</td><td><strong>저장 옵션 더 보기</strong> &gt; <strong>새 버전으로 저장</strong></td><td>메뉴가 없음. 되돌아갈 사본은 <strong>복제</strong>나 <strong>ZIP으로 내보내기</strong>로 남김</td></tr><tr><td>이전 버전으로 되돌리기</td><td>헤더의 <strong>현재 버전</strong> 목록</td><td>기능이 없음</td></tr><tr><td>호출 코드 보기</td><td>헤더의 <strong>코드 스니펫</strong></td><td>대화 화면 위쪽의 연결 버튼(<strong>다른 서비스와 연동</strong>)</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-저장되는-방식">새 화면에서 저장되는 방식<a href="#새-화면에서-저장되는-방식" class="hash-link" aria-label="새 화면에서 저장되는 방식에 대한 직접 링크" title="새 화면에서 저장되는 방식에 대한 직접 링크" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>저장하는 방법</th></tr></thead><tbody><tr><td>이름, 설명, 지침</td><td>화면 맨 위 <strong>저장</strong>을 누릅니다. 바뀐 내용이 없으면 눌리지 않습니다.</td></tr><tr><td>도구, 지식, 동작 방식, 스킬 스위치</td><td>추가하거나 빼거나 켜고 끄는 즉시 저장됩니다.</td></tr><tr><td>서브 에이전트, 모델</td><td>창에서 고른 뒤 <strong>적용</strong>(서브 에이전트)이나 <strong>저장</strong>(모델)을 누릅니다.</td></tr><tr><td>추천 질문</td><td>입력하고 Enter를 누르거나 입력란을 벗어나면 저장됩니다.</td></tr><tr><td><strong>처리 단계 한도</strong></td><td><strong>에이전트 설정</strong> 위쪽의 <strong>저장</strong>을 누릅니다. 저장하기 전에 다른 탭으로 옮기거나 화면 맨 위 <strong>저장</strong>을 누르면 입력한 값이 사라집니다.</td></tr><tr><td>웹훅</td><td><strong>웹훅 사용</strong> 스위치를 바꾸는 즉시 저장됩니다.</td></tr><tr><td>MCP 서버</td><td>스위치를 켜고 이름을 적은 뒤 <strong>MCP 서버 활성화</strong>를 누릅니다. 끌 때는 스위치를 끄고 <strong>MCP 서버 비활성화</strong>를 누릅니다.</td></tr></tbody></table>
+<p>화면 맨 위 <strong>저장</strong> 오른쪽의 화살표(<strong>저장 옵션</strong>)를 누르면 <strong>저장하고 대화로 돌아가기</strong>와 <strong>ZIP으로 내보내기</strong>가 있습니다. <strong>대화로 수정</strong>에서 에이전트가 이름, 설명, 지침을 고치는 동안에는 <strong>저장</strong>이 눌리지 않습니다. 이때 마우스를 올리면 &quot;에이전트가 설정을 고치는 중이에요. 끝나면 저장할 수 있어요.&quot;가 보입니다.</p>
+<p>저장하지 않고 나가려 하면 &quot;저장하지 않은 변경 사항&quot; 창이 뜹니다. 남기려면 <strong>계속 편집</strong>을 누르고 저장합니다. <strong>나가기</strong>를 누르면 저장하지 않은 이름, 설명, 지침, 처리 단계 한도가 사라집니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-따라-해-보기-지침에-규칙-더하기">새 화면에서 따라 해 보기: 지침에 규칙 더하기<a href="#새-화면에서-따라-해-보기-지침에-규칙-더하기" class="hash-link" aria-label="새 화면에서 따라 해 보기: 지침에 규칙 더하기에 대한 직접 링크" title="새 화면에서 따라 해 보기: 지침에 규칙 더하기에 대한 직접 링크" translate="no">​</a></h3>
+<ol>
+<li class="">
+<p>주간 업무 보고서 도우미의 대화 화면 위쪽에서 연필 버튼을 누릅니다.</p>
+</li>
+<li class="">
+<p>바꾸기 전 상태를 남기려면 화면 맨 위 <strong>복제</strong>를 누릅니다. &quot;복제했어요, 워크스페이스에서 확인할 수 있어요&quot;가 나오고, 지금 화면에는 원본이 그대로 열려 있습니다.</p>
+</li>
+<li class="">
+<p><strong>지침</strong>의 <strong>편집</strong>을 누르고 맨 끝에 아래 문장을 붙입니다.</p>
+<blockquote>
+<p>프롬프트: 사용자가 지난주 보고서를 함께 주면 업무별 진행 표에 &quot;지난주 대비&quot; 열을 추가해 늘어남, 줄어듦, 같음, 신규 가운데 하나로 표시합니다. 지난주 보고서가 없으면 이 열을 만들지 않습니다.</p>
+</blockquote>
+</li>
+<li class="">
+<p>화면 맨 위 <strong>저장</strong>을 누릅니다. &quot;저장했어요&quot;가 나와야 대화와 <strong>테스트</strong> 탭에 새 지침이 쓰입니다.</p>
+</li>
+<li class="">
+<p><strong>테스트</strong> 탭에서 <strong>새 대화</strong>를 누르고 같은 업무 메모로 다시 요청해, 고치기 전 답과 비교합니다. <strong>테스트</strong> 탭에는 <strong>문서 작성</strong> 스위치가 없으므로, 문서로 받는 결과는 대화 화면에서 확인합니다.</p>
+</li>
+</ol>
+<p>새 화면에는 버전 목록이 없어 이전 버전으로 바꾸거나 버전을 지울 수 없습니다. 고치기 전 상태가 필요하면 저장하기 전에 <strong>복제</strong>나 <strong>ZIP으로 내보내기</strong>로 사본을 남깁니다.</p>
+<p>아래 절의 그림, 버튼 이름, 순서는 이전 화면 기준입니다. 오른쪽 탭 절에서 &quot;최신 화면&quot;이라고 적은 부분만 새 화면 설명입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="에이전트-편집-화면-열기와-전체-구성">에이전트 편집 화면 열기와 전체 구성<a href="#에이전트-편집-화면-열기와-전체-구성" class="hash-link" aria-label="에이전트 편집 화면 열기와 전체 구성에 대한 직접 링크" title="에이전트 편집 화면 열기와 전체 구성에 대한 직접 링크" translate="no">​</a></h2>
 <p>에이전트 대화 화면에서 왼쪽 사이드바의 <strong>에이전트 설정</strong>을 누르면 에이전트 편집 화면이 열립니다. 사이드바에는 대화 화면으로 돌아가는 <strong>뒤로</strong>, 이 에이전트와 새 대화를 여는 <strong>이 에이전트와 새 대화</strong>, 지금 화면인 <strong>에이전트 설정</strong>이 그대로 보입니다. 작업 영역은 위쪽 헤더, 가운데 편집 영역, 오른쪽 탭으로 나뉩니다. 헤더에는 이름, 설명과 저장·버전 버튼이 있고, 가운데 편집 영역에서는 <strong>폼</strong> / <strong>비주얼</strong> 전환으로 지침, 서브에이전트, 모델 설정, 도구함, 지식함, 미들웨어를 고칩니다. 오른쪽에는 <strong>Fix 에이전트</strong>, <strong>테스트</strong>, <strong>오프너</strong>, <strong>파일</strong>, <strong>스킬</strong>, <strong>스케줄</strong>, <strong>설정</strong> 탭이 있어, 가운데에서 바꾼 구성을 바로 시험하거나 실행 설정을 조정합니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="에이전트 편집 화면 전체 구성"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/agent-editing-overview-ef534ec2f96c0b7b432bc3ad33c9c956.png" target="_blank" rel="noopener"><img width="2614" height="1620" src="/deep-agent-platform/assets/images/agent-editing-overview-ef534ec2f96c0b7b432bc3ad33c9c956.png" alt="주간 업무 보고서 도우미 에이전트 편집 화면 전체에서 사이드바의 뒤로, 이 에이전트와 새 대화, 에이전트 설정과 오른쪽 탭 줄에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">에이전트 편집 화면 전체 구성</span></span></p>
@@ -906,6 +1039,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/chat-opener/">챗 오프너</a> — 새 대화 화면에 보이는 예시 질문을 오프너 탭에서 넣는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/agent-export-import/">에이전트 가져오기와 내보내기</a> — 저장 옵션 메뉴로 내보낸 ZIP 파일을 주고받는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/troubleshooting/">문제 해결</a> — 화면에 보이는 안내 문구별 원인과 직접 해 볼 일</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/agent-creation/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">에이전트 만들기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/fix-agent/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">Fix 에이전트</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-편집-화면-열기와-전체-구성" class="table-of-contents__link toc-highlight">에이전트 편집 화면 열기와 전체 구성</a></li><li><a href="#저장되는-방식" class="table-of-contents__link toc-highlight">저장되는 방식</a></li><li><a href="#헤더-이름-버전-저장" class="table-of-contents__link toc-highlight">헤더: 이름, 버전, 저장</a><ul><li><a href="#저장-옵션-메뉴" class="table-of-contents__link toc-highlight">저장 옵션 메뉴</a></li><li><a href="#버전-안내" class="table-of-contents__link toc-highlight">버전 안내</a></li><li><a href="#워크스페이스-등록" class="table-of-contents__link toc-highlight">워크스페이스 등록</a></li><li><a href="#코드-스니펫" class="table-of-contents__link toc-highlight">코드 스니펫</a></li></ul></li><li><a href="#폼-보기-지침-서브에이전트-모델-연결-항목" class="table-of-contents__link toc-highlight">폼 보기: 지침, 서브에이전트, 모델, 연결 항목</a><ul><li><a href="#모델-설정-창" class="table-of-contents__link toc-highlight">모델 설정 창</a></li><li><a href="#서브에이전트-관리-창" class="table-of-contents__link toc-highlight">서브에이전트 관리 창</a></li></ul></li><li><a href="#비주얼-보기" class="table-of-contents__link toc-highlight">비주얼 보기</a></li><li><a href="#오른쪽-탭" class="table-of-contents__link toc-highlight">오른쪽 탭</a><ul><li><a href="#테스트" class="table-of-contents__link toc-highlight">테스트</a></li><li><a href="#파일" class="table-of-contents__link toc-highlight">파일</a></li><li><a href="#스킬" class="table-of-contents__link toc-highlight">스킬</a></li><li><a href="#스케줄" class="table-of-contents__link toc-highlight">스케줄</a></li><li><a href="#설정-탭" class="table-of-contents__link toc-highlight">설정 탭</a></li></ul></li><li><a href="#사례-지침에-규칙을-더하고-새-버전으로-저장하기" class="table-of-contents__link toc-highlight">사례: 지침에 규칙을 더하고 새 버전으로 저장하기</a><ul><li><a href="#1단계-바꾸기-전-결과-확인" class="table-of-contents__link toc-highlight">1단계: 바꾸기 전 결과 확인</a></li><li><a href="#2단계-새-버전-만들기" class="table-of-contents__link toc-highlight">2단계: 새 버전 만들기</a></li><li><a href="#3단계-지침에-규칙-추가하고-저장" class="table-of-contents__link toc-highlight">3단계: 지침에 규칙 추가하고 저장</a></li><li><a href="#4단계-같은-질문으로-비교" class="table-of-contents__link toc-highlight">4단계: 같은 질문으로 비교</a></li></ul></li><li><a href="#버전-목록과-되돌리기" class="table-of-contents__link toc-highlight">버전 목록과 되돌리기</a><ul><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#에이전트-복제와-삭제" class="table-of-contents__link toc-highlight">에이전트 복제와 삭제</a></li><li><a href="#수정이-예상대로-되지-않을-때" class="table-of-contents__link toc-highlight">수정이 예상대로 되지 않을 때</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/agent-creation/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">에이전트 만들기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/fix-agent/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">Fix 에이전트</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#새-화면에서-에이전트-수정하기" class="table-of-contents__link toc-highlight">새 화면에서 에이전트 수정하기</a><ul><li><a href="#새-화면에서-저장되는-방식" class="table-of-contents__link toc-highlight">새 화면에서 저장되는 방식</a></li><li><a href="#새-화면에서-따라-해-보기-지침에-규칙-더하기" class="table-of-contents__link toc-highlight">새 화면에서 따라 해 보기: 지침에 규칙 더하기</a></li></ul></li><li><a href="#에이전트-편집-화면-열기와-전체-구성" class="table-of-contents__link toc-highlight">에이전트 편집 화면 열기와 전체 구성</a></li><li><a href="#저장되는-방식" class="table-of-contents__link toc-highlight">저장되는 방식</a></li><li><a href="#헤더-이름-버전-저장" class="table-of-contents__link toc-highlight">헤더: 이름, 버전, 저장</a><ul><li><a href="#저장-옵션-메뉴" class="table-of-contents__link toc-highlight">저장 옵션 메뉴</a></li><li><a href="#버전-안내" class="table-of-contents__link toc-highlight">버전 안내</a></li><li><a href="#워크스페이스-등록" class="table-of-contents__link toc-highlight">워크스페이스 등록</a></li><li><a href="#코드-스니펫" class="table-of-contents__link toc-highlight">코드 스니펫</a></li></ul></li><li><a href="#폼-보기-지침-서브에이전트-모델-연결-항목" class="table-of-contents__link toc-highlight">폼 보기: 지침, 서브에이전트, 모델, 연결 항목</a><ul><li><a href="#모델-설정-창" class="table-of-contents__link toc-highlight">모델 설정 창</a></li><li><a href="#서브에이전트-관리-창" class="table-of-contents__link toc-highlight">서브에이전트 관리 창</a></li></ul></li><li><a href="#비주얼-보기" class="table-of-contents__link toc-highlight">비주얼 보기</a></li><li><a href="#오른쪽-탭" class="table-of-contents__link toc-highlight">오른쪽 탭</a><ul><li><a href="#테스트" class="table-of-contents__link toc-highlight">테스트</a></li><li><a href="#파일" class="table-of-contents__link toc-highlight">파일</a></li><li><a href="#스킬" class="table-of-contents__link toc-highlight">스킬</a></li><li><a href="#스케줄" class="table-of-contents__link toc-highlight">스케줄</a></li><li><a href="#설정-탭" class="table-of-contents__link toc-highlight">설정 탭</a></li></ul></li><li><a href="#사례-지침에-규칙을-더하고-새-버전으로-저장하기" class="table-of-contents__link toc-highlight">사례: 지침에 규칙을 더하고 새 버전으로 저장하기</a><ul><li><a href="#1단계-바꾸기-전-결과-확인" class="table-of-contents__link toc-highlight">1단계: 바꾸기 전 결과 확인</a></li><li><a href="#2단계-새-버전-만들기" class="table-of-contents__link toc-highlight">2단계: 새 버전 만들기</a></li><li><a href="#3단계-지침에-규칙-추가하고-저장" class="table-of-contents__link toc-highlight">3단계: 지침에 규칙 추가하고 저장</a></li><li><a href="#4단계-같은-질문으로-비교" class="table-of-contents__link toc-highlight">4단계: 같은 질문으로 비교</a></li></ul></li><li><a href="#버전-목록과-되돌리기" class="table-of-contents__link toc-highlight">버전 목록과 되돌리기</a><ul><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#에이전트-복제와-삭제" class="table-of-contents__link toc-highlight">에이전트 복제와 삭제</a></li><li><a href="#수정이-예상대로-되지-않을-때" class="table-of-contents__link toc-highlight">수정이 예상대로 되지 않을 때</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
