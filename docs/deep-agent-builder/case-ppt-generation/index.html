@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: PPT 생성 에이전트 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-ppt-generation/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: PPT 생성 에이전트 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 김그루 사원이 제안서 PPT 작성기를 만들어, 가상 고객사 가온상사에 보낼 &quot;AI 회의록 솔루션 도입 제안&quot; PPT 6장을 받는 과정을 처음부터 끝까지 따라 합니다. 에이전트가 만든 PPT를 캔버스에서 한 장씩 넘겨 보고, 한 장만 골라 고친 뒤 PPTX와 PDF로 내려받습니다."><meta data-rh="true" property="og:description" content="이 페이지는 김그루 사원이 제안서 PPT 작성기를 만들어, 가상 고객사 가온상사에 보낼 &quot;AI 회의록 솔루션 도입 제안&quot; PPT 6장을 받는 과정을 처음부터 끝까지 따라 합니다. 에이전트가 만든 PPT를 캔버스에서 한 장씩 넘겨 보고, 한 장만 골라 고친 뒤 PPTX와 PDF로 내려받습니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-ppt-generation/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-ppt-generation/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-ppt-generation/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: PPT 생성 에이전트","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-ppt-generation"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.7ecb0c6d.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.b855a627.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -15,7 +15,7 @@
 <p>이 페이지는 김그루 사원이 <strong>제안서 PPT 작성기</strong>를 만들어, 가상 고객사 가온상사에 보낼 &quot;AI 회의록 솔루션 도입 제안&quot; PPT 6장을 받는 과정을 처음부터 끝까지 따라 합니다. 에이전트가 만든 PPT를 캔버스에서 한 장씩 넘겨 보고, 한 장만 골라 고친 뒤 PPTX와 PDF로 내려받습니다.</p>
 <p><strong>이 페이지에서 할 수 있는 일</strong></p>
 <ul>
-<li class="">대화로 제안서 PPT 작성기를 만들고, 새 화면에서는 <strong>문서 작성</strong> 스위치를 켜서, 이전 화면에서는 에이전트 모드를 <strong>문서작성 에이전트</strong>로 바꿔서 PPT를 요청합니다.</li>
+<li class="">대화로 제안서 PPT 작성기를 만들고, 새 화면에서는 바로, 이전 화면에서는 에이전트 모드를 <strong>문서작성 에이전트</strong>로 바꿔서 PPT를 요청합니다.</li>
 <li class="">요청 문장 하나로 6장짜리 제안서 PPT를 받고, 캔버스의 슬라이드 뷰어로 확인합니다.</li>
 <li class="">비용 슬라이드의 한 부분만 고쳐 달라고 요청합니다. 새 화면에서는 위치를 글로 적고, 이전 화면에서는 <strong>문서 요소 선택</strong>으로 고릅니다.</li>
 <li class=""><strong>내보내기</strong> 메뉴에서 PPTX 파일과 PDF 파일을 내려받습니다.</li>
@@ -78,7 +78,7 @@
 
 
 
-<table><thead><tr><th>준비할 것</th><th>내용</th></tr></thead><tbody><tr><td>입력 파일</td><td>필요 없습니다. 제안 내용은 요청 문장에 적습니다.</td></tr><tr><td>참고 자료를 함께 줄 때 올릴 수 있는 형식</td><td>.pdf, .jpg, .jpeg, .png, .gif, .webp, .md, .markdown, .txt, .xlsx, .xls, .xlsb, .xlsm, .csv, .docx, .pptx, .ppt, .hwp, .hwpx, .html, .htm (한 번에 최대 10개. 파일 한 개당 형식과 관계없이 기본 50MB까지이며, 설치 환경에서 형식별로 다르게 정할 수 있습니다)</td></tr><tr><td>문서로 받는 설정</td><td>새 화면: 요청할 때 입력란 아래 <strong>문서 작성</strong> 스위치를 켭니다. 이전 화면: 에이전트 모드를 <strong>문서작성 에이전트</strong>로 바꿉니다.</td></tr><tr><td>따로 연결할 도구</td><td>없습니다. 문서 작성 도구는 기본으로 들어 있습니다. 예를 들어 <strong>작업 파일 작성</strong>, 코드 실행, <strong>문서를 캔버스에 게시</strong>, <strong>문서 내보내기</strong>가 있습니다.</td></tr><tr><td>권한</td><td>에이전트를 만들고 실행할 수 있는 계정. 새 화면에서 &quot;에이전트를 만들 권한이 없어요&quot;가 나오거나 이전 화면에서 <strong>새 에이전트</strong>가 눌리지 않으면 관리자에게 권한을 요청합니다.</td></tr></tbody></table>
+<table><thead><tr><th>준비할 것</th><th>내용</th></tr></thead><tbody><tr><td>입력 파일</td><td>필요 없습니다. 제안 내용은 요청 문장에 적습니다.</td></tr><tr><td>참고 자료를 함께 줄 때 올릴 수 있는 형식</td><td>.pdf, .jpg, .jpeg, .png, .gif, .webp, .md, .markdown, .txt, .xlsx, .xls, .xlsb, .xlsm, .csv, .docx, .pptx, .ppt, .hwp, .hwpx, .html, .htm (한 번에 최대 10개. 파일 한 개당 형식과 관계없이 기본 50MB까지이며, 설치 환경에서 형식별로 다르게 정할 수 있습니다)</td></tr><tr><td>문서로 받는 설정</td><td>새 화면: 없습니다. 요청에 PPT로 만들어 달라고 적으면 됩니다. 이전 화면: 에이전트 모드를 <strong>문서작성 에이전트</strong>로 바꿉니다.</td></tr><tr><td>따로 연결할 도구</td><td>없습니다. 문서 작성 도구는 기본으로 들어 있습니다. 예를 들어 <strong>작업 파일 작성</strong>, 코드 실행, <strong>문서를 캔버스에 게시</strong>, <strong>문서 내보내기</strong>가 있습니다.</td></tr><tr><td>권한</td><td>에이전트를 만들고 실행할 수 있는 계정. 새 화면에서 &quot;에이전트를 만들 권한이 없어요&quot;가 나오거나 이전 화면에서 <strong>새 에이전트</strong>가 눌리지 않으면 관리자에게 권한을 요청합니다.</td></tr></tbody></table>
 <blockquote>
 <p>팁: 기존 회사 소개 PPT나 제품 소개서를 함께 올리면 문장과 숫자를 그 자료에서 가져오게 할 수 있습니다. 이때도 요청 문장에 &quot;첨부한 자료에 있는 내용만 쓰라&quot;고 적습니다.</p>
 </blockquote>
@@ -89,7 +89,7 @@
 <p>사이드바의 <strong>에이전트 만들기</strong>를 누르고, 보내기 버튼 옆의 만들기 방식을 <strong>단계별 승인</strong>으로 바꾼 뒤 &quot;에이전트 만들기&quot; 절의 프롬프트를 보냅니다. 확인 질문과 추천에 답하고, 완성되면 <strong>바로 대화하기</strong>를 누릅니다. 처음 값인 <strong>빠르게 만들기</strong>로 보내면 추천을 승인 없이 바로 적용합니다.</p>
 </li>
 <li class="">
-<p>입력란 아래 <strong>문서 작성</strong> 스위치를 켭니다. &quot;에이전트 모드를 문서작성 에이전트로 바꾸기&quot; 절은 건너뜁니다.</p>
+<p>&quot;에이전트 모드를 문서작성 에이전트로 바꾸기&quot; 절은 건너뜁니다. 새 화면에는 문서로 받으려고 따로 켤 설정이 없습니다. 입력란 아래에 <strong>문서 작성</strong> 스위치가 아직 보이는 설치 환경에서만 스위치를 켭니다.</p>
 </li>
 <li class="">
 <p>&quot;1단계. 제안서 PPT 요청하기&quot;의 프롬프트를 붙여 넣고 <strong>보내기</strong>를 누릅니다. 에이전트가 되물으면 답합니다.</p>
@@ -98,7 +98,7 @@
 <p>작업이 끝나면 캔버스가 저절로 열립니다. 열리지 않으면 답변 아래 카드의 <strong>캔버스 열기</strong>를 누릅니다. 장수가 6장인지, 5장 합계가 19,500,000원인지 봅니다.</p>
 </li>
 <li class="">
-<p>비용 표는 위치를 글로 적어 고칩니다. <strong>문서 작성</strong> 스위치가 켜져 있는지 보고 아래처럼 보냅니다.</p>
+<p>비용 표는 위치를 글로 적어 고칩니다. 같은 대화에서 아래처럼 보냅니다.</p>
 <blockquote>
 <p>프롬프트: 5장의 비용 표를 수량 100개 기준으로 바꾸고 합계를 다시 계산해 주세요. 표 아래에 &quot;부가세 별도&quot; 문구를 한 줄 넣고, 5장 제목에 수량이 있으면 함께 맞춰 주세요. 다른 슬라이드는 그대로 두세요.</p>
 </blockquote>
@@ -471,7 +471,7 @@
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-팁">응용 팁<a href="#응용-팁" class="hash-link" aria-label="응용 팁에 대한 직접 링크" title="응용 팁에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
-<li class="">고객사마다 달라지는 부분(고객사 이름, 인원, 수량)만 바꿔 같은 요청을 보내면 같은 구성의 제안서를 빠르게 만들 수 있습니다. 이전 화면에서는 자주 쓰는 요청을 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/commands-reuse/">커맨드와 재사용</a>으로 저장합니다. 새 화면에서는 커맨드가 <strong>문서 작성</strong> 스위치와 관계없이 일반 대화로 전송되므로, PPT 요청은 메모해 두었다가 입력란에 직접 붙여 넣습니다.</li>
+<li class="">고객사마다 달라지는 부분(고객사 이름, 인원, 수량)만 바꿔 같은 요청을 보내면 같은 구성의 제안서를 빠르게 만들 수 있습니다. 자주 쓰는 요청은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/commands-reuse/">커맨드와 재사용</a>의 방법으로 저장합니다. 새 화면에서도 커맨드로 보낸 PPT 요청을 에이전트가 문서 모드로 바꿔 처리합니다. 다만 입력란에 붙여 둔 파일은 커맨드와 함께 전송되지 않으므로, 참고 자료가 있으면 파일을 먼저 보낸 뒤 커맨드를 고릅니다.</li>
 <li class="">회사 디자인 가이드나 문서 작성 규칙이 있으면 스킬로 붙입니다. 화면별 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/document-agent/">PPT·문서 만들기</a>에 있습니다.</li>
 <li class="">슬라이드 순서를 바꾸거나 한 장을 더 넣을 때도 대화로 요청합니다. 예: &quot;4장 뒤에 고객 사례 슬라이드를 한 장 추가해 주세요.&quot;</li>
 <li class="">판매 실적 숫자를 넣은 보고용 PPT가 필요하면 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/case-sales-excel/">사례: 엑셀 판매 데이터 분석</a>에서 계산한 값을 요청 문장에 그대로 붙여 넣습니다.</li>
