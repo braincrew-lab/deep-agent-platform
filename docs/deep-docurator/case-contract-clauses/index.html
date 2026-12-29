@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 사례: 계약서 핵심 조항 추출 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/case-contract-clauses/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 사례: 계약서 핵심 조항 추출 | Deep Platform"><meta data-rh="true" name="description" content="브레인크루 AI혁신팀 김그루 사원은 협력사와 맺을 교육 콘텐츠 제작 용역계약서를 검토해야 합니다. 계약서 전체를 처음부터 읽기 전에, 조항마다 계약 금액·지급 조건·기한이 무엇인지 먼저 뽑아 보고 싶습니다. 이 사례는 입력 → 파싱 → 청킹 → 메타데이터 플로우로 조항별 핵심 값을 정리하는 방법을 보여 줍니다."><meta data-rh="true" property="og:description" content="브레인크루 AI혁신팀 김그루 사원은 협력사와 맺을 교육 콘텐츠 제작 용역계약서를 검토해야 합니다. 계약서 전체를 처음부터 읽기 전에, 조항마다 계약 금액·지급 조건·기한이 무엇인지 먼저 뽑아 보고 싶습니다. 이 사례는 입력 → 파싱 → 청킹 → 메타데이터 플로우로 조항별 핵심 값을 정리하는 방법을 보여 줍니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/case-contract-clauses/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/case-contract-clauses/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/case-contract-clauses/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 계약서 핵심 조항 추출","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/case-contract-clauses"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.31ed1229.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.da0c2f9d.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -87,7 +87,7 @@
 <p>조항 하나하나가 짧은 계약서는 처음 값(최대 청크 길이 1000)으로 나누면 여러 조항이 한 청크에 섞입니다. 조항별 값을 뽑으려면 청크를 작게 만듭니다.</p>
 <ol>
 <li class="">청킹 노드를 누르고 <strong>설정</strong> 탭에서 <strong>고급 설정</strong>을 펼칩니다.</li>
-<li class="">**최대 청크 길이 (글자)**를 400으로, **최대 목표 겹침 (글자 수)**을 50으로 바꿉니다.</li>
+<li class=""><strong>최대 청크 길이 (글자)</strong> 값을 400으로, <strong>최대 목표 겹침 (글자 수)</strong> 값을 50으로 바꿉니다.</li>
 </ol>
 <p><span class="manual-shot" role="figure" aria-label="계약서 플로우 구성"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/case-contract-setup-e882e321aa615159135611bea9861edc.png" target="_blank" rel="noopener"><img width="2112" height="660" src="/deep-agent-platform/assets/images/case-contract-setup-e882e321aa615159135611bea9861edc.png" alt="입력 노드에 계약서, 청킹 노드에 400·50, 메타데이터 노드에 필드 목록이 보이는 편집기" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">계약서 플로우 구성</span></span></p>
 
@@ -303,8 +303,9 @@
 <table><thead><tr><th>확인 질문</th><th>검토 방법</th></tr></thead><tbody><tr><td>금액이 원문과 같은가요?</td><td>메타데이터의 금액을 원문 제3조와 한 글자씩 대조합니다.</td></tr><tr><td>비율이 빠지지 않았나요?</td><td>예시 실행에서는 금액만 뽑히고 30%, 70% 같은 비율은 빠지기도 했습니다. 비율이 필요하면 금액 필드 설명에 &quot;비율도 함께&quot;를 적습니다.</td></tr><tr><td>비어 있는 값이 맞게 비었나요?</td><td>금액이 빈 청크의 본문에 실제로 금액이 없는지 봅니다.</td></tr><tr><td>빠진 조항이 없나요?</td><td>청크 본문을 앞뒤로 넘기며 제1조부터 제9조까지 모두 있는지 봅니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-팁">응용 팁<a href="#응용-팁" class="hash-link" aria-label="응용 팁에 대한 직접 링크" title="응용 팁에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
-<li class="">조항유형을 검색 필터로 쓰려면 <strong>허용 값</strong>에 고를 값 목록을 넣습니다. 허용 값이 없으면 자유 값이 되어 필터에 쓰이지 않습니다.</li>
-<li class="">조항 제목이 &quot;제N조&quot; 형식으로 일정하면 목차 노드를 파싱 다음에 넣고 <strong>목차 구조 예시</strong>에 &quot;L1 계약서 제목&quot;, &quot;L2 제N조 조항 제목&quot;을 한 줄에 하나씩을 적어 비교해 봅니다.</li>
+<li class="">조항유형을 Deep Connector 검색 필터로 쓰려면 필드 이름을 clause_type처럼 영문, 숫자, 밑줄로만 짓습니다. 조항유형처럼 한글 이름인 필드는 값은 뽑히지만 필터로 고르면 검색이 실패합니다. 값은 한글이어도 됩니다.</li>
+<li class="">필터로 쓸 필드에는 <strong>허용 값</strong>에 고를 값 목록(목적, 계약기간, 금액·지급 등)도 넣습니다. 비워 두면 같은 조항이 &quot;비밀유지&quot;, &quot;비밀 유지&quot;처럼 여러 표현으로 나와 필터 하나로 모으기 어렵습니다.</li>
+<li class="">조항 제목이 &quot;제N조&quot; 형식으로 일정하면 목차 노드를 파싱 다음에 넣고 <strong>목차 구조 예시</strong>에 &quot;L1 계약서 제목&quot;, &quot;L2 제N조 조항 제목&quot;을 한 줄에 하나씩 적어 비교해 봅니다.</li>
 <li class="">상대방 이름이나 연락처가 들어 있는 계약서는 청킹 다음에 PII 노드를 넣어 가린 뒤 메타데이터를 뽑습니다.</li>
 <li class="">검토를 마친 구성은 <strong>프리셋으로 저장</strong>해 &quot;계약서 조항 추출 v1&quot;처럼 이름을 붙여 다음 계약서에도 씁니다.</li>
 <li class="">docx처럼 PDF가 아닌 파일은 청킹 노드에 원본 좌표가 없다는 경고가 붙을 수 있습니다. 결과에는 영향이 없으며, 원본 위치 강조만 쓸 수 없습니다.</li>
