@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">모델 구성 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/models/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="모델 구성 | Deep Platform"><meta data-rh="true" name="description" content="모델은 에이전트가 생각하고 답을 만드는 데 쓰는 AI 언어 모델입니다. 이 페이지는 에셋 화면의 모델 탭에서 내가 쓸 수 있는 모델과 기본 모델을 확인하고, 에이전트 편집 화면의 모델 설정 창에서 에이전트마다 모델과 파라미터를 바꾸는 방법을 설명합니다. 예시는 브레인크루 AI혁신팀 김그루 사원의 시장 조사 리서처입니다."><meta data-rh="true" property="og:description" content="모델은 에이전트가 생각하고 답을 만드는 데 쓰는 AI 언어 모델입니다. 이 페이지는 에셋 화면의 모델 탭에서 내가 쓸 수 있는 모델과 기본 모델을 확인하고, 에이전트 편집 화면의 모델 설정 창에서 에이전트마다 모델과 파라미터를 바꾸는 방법을 설명합니다. 예시는 브레인크루 AI혁신팀 김그루 사원의 시장 조사 리서처입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/models/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/models/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/models/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"모델 구성","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/models"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.515f6ae8.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.43cc3aa4.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -59,7 +59,7 @@
 <p><strong>이럴 때 쓰세요</strong>: AI혁신팀이 사내 표준 모델을 GPT-4.1로 정하면, 김그루 사원은 내 기본 모델을 GPT-4.1로 적용해 두고 신규 입사자 교육 첫 시간에도 교육생들이 같은 모델을 기본 모델로 적용하게 안내합니다. 모두 같은 모델로 에이전트를 만들기 시작하므로 실습 결과가 사람마다 크게 달라지는 일이 줄어듭니다. 교육 자료의 화면 설명도 그 모델 이름으로 맞춰 둡니다.</p>
 <p>필터 아래 모델 목록에는 모델 이름과 제공사, 설명이 보이고, 목록 위 <strong>선택</strong>으로 여러 모델을 골라 한꺼번에 지울 수 있습니다. 목록에서 모델을 누르면 오른쪽 상세에 설명, 컨텍스트 정보, 파라미터와 함께 <strong>필수 환경변수</strong>(모델이 쓰는 키 이름과 <strong>등록됨</strong> 또는 <strong>미등록</strong> 상태)가 보입니다. 아무 모델도 고르지 않으면 &quot;선택된 모델이 없습니다&quot;가 보입니다.</p>
 <p>모델 상세의 필수 환경변수 옆에 <strong>미등록</strong>이 보이면 그 모델을 부를 API 키가 아직 없다는 뜻입니다. 옆의 <strong>등록</strong>을 누르면 시크릿 입력 창이 열리고, 키를 넣으면 <strong>등록됨</strong>으로 바뀝니다. 시크릿 생성 권한이 없으면 &quot;시크릿 생성 권한이 없습니다&quot;가 보이므로 관리자에게 요청하세요.</p>
-<p>목록에 원하는 모델이 없으면 사이드바 <strong>더 보기</strong> &gt; <strong>유틸리티</strong>에서 **유형:**을 <strong>모델</strong>로 바꾸고 <strong>설치</strong>합니다. 워크스페이스에 새 버전이 나온 모델은 상세에 &quot;새 버전 사용 가능&quot;과 <strong>최신 버전으로 동기화</strong>가 보입니다.</p>
+<p>목록에 원하는 모델이 없으면 사이드바 <strong>더 보기</strong> &gt; <strong>유틸리티</strong>에서 <strong>유형:</strong> 필터를 <strong>모델</strong>로 바꾸고 <strong>설치</strong>합니다. 워크스페이스에 새 버전이 나온 모델은 상세에 &quot;새 버전 사용 가능&quot;과 <strong>최신 버전으로 동기화</strong>가 보입니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="기본-워크스페이스-모델">기본 워크스페이스 모델<a href="#기본-워크스페이스-모델" class="hash-link" aria-label="기본 워크스페이스 모델에 대한 직접 링크" title="기본 워크스페이스 모델에 대한 직접 링크" translate="no">​</a></h3>
 <p>모델 목록에 <strong>기본 워크스페이스</strong> 배지가 붙은 모델은 기본 워크스페이스가 모든 사용자에게 제공하는 모델입니다. <strong>유틸리티</strong>에서 설치하지 않아도 목록에 보이고, 바로 고를 수 있습니다. 목록에서 누르면 오른쪽에 상세가 열리고, 위쪽 <strong>기본 모델</strong>에서 골라 <strong>적용</strong>하거나 에이전트의 <strong>모델 설정</strong> 창 <strong>모델 선택</strong>에서 골라도 따로 설치 단계가 없습니다.</p>
 
@@ -131,8 +131,46 @@
 
 
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>모델</strong></td><td>이 에이전트가 쓰는 모델 이름입니다. 정해지지 않았으면 &quot;설정되지 않음&quot;이 보입니다.</td><td>어떤 모델로 답하는지 확인할 때</td></tr><tr><td>2</td><td><strong>모델 설정</strong>(톱니바퀴)</td><td><strong>모델 설정</strong> 창을 엽니다.</td><td>모델이나 파라미터를 바꿀 때</td></tr></tbody></table>
-<p>모델 이름 옆에 노란 경고 아이콘이 붙으면 이 모델을 지금 쓸 수 없다는 뜻입니다. 모델을 부를 API 키가 내 시크릿에도, 내가 속한 워크스페이스에도 등록되어 있지 않거나, 모델이 목록에서 사라진 경우입니다. 위 그림처럼 쓸 수 있는 모델에는 이 아이콘이 없습니다. 답이 오지 않으면 이 아이콘부터 확인합니다.</p>
-<p>지정된 모델을 쓸 수 없으면 쓸 수 있는 다른 모델로 자동으로 바뀌고 &quot;선택한 모델을 사용할 수 없어 (새 모델)(으)로 바꿨습니다&quot; 알림이 뜹니다. 보통 키가 등록된 <strong>기본 워크스페이스</strong> 모델 가운데 워크스페이스가 정한 순서의 첫 모델로 바뀝니다. 화면에서 대신 쓸 모델을 찾지 못하면 모델은 바뀌지 않고 경고 아이콘이 남습니다. 반대로 서버가 에이전트의 모델 지정을 비운 경우에는 &quot;사용할 수 있는 모델이 없습니다. 다른 모델을 선택한 뒤 다시 시도해 주세요.&quot; 알림이 뜨고 <strong>모델</strong> 칸에 &quot;설정되지 않음&quot;이 보입니다. 원래 모델을 쓰려면 그 모델의 키를 등록하거나 모델을 다시 설치한 뒤 <strong>모델 설정</strong>에서 다시 고릅니다.</p>
+<p>이전 화면에서 모델 이름 옆에 노란 경고 아이콘이 붙으면 이 모델을 지금 쓸 수 없다는 뜻입니다. 모델을 부를 API 키가 내 시크릿에도, 내가 속한 워크스페이스에도 등록되어 있지 않거나, 모델이 목록에서 사라진 경우입니다. 위 그림처럼 쓸 수 있는 모델에는 이 아이콘이 없습니다. 답이 오지 않으면 이 아이콘부터 확인합니다.</p>
+<p>이전 화면에서는 지정된 모델을 쓸 수 없으면 쓸 수 있는 다른 모델로 자동으로 바뀌고 &quot;선택한 모델을 사용할 수 없어 (새 모델)(으)로 바꿨습니다&quot; 알림이 뜹니다. 보통 키가 등록된 <strong>기본 워크스페이스</strong> 모델 가운데 워크스페이스가 정한 순서의 첫 모델로 바뀝니다. 화면에서 대신 쓸 모델을 찾지 못하면 모델은 바뀌지 않고 경고 아이콘이 남습니다. 반대로 서버가 에이전트의 모델 지정을 비운 경우에는 &quot;사용할 수 있는 모델이 없습니다. 다른 모델을 선택한 뒤 다시 시도해 주세요.&quot; 알림이 뜨고 <strong>모델</strong> 칸에 &quot;설정되지 않음&quot;이 보입니다. 원래 모델을 쓰려면 그 모델의 키를 등록하거나 모델을 다시 설치한 뒤 <strong>모델 설정</strong>에서 다시 고릅니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-모델을-쓸-수-없을-때">새 화면에서 모델을 쓸 수 없을 때<a href="#새-화면에서-모델을-쓸-수-없을-때" class="hash-link" aria-label="새 화면에서 모델을 쓸 수 없을 때에 대한 직접 링크" title="새 화면에서 모델을 쓸 수 없을 때에 대한 직접 링크" translate="no">​</a></h3>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 막히거나 키가 없는 모델을 화면이 자동으로 바꾸지 않습니다. 저장된 모델은 그대로 두고, 에이전트 수정 화면의 <strong>모델</strong> 줄 아래에 이유를 보여 줍니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>화면 문구</th><th>원인</th></tr></thead><tbody><tr><td>&quot;관리자가 이 스페이스에서 이 모델 사용을 막았어요. 다른 모델로 바꿔 주세요.&quot;</td><td>관리자가 이 모델의 사용을 막았습니다. API 키를 등록해도 풀리지 않습니다.</td></tr><tr><td>&quot;API 키가 등록되지 않아 이 모델을 사용할 수 없어요. 다른 모델로 바꿔 주세요.&quot;</td><td>모델을 부를 API 키가 없습니다.</td></tr><tr><td>&quot;이 모델은 지금 사용할 수 없어요. 다른 모델로 바꿔 주세요.&quot;</td><td>회사의 AI 게이트웨이가 이 모델을 받지 않습니다.</td></tr></tbody></table>
+<ol>
+<li class="">문구 옆의 <strong>사용할 수 있는 모델로 변경</strong>을 누릅니다. 버튼 아래에 바꿀 모델의 이름이 먼저 보입니다.</li>
+<li class="">모델 설정 창이 열리고 &quot;바꿀 모델을 골라 두었어요. 저장을 누르면 적용돼요.&quot;가 나옵니다. 다른 모델을 쓰려면 목록에서 직접 고릅니다.</li>
+<li class=""><strong>저장</strong>을 누릅니다. 새 화면에서는 <strong>변경 사항 확인</strong> 화면 없이 바로 적용됩니다. 저장하기 전에는 모델이 바뀌지 않습니다.</li>
+</ol>
+<p>버튼 대신 &quot;지금 바꿀 수 있는 모델이 없어요. 관리자에게 문의해 주세요.&quot;가 보이면 관리자에게 쓸 수 있는 모델을 요청합니다. 이유만 보이고 버튼도 이 문구도 없으면 모델 설정을 바꿀 권한이 없는 것이니, 에이전트를 만든 사람이나 관리자에게 알립니다.</p>
+<p>관리자가 막은 모델은 다음 자리에서도 구분됩니다.</p>
+<ul>
+<li class="">모델 설정 창의 모델 목록에 &quot;관리자가 이 스페이스에서 사용을 막았어요&quot;가 붙고 고를 수 없습니다.</li>
+<li class=""><strong>내 에셋 설정</strong>의 <strong>내 모델 설정</strong>에서 모델 이름 옆에 <strong>사용 막힘</strong>이 보이고, <strong>기본 모델</strong>로 고를 수 없습니다.</li>
+<li class=""><strong>테스트</strong> 탭에 &quot;관리자가 모델 사용을 막아 테스트할 수 없어요. 모델을 바꿔 주세요.&quot;가 나옵니다.</li>
+<li class="">대화 화면의 입력란이 잠기고 &quot;지금은 메시지를 보낼 수 없어요&quot;가 보입니다. 에이전트를 고칠 수 있으면 <strong>모델 바꾸기</strong>로 수정 화면을 엽니다.</li>
+</ul>
+<p><strong>이럴 때 쓰세요</strong>: 김그루 사원이 월요일 아침 시장 조사 리서처를 열었더니 입력란이 잠겨 있습니다. <strong>모델 바꾸기</strong>를 눌러 수정 화면으로 가고, 추천된 모델로 바꿔 저장합니다. 그다음 <strong>테스트</strong> 탭에서 지난주에 쓴 요청을 다시 보내 비교표 형식이 그대로인지 확인한 뒤 대화를 이어 갑니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="모델-설정-창">모델 설정 창<a href="#모델-설정-창" class="hash-link" aria-label="모델 설정 창에 대한 직접 링크" title="모델 설정 창에 대한 직접 링크" translate="no">​</a></h3>
 <p><strong>모델 설정</strong> 창은 위에 <strong>모델 선택</strong>이 있고, 그 아래 왼쪽에 <strong>모델 정보</strong>와 <strong>모델 관리</strong>, 오른쪽에 <strong>파라미터</strong>가 있으며, 맨 아래에 <strong>취소</strong>와 <strong>저장</strong>이 있습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="모델 설정 창"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/models-settings-dialog-00ad071906e750631045eafd91724f8b.png" target="_blank" rel="noopener"><img width="2224" height="1420" src="/deep-agent-platform/assets/images/models-settings-dialog-00ad071906e750631045eafd91724f8b.png" alt="시장 조사 리서처의 모델 설정 창에서 모델 선택, 입력 토큰 길이, temperature 파라미터 카드, 저장에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">모델 설정 창</span></span></p>
@@ -211,7 +249,7 @@
 
 
 <table><thead><tr><th>항목</th><th>하는 일</th><th>입력 범위</th></tr></thead><tbody><tr><td>temperature</td><td>샘플링 온도입니다. 낮을수록 같은 질문에 비슷한 답을, 높을수록 다양한 답을 냅니다.</td><td>모델에 따라 0<del>2 또는 0</del>1</td></tr><tr><td>top_p</td><td>누적 확률 기준으로 후보 단어를 제한합니다. 낮을수록 가능성이 높은 단어로 범위가 좁아집니다.</td><td>0~1</td></tr><tr><td>top_k</td><td>후보를 확률 상위 K개 단어로 제한합니다. 지원하는 모델에서만 보입니다.</td><td>1 이상</td></tr><tr><td>max_tokens</td><td>한 번에 생성할 출력 토큰의 최대 개수입니다. 0이면 값을 보내지 않습니다.</td><td>0부터 모델 출력 한도까지</td></tr><tr><td>사고 깊이 (Effort)</td><td>답하기 전에 얼마나 깊이 생각할지 정합니다. 사고 깊이를 지원하는 모델에서만 보입니다.</td><td><strong>설정되지 않음</strong>, <strong>낮음 (Low)</strong>, <strong>보통 (Medium)</strong>, <strong>높음 (High)</strong></td></tr></tbody></table>
-<p>사고 깊이를 정하지 않았으면 <strong>설정되지 않음</strong>으로 보이며, 이때는 이 에이전트에서 따로 값을 정하지 않고 모델의 기본 동작을 따릅니다. <strong>낮음 (Low)</strong> 등을 골랐다가 다시 모델 기본 동작으로 돌리고 싶으면 목록 맨 위의 <strong>설정되지 않음</strong>을 고르고 저장합니다. <strong>모델 선택</strong>에서 다른 모델로 바꿔도 사고 깊이는 <strong>설정되지 않음</strong>으로 돌아갑니다. 저장해 둔 사고 깊이가 모델의 방식과 맞지 않으면 창을 열 때 <strong>설정되지 않음</strong>으로 보입니다. <strong>변경 사항 확인</strong> 표에서는 이 항목이 **사고 깊이 (Effort)**라는 이름과 <strong>보통 (Medium)</strong> 같은 값으로 나옵니다.</p>
+<p>사고 깊이를 정하지 않았으면 <strong>설정되지 않음</strong>으로 보이며, 이때는 이 에이전트에서 따로 값을 정하지 않고 모델의 기본 동작을 따릅니다. <strong>낮음 (Low)</strong> 등을 골랐다가 다시 모델 기본 동작으로 돌리고 싶으면 목록 맨 위의 <strong>설정되지 않음</strong>을 고르고 저장합니다. <strong>모델 선택</strong>에서 다른 모델로 바꿔도 사고 깊이는 <strong>설정되지 않음</strong>으로 돌아갑니다. 저장해 둔 사고 깊이가 모델의 방식과 맞지 않으면 창을 열 때 <strong>설정되지 않음</strong>으로 보입니다. <strong>변경 사항 확인</strong> 표에서는 이 항목이 <strong>사고 깊이 (Effort)</strong> 이름과 <strong>보통 (Medium)</strong> 같은 값으로 나옵니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="변경-사항-확인">변경 사항 확인<a href="#변경-사항-확인" class="hash-link" aria-label="변경 사항 확인에 대한 직접 링크" title="변경 사항 확인에 대한 직접 링크" translate="no">​</a></h3>
 <p><strong>저장</strong>을 누르면 같은 창이 <strong>변경 사항 확인</strong> 화면으로 바뀝니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="변경 사항 확인"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/models-diff-c6fef1e8dc0fca515873f3d5f5959824.png" target="_blank" rel="noopener"><img width="2200" height="1012" src="/deep-agent-platform/assets/images/models-diff-c6fef1e8dc0fca515873f3d5f5959824.png" alt="모델 설정 창의 변경 사항 확인 화면에서 변경 값 열과 돌아가기, 확인하고 저장 버튼에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">변경 사항 확인</span></span></p>
@@ -279,7 +317,8 @@
 <ul>
 <li class="">쓸 수 있는 모델과 기본 모델은 <strong>에셋</strong> 화면의 <strong>모델</strong> 탭에서 보고 정합니다. 모델이 없으면 <strong>유틸리티</strong>에서 설치하고 API 키를 시크릿으로 등록합니다.</li>
 <li class="">에이전트마다 <strong>모델 설정</strong> 창에서 모델과 파라미터를 바꾸고, <strong>변경 사항 확인</strong>을 거쳐 저장합니다.</li>
-<li class="">모델 칸에 노란 경고 아이콘이 보이면 키부터 등록합니다. 쓸 수 없는 모델은 <strong>기본 워크스페이스</strong> 모델로 자동으로 바뀔 수 있습니다.</li>
+<li class="">이전 화면에서 모델 칸에 노란 경고 아이콘이 보이면 키부터 등록합니다. 쓸 수 없는 모델은 <strong>기본 워크스페이스</strong> 모델로 자동으로 바뀔 수 있습니다.</li>
+<li class="">새 화면은 막히거나 키가 없는 모델을 자동으로 바꾸지 않습니다. <strong>모델</strong> 줄 아래 문구로 이유를 확인하고 <strong>사용할 수 있는 모델로 변경</strong>을 누른 뒤 저장합니다.</li>
 <li class=""><strong>기본 워크스페이스</strong> 배지가 붙은 모델은 설치 없이 바로 고를 수 있습니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
@@ -288,6 +327,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/secrets-permissions/">시크릿과 권한</a> — 모델 API 키를 시크릿으로 등록하는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/data-analysis/">데이터 분석</a> — 판매 데이터 분석가로 엑셀 자료를 분석하는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/agent-editing/">에이전트 수정</a> — 버전 저장과 되돌리기</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/code-snippets/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">코드 스니펫과 외부 API</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/environment-settings/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">세부 설정과 메모리</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에셋-화면의-모델-탭" class="table-of-contents__link toc-highlight">에셋 화면의 모델 탭</a><ul><li><a href="#기본-워크스페이스-모델" class="table-of-contents__link toc-highlight">기본 워크스페이스 모델</a></li><li><a href="#따라-해-보기-기본-모델-정하기" class="table-of-contents__link toc-highlight">따라 해 보기: 기본 모델 정하기</a></li></ul></li><li><a href="#모델이-없을-때의-안내" class="table-of-contents__link toc-highlight">모델이 없을 때의 안내</a></li><li><a href="#에이전트-편집-화면의-모델-설정" class="table-of-contents__link toc-highlight">에이전트 편집 화면의 모델 설정</a><ul><li><a href="#모델-설정-창" class="table-of-contents__link toc-highlight">모델 설정 창</a></li><li><a href="#변경-사항-확인" class="table-of-contents__link toc-highlight">변경 사항 확인</a></li><li><a href="#따라-해-보기-시장-조사-리서처의-답을-일정하게-만들기" class="table-of-contents__link toc-highlight">따라 해 보기: 시장 조사 리서처의 답을 일정하게 만들기</a></li></ul></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/code-snippets/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">코드 스니펫과 외부 API</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/environment-settings/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">세부 설정과 메모리</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에셋-화면의-모델-탭" class="table-of-contents__link toc-highlight">에셋 화면의 모델 탭</a><ul><li><a href="#기본-워크스페이스-모델" class="table-of-contents__link toc-highlight">기본 워크스페이스 모델</a></li><li><a href="#따라-해-보기-기본-모델-정하기" class="table-of-contents__link toc-highlight">따라 해 보기: 기본 모델 정하기</a></li></ul></li><li><a href="#모델이-없을-때의-안내" class="table-of-contents__link toc-highlight">모델이 없을 때의 안내</a></li><li><a href="#에이전트-편집-화면의-모델-설정" class="table-of-contents__link toc-highlight">에이전트 편집 화면의 모델 설정</a><ul><li><a href="#새-화면에서-모델을-쓸-수-없을-때" class="table-of-contents__link toc-highlight">새 화면에서 모델을 쓸 수 없을 때</a></li><li><a href="#모델-설정-창" class="table-of-contents__link toc-highlight">모델 설정 창</a></li><li><a href="#변경-사항-확인" class="table-of-contents__link toc-highlight">변경 사항 확인</a></li><li><a href="#따라-해-보기-시장-조사-리서처의-답을-일정하게-만들기" class="table-of-contents__link toc-highlight">따라 해 보기: 시장 조사 리서처의 답을 일정하게 만들기</a></li></ul></li><li><a href="#정리" class="table-of-contents__link toc-highlight">정리</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

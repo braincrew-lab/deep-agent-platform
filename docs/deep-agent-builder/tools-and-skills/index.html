@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">도구와 스킬 구성 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/tools-and-skills/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="도구와 스킬 구성 | Deep Platform"><meta data-rh="true" name="description" content="에이전트가 일을 하려면 실제로 손을 움직이는 도구와, 어떤 순서와 기준으로 일할지 적어 둔 스킬이 필요합니다. 이 페이지는 에셋 화면에서 도구를 등록·시험·관리하고, 유틸리티에서 제공 도구를 찾아 설치한 뒤, 에이전트 편집 화면의 도구함에 붙이는 과정을 브레인크루 AI혁신팀 김그루 사원의 예시로 설명합니다. 예시 화면의 도구는 김그루가 등록해 둔 사내 문서 검색 MCP 도구 deep\connector\kb입니다."><meta data-rh="true" property="og:description" content="에이전트가 일을 하려면 실제로 손을 움직이는 도구와, 어떤 순서와 기준으로 일할지 적어 둔 스킬이 필요합니다. 이 페이지는 에셋 화면에서 도구를 등록·시험·관리하고, 유틸리티에서 제공 도구를 찾아 설치한 뒤, 에이전트 편집 화면의 도구함에 붙이는 과정을 브레인크루 AI혁신팀 김그루 사원의 예시로 설명합니다. 예시 화면의 도구는 김그루가 등록해 둔 사내 문서 검색 MCP 도구 deep\connector\kb입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/tools-and-skills/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/tools-and-skills/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/tools-and-skills/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"도구와 스킬 구성","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/tools-and-skills"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.515f6ae8.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.43cc3aa4.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -52,7 +52,7 @@
 <p>도구만 있으면 자료는 모으지만 보고서 형식이 들쭉날쭉할 수 있고, 스킬만 있으면 기준은 알지만 새 자료를 가져오지 못합니다. 시장 조사처럼 자료를 모아 정해진 형식으로 정리하는 업무는 두 가지를 함께 붙입니다. 지식 연결은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/rag-agent/">지식으로 근거 있는 답변 받기</a>에서 설명합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="에셋-화면과-도구-탭">에셋 화면과 도구 탭<a href="#에셋-화면과-도구-탭" class="hash-link" aria-label="에셋 화면과 도구 탭에 대한 직접 링크" title="에셋 화면과 도구 탭에 대한 직접 링크" translate="no">​</a></h2>
 <p>사이드바 아래쪽 <strong>에셋설정</strong>을 누르면 <strong>에셋</strong> 화면이 열립니다. 화면 설명은 &quot;도구, 모델, 미들웨어, 스킬을 관리합니다&quot;입니다. 위쪽 탭 줄에는 <strong>도구</strong>, <strong>모델</strong>, <strong>스킬</strong>, <strong>메모리</strong>, <strong>시크릿</strong>, <strong>API 키</strong>, <strong>커맨드</strong> 탭이 있고, 처음에는 <strong>도구</strong> 탭이 열립니다.</p>
-<p><strong>도구</strong> 탭에서는 **도구 검색...**으로 이름을 찾고, 유형 필터(<strong>전체</strong>와 내가 가진 도구 유형, 예: <strong>MCP</strong>)로 목록을 거릅니다. 목록의 도구를 고르면 오른쪽 도구 상세에 설명, 세부 도구 목록(MCP 도구일 때), 필수 환경변수와 <strong>테스트</strong>, <strong>기본값 설정</strong>, <strong>수정</strong>, <strong>삭제</strong> 아이콘 버튼이 보입니다. 새 도구는 <strong>도구 추가</strong>로 등록하고, 여러 도구를 한꺼번에 지울 때는 <strong>선택</strong>을 누릅니다.</p>
+<p><strong>도구</strong> 탭에서는 <strong>도구 검색...</strong> 칸으로 이름을 찾고, 유형 필터(<strong>전체</strong>와 내가 가진 도구 유형, 예: <strong>MCP</strong>)로 목록을 거릅니다. 목록의 도구를 고르면 오른쪽 도구 상세에 설명, 세부 도구 목록(MCP 도구일 때), 필수 환경변수와 <strong>테스트</strong>, <strong>기본값 설정</strong>, <strong>수정</strong>, <strong>삭제</strong> 아이콘 버튼이 보입니다. 새 도구는 <strong>도구 추가</strong>로 등록하고, 여러 도구를 한꺼번에 지울 때는 <strong>선택</strong>을 누릅니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="에셋 화면의 도구 탭: 메뉴와 목록 거르기"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/tools-and-skills-asset-tools-646fe4d05eb33f8094da984bc9bb8a99.png" target="_blank" rel="noopener"><img width="2592" height="1620" src="/deep-agent-platform/assets/images/tools-and-skills-asset-tools-646fe4d05eb33f8094da984bc9bb8a99.png" alt="에셋 화면 도구 탭에서 에셋설정 메뉴, 탭 줄, 도구 검색, 유형별 필터에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">에셋 화면의 도구 탭: 메뉴와 목록 거르기</span></span></p>
 
 
@@ -170,7 +170,7 @@
 </ul>
 <p>토큰이 들어가는 칸은 비밀번호처럼 다룹니다. 창 아래 <strong>연결 테스트</strong>로 연결을 확인한 뒤 <strong>생성</strong>을 누르고, 그만두려면 <strong>취소</strong>를 누릅니다. MCP 도구를 등록하고 에이전트를 MCP 서버로 공개하는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/mcp-agent/">MCP와 에이전트의 MCP화</a>에서 더 자세히 설명합니다. 종류별 입력 항목과 기본값, 관리자 권한이 필요한 종류(HTTP 요청 Server, MCP Remote, Zapier MCP Server)는 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/tool-registration/">도구 등록 화면</a>에 모아 두었습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="도구-테스트">도구 테스트<a href="#도구-테스트" class="hash-link" aria-label="도구 테스트에 대한 직접 링크" title="도구 테스트에 대한 직접 링크" translate="no">​</a></h2>
-<p>에이전트에 붙이기 전에 도구 상세의 <strong>테스트</strong>를 눌러 도구를 직접 불러 볼 수 있습니다. &quot;도구 테스트 - 도구 이름&quot; 창이 열립니다. MCP 도구는 <strong>Arguments (JSON)</strong> 아래 **세부 도구 (sub-tool)**에서 부를 하위 도구를 고르고, 그 아래 칸에 값을 넣은 뒤 <strong>테스트 실행</strong>을 누릅니다. 실행이 끝나면 버튼 아래에 <strong>성공</strong> 또는 <strong>실패</strong>와 걸린 시간, 응답 본문(실패하면 오류 내용)이 보입니다. 응답이 느린 사내 API라면 **타임아웃 (초)**을 늘립니다. 1초부터 60초까지 넣을 수 있고 기본값은 10초입니다.</p>
+<p>에이전트에 붙이기 전에 도구 상세의 <strong>테스트</strong>를 눌러 도구를 직접 불러 볼 수 있습니다. &quot;도구 테스트 - 도구 이름&quot; 창이 열립니다. MCP 도구는 <strong>Arguments (JSON)</strong> 아래 <strong>세부 도구 (sub-tool)</strong> 칸에서 부를 하위 도구를 고르고, 그 아래 칸에 값을 넣은 뒤 <strong>테스트 실행</strong>을 누릅니다. 실행이 끝나면 버튼 아래에 <strong>성공</strong> 또는 <strong>실패</strong>와 걸린 시간, 응답 본문(실패하면 오류 내용)이 보입니다. 응답이 느린 사내 API라면 <strong>타임아웃 (초)</strong> 값을 늘립니다. 1초부터 60초까지 넣을 수 있고 기본값은 10초입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="도구 테스트 창"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/tools-and-skills-tool-test-11e0d6e9cab97fe8fc2d621b13f3a30b.png" target="_blank" rel="noopener"><img width="1984" height="1333" src="/deep-agent-platform/assets/images/tools-and-skills-tool-test-11e0d6e9cab97fe8fc2d621b13f3a30b.png" alt="도구 테스트 창에서 타임아웃, 세부 도구 선택, 자동채우기, 테스트 실행에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">도구 테스트 창</span></span></p>
 
 
@@ -293,7 +293,7 @@
 <p>에이전트가 쓰는 도구를 지우면 그 에이전트가 오동작할 수 있습니다. 먼저 에이전트의 <strong>도구함</strong>에서 빼는 편이 안전합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="유틸리티에서-제공-도구-설치하기">유틸리티에서 제공 도구 설치하기<a href="#유틸리티에서-제공-도구-설치하기" class="hash-link" aria-label="유틸리티에서 제공 도구 설치하기에 대한 직접 링크" title="유틸리티에서 제공 도구 설치하기에 대한 직접 링크" translate="no">​</a></h2>
 <p>직접 등록하지 않아도 회사가 제공하는 도구, 모델, 스킬을 <strong>유틸리티</strong>에서 찾아 설치할 수 있습니다. 사이드바 위쪽 <strong>더 보기</strong>를 누르고 <strong>유틸리티</strong>를 고릅니다. 화면 설명은 &quot;사용 가능한 도구, 모델, 미들웨어를 찾아보고 추가하세요&quot;입니다.</p>
-<p>위쪽 탭에서 회사 전체 항목(예: <strong>브레인크루</strong>)과 <strong>워크스페이스</strong> 항목을 나눠 봅니다. <strong>워크스페이스</strong> 탭에서는 워크스페이스 선택 칸(예: <strong>AI혁신팀</strong>)과 전체 항목 수(예: &quot;총 75개&quot;)가 보입니다. 그 아래 <strong>도구</strong>, <strong>모델</strong>, <strong>스킬</strong> 탭으로 종류를 고르고, **검색...**으로 이름을 찾고, <strong>유형:</strong> 필터에서 <strong>전체</strong>, <strong>설치됨</strong>, <strong>미설치</strong> 또는 분야(<strong>커머스</strong>, <strong>커뮤니케이션</strong>, <strong>이미지</strong>, <strong>지식</strong>, <strong>법률</strong>, <strong>생산성</strong>, <strong>리서치</strong>, <strong>안전</strong>)로 거릅니다. 항목 카드에는 이름, 설명, 분야, 버전과 <strong>설치됨</strong> 또는 <strong>미설치</strong> 상태가 보입니다. 조회 권한이 없는 탭에서는 &quot;접근 권한이 없습니다&quot;가 보입니다.</p>
+<p>위쪽 탭에서 회사 전체 항목(예: <strong>브레인크루</strong>)과 <strong>워크스페이스</strong> 항목을 나눠 봅니다. <strong>워크스페이스</strong> 탭에서는 워크스페이스 선택 칸(예: <strong>AI혁신팀</strong>)과 전체 항목 수(예: &quot;총 75개&quot;)가 보입니다. 그 아래 <strong>도구</strong>, <strong>모델</strong>, <strong>스킬</strong> 탭으로 종류를 고르고, <strong>검색...</strong> 칸으로 이름을 찾고, <strong>유형:</strong> 필터에서 <strong>전체</strong>, <strong>설치됨</strong>, <strong>미설치</strong> 또는 분야(<strong>커머스</strong>, <strong>커뮤니케이션</strong>, <strong>이미지</strong>, <strong>지식</strong>, <strong>법률</strong>, <strong>생산성</strong>, <strong>리서치</strong>, <strong>안전</strong>)로 거릅니다. 항목 카드에는 이름, 설명, 분야, 버전과 <strong>설치됨</strong> 또는 <strong>미설치</strong> 상태가 보입니다. 조회 권한이 없는 탭에서는 &quot;접근 권한이 없습니다&quot;가 보입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="유틸리티 화면: 볼 범위와 종류 고르기"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/tools-and-skills-utilities-3389c53074c665f4472c352c0f5bf3ac.png" target="_blank" rel="noopener"><img width="2592" height="1620" src="/deep-agent-platform/assets/images/tools-and-skills-utilities-3389c53074c665f4472c352c0f5bf3ac.png" alt="유틸리티 화면에서 워크스페이스 탭, 워크스페이스 선택, 종류 탭에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">유틸리티 화면: 볼 범위와 종류 고르기</span></span></p>
 
 
@@ -325,7 +325,7 @@
 
 
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>회사, <strong>워크스페이스</strong> 탭</td><td>회사 전체 항목과 워크스페이스에 등록된 항목을 나눠 봅니다.</td><td>팀이 쓸 수 있는 항목을 볼 때</td></tr><tr><td>2</td><td>워크스페이스 선택</td><td>항목을 볼 워크스페이스를 고릅니다. 옆에 전체 항목 수가 보입니다.</td><td>내가 속한 다른 팀의 항목을 볼 때</td></tr><tr><td>3</td><td><strong>도구</strong>, <strong>모델</strong>, <strong>스킬</strong> 탭</td><td>항목 종류를 바꿉니다.</td><td>도구만 찾을 때</td></tr></tbody></table>
-<p>같은 화면 아래쪽에서 항목을 찾고 거릅니다. 아래는 **검색...**에 &quot;search&quot;를 넣은 모습입니다.</p>
+<p>같은 화면 아래쪽에서 항목을 찾고 거릅니다. 아래는 <strong>검색...</strong> 칸에 &quot;search&quot;를 넣은 모습입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="유틸리티 화면: 검색과 항목 카드"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/tools-and-skills-utilities-2-1bd813da8da78912df7ea93114e09e77.png" target="_blank" rel="noopener"><img width="2592" height="1620" src="/deep-agent-platform/assets/images/tools-and-skills-utilities-2-1bd813da8da78912df7ea93114e09e77.png" alt="유틸리티 화면에서 검색란, 유형 필터, 항목 카드에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">유틸리티 화면: 검색과 항목 카드</span></span></p>
 
 
@@ -405,14 +405,38 @@
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>+ 도구</strong></td><td><strong>도구 추가</strong> 창을 엽니다. 왼쪽 목록에서 도구를 고르고 오른쪽 <strong>도구 추가</strong>를 누릅니다.</td><td>에셋에 있는 도구를 이 에이전트에 붙일 때</td></tr><tr><td>2</td><td>연결된 도구</td><td>이 에이전트가 쓰는 도구입니다. 칸이 좁으면 이름이 줄여서 보입니다. 없으면 &quot;추가된 도구가 없습니다&quot;가 보입니다.</td><td>어떤 도구가 붙어 있는지 확인할 때</td></tr><tr><td>3</td><td><strong>도구 설정</strong>(톱니바퀴)</td><td>&quot;도구 설정: 도구 이름&quot; 창을 엽니다.</td><td>이 에이전트에서만 다른 값을 쓰게 할 때</td></tr><tr><td>4</td><td><strong>삭제</strong>(휴지통)</td><td>이 에이전트에서 도구를 뺍니다. <strong>에셋</strong> 화면의 도구는 지워지지 않습니다.</td><td>더는 쓰지 않는 도구를 뺄 때</td></tr></tbody></table>
 <p>도구를 붙이거나 빼면 바로 반영되어 대화와 <strong>테스트</strong> 탭에서 곧바로 쓰입니다. 붙이면 도구 이름과 함께 &quot;도구가 추가되었습니다&quot; 알림이, 빼면 &quot;도구가 제거되었습니다&quot; 알림이 뜹니다. 이때 헤더 <strong>저장</strong> 옆에 &quot;저장되지 않은 변경이 있습니다&quot;가 보이면 <strong>저장</strong>을 눌러 현재 버전에도 기록해 둡니다. 워크스페이스 등록은 저장된 버전을 쓰기 때문입니다. <strong>도구 추가</strong> 창에는 지식이 나오지 않습니다. 지식은 바로 옆 <strong>지식함</strong>에서 붙입니다.</p>
 <p><strong>도구 추가</strong> 창 목록에서 흐리게 보이고 노란 방패 아이콘이 붙은 도구는 내가 사용할 권한이 없는 도구입니다. 이런 도구를 고르면 오른쪽 <strong>도구 추가</strong>가 눌리지 않고, 버튼에 마우스를 올리면 &quot;사용 권한이 없습니다. 관리자에게 문의하세요.&quot;가 보입니다. 이미 도구함에 붙은 도구가 흐리게 보이고 같은 방패가 붙어 있으면 지금 계정에 그 도구의 사용 권한이 없다는 뜻이니, 관리자에게 권한을 요청합니다.</p>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 방패 아이콘 대신 도구 이름 아래에 이유가 글로 보입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>도구 이름 아래 문구</th><th>뜻</th><th>할 일</th></tr></thead><tbody><tr><td>&quot;사용 권한이 없습니다. 관리자에게 문의하세요.&quot;</td><td>내 계정에 이 도구의 사용 권한이 없습니다.</td><td>관리자에게 사용 권한을 요청합니다.</td></tr><tr><td>&quot;관리자가 이 스페이스에서 사용을 막았어요&quot;</td><td>관리자가 이 도구의 사용을 막았습니다. 사용 권한이 있어도 쓸 수 없습니다.</td><td>다른 도구로 바꾸거나, 언제 풀리는지 관리자에게 문의합니다.</td></tr></tbody></table>
+<p>두 경우 모두 <strong>도구 추가</strong> 창에서 그 도구를 골라도 추가되지 않습니다. 이미 붙어 있던 도구를 관리자가 막으면 에이전트에서 빠지지는 않고, 대화할 때 그 도구만 빼고 답합니다. 이때 &quot;사내 문서 검색 도구를 빼고 답해요&quot; 같은 알림이 뜹니다. 관리자가 풀면 다시 붙이지 않아도 쓰입니다.</p>
+<p><strong>내 에셋 설정</strong>의 <strong>내 도구 설정</strong>에서는 막힌 도구의 <strong>상태</strong>가 <strong>사용 막힘</strong>으로 보입니다. 이 도구는 <strong>테스트</strong>를 열어도 <strong>테스트 실행</strong>이 눌리지 않습니다.</p>
 <p>도구 이름이 줄여 보이면 칸 사이 경계를 끌어 도구함을 넓힙니다. 도구를 빼려면 이름 옆 <strong>삭제</strong>(휴지통)를 누릅니다. <strong>에셋</strong> 화면의 도구는 지워지지 않습니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 김그루 사원이 시장 조사 리서처에 사내 문서 검색을 더하려면 <strong>+ 도구</strong>로 deep_connector_kb를 붙이고, 이 에이전트에서만 다른 값을 쓰고 싶은 파라미터가 있으면 <strong>도구 설정</strong>에서 이 에이전트용 값만 바꿉니다. 다른 에이전트는 <strong>기본값 설정</strong>에서 정한 값을 그대로 씁니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="도구-설정-창">도구 설정 창<a href="#도구-설정-창" class="hash-link" aria-label="도구 설정 창에 대한 직접 링크" title="도구 설정 창에 대한 직접 링크" translate="no">​</a></h3>
 <p>도구함에서 도구 이름 옆 <strong>도구 설정</strong>(톱니바퀴)을 누르면 &quot;도구 설정: 도구 이름&quot; 창이 열립니다. 이 창에서 정한 값은 이 에이전트에만 적용되고, <strong>에셋</strong> 화면의 <strong>기본값 설정</strong>보다 우선합니다.</p>
 <ul>
 <li class="">위쪽에 도구 설명과 연결된 서버가 보이고, MCP 도구라면 <strong>서브 도구</strong> 목록과 하위 도구 개수가 보입니다.</li>
-<li class="">왼쪽 목록에서 하위 도구를 고르면 오른쪽에 그 하위 도구의 설명과 파라미터 카드가 나옵니다. 카드마다 형식, 기본값 유무(예: <strong>기본값 없음</strong>), 필수 여부(예: <strong>선택</strong>)와 <strong>기본값</strong> 칸, **기본값 해제 (상속)**이 있습니다.</li>
-<li class=""><strong>고급 설정</strong>을 펼치면 **기본 설정(전역 기본값)**과 <strong>에이전트 재정의</strong>가 보입니다. 재정의 값은 <strong>폼</strong> 또는 <strong>JSON</strong>으로 넣습니다. 재정의 값은 기본 설정과 병합되고, 비워 두면 기본값을 쓰며, 기본값과 같은 값은 저장되지 않습니다.</li>
+<li class="">왼쪽 목록에서 하위 도구를 고르면 오른쪽에 그 하위 도구의 설명과 파라미터 카드가 나옵니다. 카드마다 형식, 기본값 유무(예: <strong>기본값 없음</strong>), 필수 여부(예: <strong>선택</strong>)와 <strong>기본값</strong> 칸, <strong>기본값 해제 (상속)</strong> 버튼이 있습니다.</li>
+<li class=""><strong>고급 설정</strong>을 펼치면 <strong>기본 설정(전역 기본값)</strong> 항목과 <strong>에이전트 재정의</strong>가 보입니다. 재정의 값은 <strong>폼</strong> 또는 <strong>JSON</strong>으로 넣습니다. 재정의 값은 기본 설정과 병합되고, 비워 두면 기본값을 쓰며, 기본값과 같은 값은 저장되지 않습니다.</li>
 <li class="">다 바꾼 뒤 <strong>저장</strong>을 누릅니다. 바꾸지 않고 닫으려면 <strong>취소</strong>를 누릅니다.</li>
 </ul>
 <p><span class="manual-shot" role="figure" aria-label="도구 설정 창"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/tools-and-skills-tool-settings-819af5a2ac9fef62323ec2284faf302d.png" target="_blank" rel="noopener"><img width="1504" height="1575" src="/deep-agent-platform/assets/images/tools-and-skills-tool-settings-819af5a2ac9fef62323ec2284faf302d.png" alt="도구 설정 창에서 서브 도구 목록, 파라미터 카드, 고급 설정, 저장 버튼에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">도구 설정 창</span></span></p>
@@ -451,11 +475,11 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>서브 도구</strong></td><td>MCP 도구의 하위 도구 목록입니다. 하나를 고르면 오른쪽에 그 하위 도구의 파라미터가 나옵니다.</td><td>MCP 서버의 특정 하위 도구 값만 바꿀 때</td></tr><tr><td>2</td><td>파라미터 카드</td><td>파라미터마다 형식, 기본값 유무, 필수 여부와 <strong>기본값</strong> 칸이 보입니다. **기본값 해제 (상속)**을 누르면 값을 비웁니다.</td><td>이 에이전트에서 검색 범위나 결과 수를 바꾸고 싶을 때</td></tr><tr><td>3</td><td><strong>고급 설정</strong></td><td>펼치면 **기본 설정(전역 기본값)**과 <strong>에이전트 재정의</strong>를 나란히 보고, 재정의 값을 <strong>폼</strong> 또는 <strong>JSON</strong>으로 넣습니다. 폼에 칸이 없으면 &quot;설정 가능한 파라미터가 없습니다. JSON 모드에서 사용자 정의 재정의를 추가하세요.&quot;가 보입니다.</td><td>어떤 값이 실제로 적용되는지 확인하거나 폼에 없는 값을 넣을 때</td></tr><tr><td>4</td><td><strong>저장</strong></td><td>에이전트별 도구 설정을 저장합니다.</td><td>값을 다 바꿨을 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>서브 도구</strong></td><td>MCP 도구의 하위 도구 목록입니다. 하나를 고르면 오른쪽에 그 하위 도구의 파라미터가 나옵니다.</td><td>MCP 서버의 특정 하위 도구 값만 바꿀 때</td></tr><tr><td>2</td><td>파라미터 카드</td><td>파라미터마다 형식, 기본값 유무, 필수 여부와 <strong>기본값</strong> 칸이 보입니다. <strong>기본값 해제 (상속)</strong> 버튼을 누르면 값을 비웁니다.</td><td>이 에이전트에서 검색 범위나 결과 수를 바꾸고 싶을 때</td></tr><tr><td>3</td><td><strong>고급 설정</strong></td><td>펼치면 <strong>기본 설정(전역 기본값)</strong> 항목과 <strong>에이전트 재정의</strong>를 나란히 보고, 재정의 값을 <strong>폼</strong> 또는 <strong>JSON</strong>으로 넣습니다. 폼에 칸이 없으면 &quot;설정 가능한 파라미터가 없습니다. JSON 모드에서 사용자 정의 재정의를 추가하세요.&quot;가 보입니다.</td><td>어떤 값이 실제로 적용되는지 확인하거나 폼에 없는 값을 넣을 때</td></tr><tr><td>4</td><td><strong>저장</strong></td><td>에이전트별 도구 설정을 저장합니다.</td><td>값을 다 바꿨을 때</td></tr></tbody></table>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기-시장-조사-리서처의-도구-확인하기">따라 해 보기: 시장 조사 리서처의 도구 확인하기<a href="#따라-해-보기-시장-조사-리서처의-도구-확인하기" class="hash-link" aria-label="따라 해 보기: 시장 조사 리서처의 도구 확인하기에 대한 직접 링크" title="따라 해 보기: 시장 조사 리서처의 도구 확인하기에 대한 직접 링크" translate="no">​</a></h3>
 <ol>
 <li class="">사이드바의 <strong>에셋설정</strong>을 눌러 <strong>에셋</strong> 화면의 <strong>도구</strong> 탭을 열고, 쓸 도구(예: deep_connector_kb)를 눌러 <strong>필수 환경변수</strong>가 <strong>등록됨</strong>인지 확인합니다.</li>
-<li class="">도구 상세의 <strong>테스트</strong>를 누르고 **세부 도구 (sub-tool)**를 고른 뒤 <strong>테스트 실행</strong>을 눌러 결과를 봅니다.</li>
+<li class="">도구 상세의 <strong>테스트</strong>를 누르고 <strong>세부 도구 (sub-tool)</strong> 항목을 고른 뒤 <strong>테스트 실행</strong>을 눌러 결과를 봅니다.</li>
 <li class="">사이드바에서 <strong>시장 조사 리서처</strong>를 누르고 <strong>에이전트 설정</strong>을 누릅니다.</li>
 <li class=""><strong>도구함</strong>에 도구가 없으면 <strong>+ 도구</strong>를 누르고, 도구를 고른 뒤 <strong>도구 추가</strong>를 누릅니다. 헤더에 &quot;저장되지 않은 변경이 있습니다&quot;가 보이면 <strong>저장</strong>을 누릅니다.</li>
 <li class="">도구 이름 옆 톱니바퀴를 눌러 <strong>도구 설정</strong> 창에서 하위 도구별 값을 확인하고, 바꾼 것이 없으면 <strong>취소</strong>를 누릅니다.</li>
@@ -472,6 +496,7 @@
 <li class="">도구 결과의 값이 <strong>테스트 실행</strong> 결과와 같은 형식인가</li>
 <li class="">키가 필요한 도구는 시크릿에 등록되어 있고 <strong>기본값 설정</strong>에서 <strong>시크릿 키 참조</strong>로 연결되었는가</li>
 <li class="">지운 도구를 쓰던 에이전트가 남아 있지 않은가</li>
+<li class="">새 화면에서 도구 이름 아래에 사용을 막았다는 문구가 없는가</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
