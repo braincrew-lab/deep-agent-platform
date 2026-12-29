@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: 설문 결과 분석 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: 설문 결과 분석 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 브레인크루 AI혁신팀 김그루 사원이 &quot;설문 결과 분석가&quot;에게 사내교육 만족도 설문 CSV를 맡겨 과정별 평균, NPS, 부서별 차이, 자유의견 주제 분류, 차트, 개선안을 차례로 받는 과정을 보여 줍니다. 에이전트가 코드를 실행해 계산하므로, 답변의 숫자를 아래 기준값과 대조해 검증하는 방법도 함께 다룹니다."><meta data-rh="true" property="og:description" content="이 페이지는 브레인크루 AI혁신팀 김그루 사원이 &quot;설문 결과 분석가&quot;에게 사내교육 만족도 설문 CSV를 맡겨 과정별 평균, NPS, 부서별 차이, 자유의견 주제 분류, 차트, 개선안을 차례로 받는 과정을 보여 줍니다. 에이전트가 코드를 실행해 계산하므로, 답변의 숫자를 아래 기준값과 대조해 검증하는 방법도 함께 다룹니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 설문 결과 분석","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.2f2dade5.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.dcb7ce7b.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -117,7 +117,7 @@
 <p>새 화면에서는 CSV나 엑셀 파일을 분석해 달라고 하면 에이전트가 문서 모드로 바꿔 작업합니다. 그래서 아래 단계와 다음이 다릅니다.</p>
 <ul>
 <li class="">결과가 <strong>데이터 표</strong> 대신 답변의 글이나 캔버스의 엑셀 파일로 나옵니다. 답변에서 바로 보려면 요청 끝에 &quot;파일 없이 답변에 표로 적어 주세요.&quot;를 덧붙입니다.</li>
-<li class="">작업 기록에는 <strong>코드 실행</strong> 같은 단계 이름만 보이고 실행한 코드는 보이지 않습니다. 계산 방법은 &quot;NPS를 어떤 순서로 계산하고 반올림했는지 적어 주세요.&quot;처럼 물어 확인합니다.</li>
+<li class="">계산 코드는 작업 기록에서 <strong>코드 실행</strong> 줄을 눌러 <strong>실행한 코드</strong>와 <strong>결과</strong>로 봅니다. 코드를 읽기 어렵거나 코드가 보이지 않으면 &quot;NPS를 어떤 순서로 계산하고 반올림했는지 적어 주세요.&quot;처럼 물어 확인합니다.</li>
 <li class="">5단계의 차트를 대화에서 보려면 이미지 파일 대신 &quot;차트는 답변에 그림으로 보여 주세요.&quot;라고 적습니다. 보고서에 넣을 차트는 엑셀 파일이나 PPT 안에 만들어 달라고 요청합니다.</li>
 <li class="">표를 파일로 받는 순서는 6단계 끝에 따로 적었습니다.</li>
 </ul>
@@ -723,7 +723,7 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="결과를-이렇게-확인하세요">결과를 이렇게 확인하세요<a href="#결과를-이렇게-확인하세요" class="hash-link" aria-label="결과를 이렇게 확인하세요에 대한 직접 링크" title="결과를 이렇게 확인하세요에 대한 직접 링크" translate="no">​</a></h3>
 <ul>
 <li class="">데이터 분석 실무만 NPS가 음수(-18.4)이고 비추천이 17명으로 추천(10명)보다 많습니다. 이 과정에서 &quot;자료를 미리 받고 싶습니다&quot;가 7건으로 가장 많은 의견입니다. 개선안에 사전 자료 배포가 들어갔는지 봅니다.</li>
-<li class="">NPS 계산에서 7~8점을 추천으로 넣으면 값이 크게 달라집니다. <strong>데이터 분석</strong>의 코드에서 기준을 확인합니다. 새 화면에서는 어떤 점수를 추천으로 셌는지 물어 확인합니다.</li>
+<li class="">NPS 계산에서 7~8점을 추천으로 넣으면 값이 크게 달라집니다. <strong>데이터 분석</strong>의 코드에서 기준을 확인합니다. 새 화면에서는 <strong>코드 실행</strong> 줄의 <strong>실행한 코드</strong>에서 확인하거나, 어떤 점수를 추천으로 셌는지 물어 확인합니다.</li>
 <li class="">답변의 평균이 기준값과 0.01만 다르면 반올림 방식 차이일 수 있습니다. 예를 들어 생성형 AI 기초의 4개 문항 평균이 4.18, 전체 추천의향 평균이 7.92로 나오면 끝자리 5를 버린 결과입니다. &quot;소수 셋째 자리에서 반올림해 5 이상은 올려 주세요&quot;라고 다시 요청합니다.</li>
 <li class="">부서별 응답 수가 모두 30명 미만입니다. 부서 순위를 그대로 성과 평가에 쓰지 않습니다.</li>
 <li class="">개선안의 원인 설명은 가설입니다. 운영 담당자와 강사 의견을 함께 받아 확정합니다.</li>

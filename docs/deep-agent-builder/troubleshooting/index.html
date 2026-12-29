@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">문제 해결 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/troubleshooting/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="문제 해결 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 Deep Agent Builder를 쓰다가 화면에서 만날 수 있는 안내 문구를 증상, 원인, 직접 해 볼 일로 정리합니다. 안내 문구는 화면에 나오는 문장 그대로 적었으므로, 본 문구의 앞부분으로 이 페이지에서 찾으면 됩니다."><meta data-rh="true" property="og:description" content="이 페이지는 Deep Agent Builder를 쓰다가 화면에서 만날 수 있는 안내 문구를 증상, 원인, 직접 해 볼 일로 정리합니다. 안내 문구는 화면에 나오는 문장 그대로 적었으므로, 본 문구의 앞부분으로 이 페이지에서 찾으면 됩니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/troubleshooting/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/troubleshooting/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/troubleshooting/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문제 해결","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/troubleshooting"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.2f2dade5.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.dcb7ce7b.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -19,6 +19,7 @@
 <li class="">파일 업로드, 에이전트 만들기, 권한, 실행 중단, 캔버스, 스킬 업로드, 가져오기 문제를 나눠 봅니다.</li>
 <li class="">실행이 중간에 멈출 때 <strong>최대 처리 단계 수</strong>를 올립니다.</li>
 <li class="">관리자에게 문의할 때 필요한 실행 번호를 찾습니다.</li>
+<li class="">새 화면에서 <strong>오류 신고</strong>로 지금 보는 화면의 문제를 알립니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="증상별-바로-찾기">증상별 바로 찾기<a href="#증상별-바로-찾기" class="hash-link" aria-label="증상별 바로 찾기에 대한 직접 링크" title="증상별 바로 찾기에 대한 직접 링크" translate="no">​</a></h2>
 
@@ -62,7 +63,15 @@
 
 
 
-<table><thead><tr><th>화면에서 본 것</th><th>아래 절</th></tr></thead><tbody><tr><td>&quot;지원하지 않는 파일 형식입니다&quot;, &quot;파일 크기가 업로드 제한…&quot;, &quot;빈 파일은…&quot;, &quot;같은 이름의 파일이 이미 있습니다…&quot;, &quot;문서를 처리하고 있어요…&quot;, &quot;만료됨&quot;</td><td>파일 첨부와 업로드</td></tr><tr><td>&quot;에이전트 생성 권한이 없습니다…&quot;, &quot;사용 가능한 모델이 없어…&quot;, 전송 버튼이 눌리지 않음</td><td>에이전트 만들기와 모델</td></tr><tr><td>&quot;설치 권한이 없습니다…&quot;, &quot;이 게시판에 글을 작성할 권한이 없습니다&quot;, &quot;다음 리소스에 사용 권한이 없어…&quot;</td><td>권한 안내</td></tr><tr><td>&quot;관리자가 이 스페이스에서 … 사용을 막았어요&quot;, &quot;지금은 메시지를 보낼 수 없어요&quot;, &quot;…를 빼고 답해요&quot;, <strong>사용 막힘</strong></td><td>관리자가 사용을 막은 모델과 도구</td></tr><tr><td>&quot;작업 한계에 도달했습니다&quot;, &quot;개인정보 보호 정책으로 실행을 멈췄습니다&quot;, 정책 차단 문구가 답변으로 표시됨, &quot;출력 한도에 도달해 답변이 잘렸습니다…&quot;, 오래 걸린 요청의 답변에 끝내지 못한 부분이 적혀 있음, 되물은 질문에 답하지 않았더니 실행이 끝남</td><td>실행이 중간에 멈춤</td></tr><tr><td>&quot;미리보기를 사용할 수 없습니다…&quot;, &quot;다운로드에 실패했습니다…&quot;, &quot;이전 버전&quot;</td><td>캔버스와 다운로드</td></tr><tr><td>&quot;SKILL.md 파일이 반드시 포함되어야 합니다.&quot;, &quot;올바른 ZIP 파일이 아닙니다…&quot;, &quot;압축 파일을 등록하지 못했어요: …&quot;</td><td>스킬 업로드</td></tr><tr><td>&quot;Only .zip files are accepted&quot;, 가져오기 실패</td><td>에이전트 가져오기</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+<table><thead><tr><th>화면에서 본 것</th><th>아래 절</th></tr></thead><tbody><tr><td>&quot;지원하지 않는 파일 형식입니다&quot;, &quot;파일 크기가 업로드 제한…&quot;, &quot;빈 파일은…&quot;, &quot;같은 이름의 파일이 이미 있습니다…&quot;, &quot;문서를 처리하고 있어요…&quot;, &quot;만료됨&quot;</td><td>파일 첨부와 업로드</td></tr><tr><td>&quot;에이전트 생성 권한이 없습니다…&quot;, &quot;사용 가능한 모델이 없어…&quot;, 전송 버튼이 눌리지 않음</td><td>에이전트 만들기와 모델</td></tr><tr><td>&quot;설치 권한이 없습니다…&quot;, &quot;이 게시판에 글을 작성할 권한이 없습니다&quot;, &quot;다음 리소스에 사용 권한이 없어…&quot;</td><td>권한 안내</td></tr><tr><td>&quot;관리자가 이 스페이스에서 … 사용을 막았어요&quot;, &quot;지금은 메시지를 보낼 수 없어요&quot;, &quot;…를 빼고 답해요&quot;, <strong>사용 막힘</strong></td><td>관리자가 사용을 막은 모델과 도구</td></tr><tr><td>&quot;작업 한계에 도달했습니다&quot;, &quot;개인정보 보호 정책으로 실행을 멈췄습니다&quot;, 정책 차단 문구가 답변으로 표시됨, &quot;출력 한도에 도달해 답변이 잘렸습니다…&quot;, 오래 걸린 요청의 답변에 끝내지 못한 부분이 적혀 있음, 되물은 질문에 답하지 않았더니 실행이 끝남</td><td>실행이 중간에 멈춤</td></tr><tr><td>&quot;미리보기를 사용할 수 없습니다…&quot;, &quot;다운로드에 실패했습니다…&quot;, &quot;이전 버전&quot;</td><td>캔버스와 다운로드</td></tr><tr><td>&quot;SKILL.md 파일이 반드시 포함되어야 합니다.&quot;, &quot;올바른 ZIP 파일이 아닙니다…&quot;, &quot;압축 파일을 등록하지 못했어요: …&quot;</td><td>스킬 업로드</td></tr><tr><td>&quot;Only .zip files are accepted&quot;, 가져오기 실패</td><td>에이전트 가져오기</td></tr><tr><td>작업 기록에 <strong>실패</strong>와 개수나 빨간 × 표시가 있음</td><td>그 밖의 실행 오류</td></tr><tr><td>화면 오른쪽 가장자리의 <strong>오류 신고</strong>, &quot;신고를 보내지 못했어요…&quot;</td><td>새 화면에서 오류 신고 보내기</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="파일-첨부와-업로드">파일 첨부와 업로드<a href="#파일-첨부와-업로드" class="hash-link" aria-label="파일 첨부와 업로드에 대한 직접 링크" title="파일 첨부와 업로드에 대한 직접 링크" translate="no">​</a></h2>
 <p>입력란 아래 오른쪽의 <strong>파일 업로드</strong>로 파일을 붙이면 형식과 크기를 먼저 확인하고, 올린 뒤 문서 내용을 읽을 수 있게 처리합니다. 붙지 않거나 전송되지 않으면 아래 표에서 문구를 찾습니다.</p>
 
@@ -379,7 +388,8 @@
 
 
 <table><thead><tr><th>화면 문구</th><th>직접 해 볼 일</th></tr></thead><tbody><tr><td>&quot;요청을 처리하지 못했어요. 잠시 후 다시 시도해 주세요.&quot;</td><td>잠시 뒤 다시 보냅니다.</td></tr><tr><td>&quot;요청이 많아 모델 사용이 잠시 제한되었습니다. 잠시 후 다시 시도해 주세요.&quot;</td><td>몇 분 기다린 뒤 다시 보냅니다.</td></tr><tr><td>&quot;[출력 한도에 도달해 답변이 잘렸습니다. &#x27;이어서 작성&#x27;이라고 보내면 이어서 작성합니다.]&quot;</td><td>오류가 아니라 답변 길이 한도입니다. 답변이 모델의 출력 한도를 넘었고 자동 이어 쓰기로도 끝내지 못했습니다. 같은 채팅에 &quot;이어서 작성&quot;을 보내거나 요청을 나눠 보냅니다. 자세한 동작은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/threads/">대화 화면과 채팅 목록</a>에 있습니다.</td></tr><tr><td>&quot;에이전트에 모델이 설정되어 있지 않습니다. …&quot;</td><td>에이전트 편집 화면 <strong>모델 설정</strong>에서 모델을 고릅니다.</td></tr><tr><td>&quot;이 모델의 API 키가 설정되지 않았습니다. …&quot;</td><td>모델을 등록한 사람이나 관리자에게 API 키 등록을 요청합니다.</td></tr></tbody></table>
-<p>도구 호출 상자를 펼쳤을 때 결과가 중간에서 끊기고 <strong>...더보기</strong>가 보이면 오류가 아닙니다. 4,000자가 넘는 도구 결과는 앞부분만 미리 보여 주며, <strong>...더보기</strong>를 누르면 전체 결과가 열립니다.</p>
+<p>이전 화면에서 도구 호출 상자를 펼쳤을 때 결과가 중간에서 끊기고 <strong>...더보기</strong>가 보이면 오류가 아닙니다. 4,000자가 넘는 도구 결과는 앞부분만 미리 보여 주며, <strong>...더보기</strong>를 누르면 전체 결과가 열립니다.</p>
+<p>새 화면에서는 작업 기록의 작업 줄을 누르면 <strong>오류</strong>나 짧은 안내 문장으로 실패한 이유가 나옵니다. <strong>다시 시도</strong>는 에이전트가 아직 일하는 중이라는 뜻이므로 기다립니다. 일이 끝난 뒤에도 <strong>실패</strong>가 남아 있으면 그 작업이 맡던 내용이 답변에 빠졌는지 확인하고, 필요하면 &quot;실패한 작업을 다른 방법으로 다시 해 주세요&quot;라고 보냅니다. 펼치는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/threads/">대화 화면과 채팅 목록</a>의 &quot;새 화면에서 작업 기록 펼쳐 보기&quot;에 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="캔버스와-다운로드">캔버스와 다운로드<a href="#캔버스와-다운로드" class="hash-link" aria-label="캔버스와 다운로드에 대한 직접 링크" title="캔버스와 다운로드에 대한 직접 링크" translate="no">​</a></h2>
 <p>새 화면에서는 파일로 만들어 달라고 요청한 문서가, 이전 화면에서는 문서작성 에이전트가 만든 문서가 대화 오른쪽 <strong>문서 캔버스</strong>에 열립니다. 아래 표에서 <strong>문서 요소 선택</strong>과 관련된 두 줄(&quot;이전 버전&quot;, 최대 20개)은 이전 화면에만 해당합니다.</p>
 
@@ -623,8 +633,87 @@
 
 <table><thead><tr><th>알려 줄 정보</th><th>예시</th></tr></thead><tbody><tr><td>에이전트 이름</td><td>설문 결과 분석가</td></tr><tr><td>화면 문구 그대로</td><td>&quot;작업 한계에 도달했습니다&quot;</td></tr><tr><td>생긴 시각</td><td>2026. 11. 11. 오후 3:20</td></tr><tr><td>Run ID, Thread ID</td><td>추적 정보에서 복사한 값</td></tr><tr><td>직전에 한 일</td><td>최대 처리 단계 수를 바꾼 뒤 파일 두 개를 붙여 보냄</td></tr></tbody></table>
 <blockquote>
-<p>주의: 비밀번호, API 키, 개인정보는 문의에 적지 않습니다. 개인정보가 보이는 화면은 캡처하지 말고 Run ID만 전달합니다.</p>
+<p>주의: 비밀번호, API 키, 개인정보는 문의에 적지 않습니다. 개인정보가 보이는 화면은 캡처하지 말고 Run ID만 전달합니다. 새 화면의 <strong>오류 신고</strong>로 화면을 꼭 보내야 하면 개인정보를 가린 뒤 첨부합니다.</p>
 </blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-오류-신고-보내기">새 화면에서 오류 신고 보내기<a href="#새-화면에서-오류-신고-보내기" class="hash-link" aria-label="새 화면에서 오류 신고 보내기에 대한 직접 링크" title="새 화면에서 오류 신고 보내기에 대한 직접 링크" translate="no">​</a></h2>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 화면 오른쪽 가장자리의 <strong>오류 신고</strong>를 눌러, 보던 화면을 떠나지 않고 문제를 알릴 수 있습니다. 단축키는 Alt + Q입니다. 창이 좁아 가장자리에 버튼이 없으면 대화 화면 위쪽의 <strong>더보기</strong> 메뉴에서 <strong>오류 신고</strong>를 고릅니다. 다른 화면에서는 위쪽 <strong>도움말 메뉴</strong>에 있습니다.</p>
+<p>실패한 답변 아래나 오류 안내 옆에 <strong>오류 신고</strong>가 보이면 그 버튼을 먼저 씁니다. 시각(오류가 난 시각을 알 수 없으면 신고한 시각), 화면 이름, 화면에 나온 오류 문구, 알 수 있으면 에이전트 이름과 실행 ID가 내용에 미리 적혀 있어 직접 찾아 적을 것이 줄어듭니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>항목</th><th>넣는 것</th><th>알아 둘 점</th></tr></thead><tbody><tr><td><strong>첨부 파일</strong></td><td><strong>화면 캡처</strong>로 찍은 화면이나 파일 1개</td><td>이미지는 10MB, 그 밖의 파일은 20MB까지입니다. HTML과 SVG 파일은 붙일 수 없습니다.</td></tr><tr><td><strong>제목</strong></td><td>&quot;에이전트 대화에서 오류가 났어요&quot;처럼 화면 이름으로 미리 채워진 제목</td><td>고칠 수 있습니다.</td></tr><tr><td><strong>내용</strong></td><td>하던 일과 생긴 문제</td><td>대화 내용은 자동으로 들어가지 않습니다. 필요한 부분만 직접 적습니다.</td></tr></tbody></table>
+<p>가장자리 버튼으로 열면 지금 보는 화면과 에이전트 이름(있을 때)이 첨부 아래에 보입니다. 신고를 보내면 이 정보와 신고한 시각이 함께 전달됩니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="따라-해-보기-1">따라 해 보기<a href="#따라-해-보기-1" class="hash-link" aria-label="따라 해 보기에 대한 직접 링크" title="따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
+<ol>
+<li class="">
+<p>문제가 보이는 화면에서 오른쪽 가장자리의 <strong>오류 신고</strong>를 누릅니다.</p>
+</li>
+<li class="">
+<p><strong>화면 캡처</strong>를 눌러 브라우저가 묻는 창에서 공유할 화면을 고릅니다. <strong>첨부할 영역 선택</strong>에서 문제가 보이는 부분을 드래그하고 <strong>다음</strong>을 누릅니다. 전체를 쓰려면 <strong>전체 화면 사용</strong>을 누릅니다. <strong>민감한 정보 가리기</strong>에서 이름, 연락처 같은 정보를 드래그해 가리고 <strong>다음</strong>을 누릅니다. <strong>이미지에 표시하기</strong>에서 필요하면 펜이나 글자로 표시한 뒤 <strong>첨부하기</strong>를 누릅니다.</p>
+</li>
+<li class="">
+<p><strong>내용</strong>에 문제가 생기기 직전에 한 일을 적습니다.</p>
+<blockquote>
+<p>예시: 판매 실적 엑셀을 붙이고 지역별 달성률을 요청했는데, 작업 기록에 실패 1이 남고 표가 나오지 않았습니다. 같은 파일로 두 번 해도 같습니다.</p>
+</blockquote>
+</li>
+<li class="">
+<p><strong>신고 보내기</strong>를 누릅니다. &quot;신고를 보냈어요&quot;가 나오면 접수된 것입니다.</p>
+</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>화면 문구</th><th>직접 해 볼 일</th></tr></thead><tbody><tr><td>&quot;신고를 보내려면 커뮤니티 닉네임이 필요해요…&quot;</td><td>열린 창에서 닉네임을 정한 뒤 다시 보냅니다.</td></tr><tr><td>&quot;신고를 보내지 못했어요. 잠시 후 다시 시도해 주세요.&quot;</td><td>잠시 뒤 다시 보냅니다.</td></tr><tr><td>&quot;답을 받지 못해 신고가 이미 접수됐을 수 있어요…&quot;</td><td><strong>문의 내역 보기 (새 탭)</strong> 에서 같은 신고가 있는지 확인하고, 없을 때만 <strong>다시 보내기</strong>를 누릅니다.</td></tr><tr><td>&quot;인터넷 연결이 끊겼어요. 다시 연결되면 보낼 수 있어요.&quot;</td><td>연결을 확인한 뒤 보냅니다.</td></tr><tr><td>&quot;이 브라우저에서는 화면을 바로 캡처할 수 없어요…&quot;</td><td>기기에서 캡처한 이미지를 붙여넣거나 파일로 고릅니다.</td></tr></tbody></table>
+<p>보낸 신고의 상태와 답변은 <strong>내 문의 내역</strong>에서 봅니다. 대화 화면에는 <strong>문의하기</strong>가 없으므로 마켓이나 작업 HISTORY 같은 다른 화면으로 옮긴 뒤 화면 위쪽 <strong>문의하기</strong>를 누릅니다. 창이 좁으면 위쪽 <strong>도움말 메뉴</strong> 안에 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="함께-보기">함께 보기<a href="#함께-보기" class="hash-link" aria-label="함께 보기에 대한 직접 링크" title="함께 보기에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/file-policy/">파일 첨부 정책과 가드레일</a> — 업로드 위치별 형식과 한도</li>
@@ -632,6 +721,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/workflows/">반복 업무</a> — 기능을 묶어 반복 업무를 처리하는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/monitoring/">모니터링</a> — 토큰 사용량 상세 창과 스레드 토큰 요약</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/">Deep Agent Builder 소개</a> — 매뉴얼 전체 목록</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/workflows/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">반복 업무</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#증상별-바로-찾기" class="table-of-contents__link toc-highlight">증상별 바로 찾기</a></li><li><a href="#파일-첨부와-업로드" class="table-of-contents__link toc-highlight">파일 첨부와 업로드</a></li><li><a href="#에이전트-만들기와-모델" class="table-of-contents__link toc-highlight">에이전트 만들기와 모델</a></li><li><a href="#권한-안내" class="table-of-contents__link toc-highlight">권한 안내</a></li><li><a href="#관리자가-사용을-막은-모델과-도구" class="table-of-contents__link toc-highlight">관리자가 사용을 막은 모델과 도구</a></li><li><a href="#실행이-중간에-멈춤" class="table-of-contents__link toc-highlight">실행이 중간에 멈춤</a><ul><li><a href="#작업-한계에-도달했습니다" class="table-of-contents__link toc-highlight">작업 한계에 도달했습니다</a></li><li><a href="#실행-시간이-거의-끝나-일부만-정리된-답변" class="table-of-contents__link toc-highlight">실행 시간이 거의 끝나 일부만 정리된 답변</a></li><li><a href="#되물은-질문에-답하지-않았더니-실행이-끝남" class="table-of-contents__link toc-highlight">되물은 질문에 답하지 않았더니 실행이 끝남</a></li><li><a href="#개인정보-보호-정책으로-실행을-멈췄습니다" class="table-of-contents__link toc-highlight">개인정보 보호 정책으로 실행을 멈췄습니다</a></li><li><a href="#정책-차단-문구가-답변으로-표시됨" class="table-of-contents__link toc-highlight">정책 차단 문구가 답변으로 표시됨</a></li><li><a href="#그-밖의-실행-오류" class="table-of-contents__link toc-highlight">그 밖의 실행 오류</a></li></ul></li><li><a href="#캔버스와-다운로드" class="table-of-contents__link toc-highlight">캔버스와 다운로드</a></li><li><a href="#스킬-업로드" class="table-of-contents__link toc-highlight">스킬 업로드</a><ul><li><a href="#새-화면에서-스킬을-올릴-때" class="table-of-contents__link toc-highlight">새 화면에서 스킬을 올릴 때</a></li></ul></li><li><a href="#에이전트-가져오기" class="table-of-contents__link toc-highlight">에이전트 가져오기</a></li><li><a href="#문의할-때-필요한-정보-찾기" class="table-of-contents__link toc-highlight">문의할 때 필요한 정보 찾기</a><ul><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#함께-보기" class="table-of-contents__link toc-highlight">함께 보기</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/workflows/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">반복 업무</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#증상별-바로-찾기" class="table-of-contents__link toc-highlight">증상별 바로 찾기</a></li><li><a href="#파일-첨부와-업로드" class="table-of-contents__link toc-highlight">파일 첨부와 업로드</a></li><li><a href="#에이전트-만들기와-모델" class="table-of-contents__link toc-highlight">에이전트 만들기와 모델</a></li><li><a href="#권한-안내" class="table-of-contents__link toc-highlight">권한 안내</a></li><li><a href="#관리자가-사용을-막은-모델과-도구" class="table-of-contents__link toc-highlight">관리자가 사용을 막은 모델과 도구</a></li><li><a href="#실행이-중간에-멈춤" class="table-of-contents__link toc-highlight">실행이 중간에 멈춤</a><ul><li><a href="#작업-한계에-도달했습니다" class="table-of-contents__link toc-highlight">작업 한계에 도달했습니다</a></li><li><a href="#실행-시간이-거의-끝나-일부만-정리된-답변" class="table-of-contents__link toc-highlight">실행 시간이 거의 끝나 일부만 정리된 답변</a></li><li><a href="#되물은-질문에-답하지-않았더니-실행이-끝남" class="table-of-contents__link toc-highlight">되물은 질문에 답하지 않았더니 실행이 끝남</a></li><li><a href="#개인정보-보호-정책으로-실행을-멈췄습니다" class="table-of-contents__link toc-highlight">개인정보 보호 정책으로 실행을 멈췄습니다</a></li><li><a href="#정책-차단-문구가-답변으로-표시됨" class="table-of-contents__link toc-highlight">정책 차단 문구가 답변으로 표시됨</a></li><li><a href="#그-밖의-실행-오류" class="table-of-contents__link toc-highlight">그 밖의 실행 오류</a></li></ul></li><li><a href="#캔버스와-다운로드" class="table-of-contents__link toc-highlight">캔버스와 다운로드</a></li><li><a href="#스킬-업로드" class="table-of-contents__link toc-highlight">스킬 업로드</a><ul><li><a href="#새-화면에서-스킬을-올릴-때" class="table-of-contents__link toc-highlight">새 화면에서 스킬을 올릴 때</a></li></ul></li><li><a href="#에이전트-가져오기" class="table-of-contents__link toc-highlight">에이전트 가져오기</a></li><li><a href="#문의할-때-필요한-정보-찾기" class="table-of-contents__link toc-highlight">문의할 때 필요한 정보 찾기</a><ul><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#새-화면에서-오류-신고-보내기" class="table-of-contents__link toc-highlight">새 화면에서 오류 신고 보내기</a><ul><li><a href="#따라-해-보기-1" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#함께-보기" class="table-of-contents__link toc-highlight">함께 보기</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
