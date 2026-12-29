@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 실습 6: 에이전트·지식과 연결하는 흐름 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 실습 6: 에이전트·지식과 연결하는 흐름 | Deep Platform"><meta data-rh="true" name="description" content="Deep Docurator에서 만든 흐름은 Deep Connector(지식)의 문서 처리 방식이 되고, 그 지식은 Deep Agent Builder(에이전트)가 검색 도구로 씁니다. 이 실습은 사내 규정용 흐름을 만들어 Deep Connector에 공개하고, 새 출장비 규정을 그 흐름으로 지식에 올린 뒤, &quot;사내 규정 Q\&amp;A 비서&quot; 에이전트가 새 규정을 근거로 답하는지 확인합니다. 세 제품을 잇는 전체 흐름을 한 번에 익히는 실습입니다."><meta data-rh="true" property="og:description" content="Deep Docurator에서 만든 흐름은 Deep Connector(지식)의 문서 처리 방식이 되고, 그 지식은 Deep Agent Builder(에이전트)가 검색 도구로 씁니다. 이 실습은 사내 규정용 흐름을 만들어 Deep Connector에 공개하고, 새 출장비 규정을 그 흐름으로 지식에 올린 뒤, &quot;사내 규정 Q\&amp;A 비서&quot; 에이전트가 새 규정을 근거로 답하는지 확인합니다. 세 제품을 잇는 전체 흐름을 한 번에 익히는 실습입니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"실습 6: 에이전트·지식과 연결","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/practice-connect-builder"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.0b02d9d0.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.2f2dade5.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -170,6 +170,9 @@
 <p>Deep Agent Builder에서 &quot;사내 규정 Q&amp;A 비서&quot;를 엽니다.</p>
 </li>
 <li class="">
+<p>새 대화를 시작합니다. 사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 <strong>새 스레드</strong>를, 이전 화면에서는 <strong>이 에이전트와 새 대화</strong>를 누릅니다. 앞서 하던 대화에서 물으면 옛 답변이 섞일 수 있습니다.</p>
+</li>
+<li class="">
 <p>아래처럼 질문합니다.</p>
 <blockquote>
 <p>프롬프트: 2026년 12월부터 시행되는 출장비 규정에서 출장 정산 기한과 사전 승인 기준을 알려 주세요. 근거 문서 이름도 함께 적어 주세요.</p>
@@ -207,6 +210,13 @@
 
 
 <table><thead><tr><th>번호</th><th>항목</th><th>화면에 보이는 내용</th><th>확인할 것</th></tr></thead><tbody><tr><td>1</td><td>검색 도구 호출</td><td>deep_connector_kb__search_documents, 25.2s</td><td>에이전트가 Deep Connector에서 문서를 찾았는지</td></tr><tr><td>2</td><td>답변</td><td>정산 기한: 복귀 후 10일 이내, 사전 승인: 출장 2일 전까지 시스템 승인</td><td>원본 규정의 값과 같은지</td></tr><tr><td>3</td><td>근거 문서명</td><td>(가상) 브레인크루 국내 출장비 규정 2026년판 (파일명: 출장비규정-2026.pdf)</td><td>방금 올린 문서가 근거인지</td></tr></tbody></table>
+<p>위 그림은 이전 화면에서 찍은 것입니다. 새 화면에서는 실행 기록을 보는 방법이 다릅니다.</p>
+<ol>
+<li class="">답변에 보이는 작업 줄을 누릅니다. 작업이 여러 개면 &quot;작업 3개 완료&quot;처럼 한 줄로 묶여 있으므로 먼저 그 줄을 펼칩니다. &quot;할 일 3개 모두 완료&quot;처럼 보이면 그 줄을 펼친 뒤, 검색한 단계를 한 번 더 펼칩니다.</li>
+<li class="">펼친 목록에서 검색한 작업을 누릅니다. 도구의 영문 이름이 그대로 보이지 않을 수 있습니다.</li>
+<li class=""><strong>요청 내용</strong>에서 에이전트가 무엇으로 검색했는지, <strong>결과</strong>에서 찾은 청크에 출장비규정-2026.pdf가 있는지 봅니다. &quot;내용이 길어 일부만 보여요&quot;가 보이면 결과의 앞부분만 나온 것입니다.</li>
+</ol>
+<p>작업 줄을 눌러도 펼쳐지지 않으면 답변에 적힌 근거 문서 이름으로 확인합니다.</p>
 <p>에이전트가 옛 규정을 근거로 들면 질문에 &quot;2026년판&quot;, &quot;12월 시행&quot;처럼 새 규정을 가리키는 말을 넣거나, 옛 규정 문서에 시행일 메타데이터를 붙여 구분합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="흔한-실수와-해결">흔한 실수와 해결<a href="#흔한-실수와-해결" class="hash-link" aria-label="흔한 실수와 해결에 대한 직접 링크" title="흔한 실수와 해결에 대한 직접 링크" translate="no">​</a></h2>
 
@@ -239,7 +249,7 @@
 
 
 
-<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>업로드 화면의 파이프라인 목록에 흐름이 없습니다.</td><td>버전으로 저장하지 않았거나 <strong>커넥터 노출</strong>을 켜지 않았습니다.</td><td>설정 화면의 <strong>커넥터 노출</strong> 스위치가 눌리지 않으면 1단계 4번부터, 눌리면 5번만 다시 한 뒤 업로드 화면을 새로 엽니다.</td></tr><tr><td>기본 파이프라인으로 올라갔습니다.</td><td>업로드 화면에서 파이프라인을 바꾸지 않았습니다.</td><td>문서의 <strong>다시 적재</strong>에서 파이프라인을 바꿔 다시 처리합니다.</td></tr><tr><td>에이전트가 문서를 찾지 못한다고 답합니다.</td><td>에이전트의 검색 도구가 이 컬렉션을 읽을 권한이 없거나 처리가 끝나지 않았습니다.</td><td>문서 목록의 청크 수가 채워졌는지, MCP 토큰의 컬렉션 범위에 사내 규정이 있는지 확인합니다.</td></tr><tr><td>답이 원본과 다릅니다.</td><td>청크가 조건 문장 중간에서 잘렸습니다.</td><td>흐름의 <strong>최대 청크 길이 (글자)</strong> 값을 키우거나 전략을 바꾸고, <strong>저장</strong>으로 새 버전을 만든 뒤 문서를 다시 적재합니다.</td></tr></tbody></table>
+<table><thead><tr><th>증상</th><th>원인</th><th>해결</th></tr></thead><tbody><tr><td>업로드 화면의 파이프라인 목록에 흐름이 없습니다.</td><td>버전으로 저장하지 않았거나 <strong>커넥터 노출</strong>을 켜지 않았습니다.</td><td>설정 화면의 <strong>커넥터 노출</strong> 스위치가 눌리지 않으면 1단계 4번부터, 눌리면 5번만 다시 한 뒤 업로드 화면을 새로 엽니다.</td></tr><tr><td>기본 파이프라인으로 올라갔습니다.</td><td>업로드 화면에서 파이프라인을 바꾸지 않았습니다.</td><td>문서의 <strong>다시 적재</strong>에서 파이프라인을 바꿔 다시 처리합니다. 끝날 때까지 그 문서는 검색에 나오지 않고, 사람이 직접 고친 청크는 새 결과로 바뀝니다.</td></tr><tr><td>에이전트가 문서를 찾지 못한다고 답합니다.</td><td>에이전트의 검색 도구가 이 컬렉션을 읽을 권한이 없거나 처리가 끝나지 않았습니다.</td><td>문서 목록의 청크 수가 채워졌는지, MCP 토큰의 컬렉션 범위에 사내 규정이 있는지 확인합니다.</td></tr><tr><td>답이 원본과 다릅니다.</td><td>청크가 조건 문장 중간에서 잘렸습니다.</td><td>흐름의 <strong>최대 청크 길이 (글자)</strong> 값을 키우거나 전략을 바꾸고, <strong>저장</strong>으로 새 버전을 만든 뒤 문서를 다시 적재합니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-과제">응용 과제<a href="#응용-과제" class="hash-link" aria-label="응용 과제에 대한 직접 링크" title="응용 과제에 대한 직접 링크" translate="no">​</a></h2>
 <ol>
 <li class="">메타데이터의 규정항목 필드 이름을 rule_item으로 바꾸고 허용 값(일비, 숙박비, 사전 승인, 정산 기한, 교통)을 넣으세요. <strong>저장</strong>으로 새 버전을 만들고 문서를 다시 적재한 뒤, Deep Connector 검색 화면의 <strong>메타데이터 필터</strong>에서 rule_item으로 결과가 좁혀지는지 봅니다. 필터로 쓸 필드 이름에는 영문, 숫자, 밑줄만 쓸 수 있습니다. 규정항목처럼 한글 이름을 필터로 고르면 검색이 실패합니다.</li>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 결과 확인과 내보내기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 결과 확인과 내보내기 | Deep Platform"><meta data-rh="true" name="description" content="플로우를 실행하면 노드마다 결과가 남습니다. 이 페이지는 파싱 결과, 청크 결과, 메타데이터 결과를 읽는 곳과 원본과 대조하는 방법, 그리고 검토를 마친 플로우를 Deep Connector로 보내 실제 지식으로 쓰는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="플로우를 실행하면 노드마다 결과가 남습니다. 이 페이지는 파싱 결과, 청크 결과, 메타데이터 결과를 읽는 곳과 원본과 대조하는 방법, 그리고 검토를 마친 플로우를 Deep Connector로 보내 실제 지식으로 쓰는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"결과 확인과 내보내기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.0b02d9d0.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.2f2dade5.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -156,8 +156,8 @@
 <li class="">톱니바퀴 <strong>파이프라인 설정</strong>을 누릅니다.</li>
 <li class=""><strong>일반</strong> 탭에서 <strong>이름</strong>과 <strong>설명</strong>을 확인합니다. Deep Connector의 파이프라인 목록에는 이 이름이 보이므로 문서 종류와 기준을 이름에 담습니다. 고쳤으면 <strong>저장</strong>을 누릅니다.</li>
 <li class="">화면 위쪽 <strong>커넥터 노출</strong> 스위치를 켭니다. 누르는 즉시 적용됩니다.</li>
-<li class="">Deep Connector에서 컬렉션을 열고 <strong>문서 업로드</strong>를 누른 뒤, <strong>파이프라인</strong> 목록에 이 플로우 이름이 있는지 확인합니다.</li>
-<li class="">문서를 올린 뒤 문서 탭의 청크 수가 Deep Docurator 청킹 노드의 청크 수와 같은지 비교합니다.</li>
+<li class="">Deep Connector에서 컬렉션을 열고 <strong>문서 업로드</strong>를 누른 뒤, <strong>파이프라인</strong> 목록에서 이 플로우 이름을 고릅니다. 고르지 않으면 처음에 골라져 있던 다른 파이프라인으로 처리될 수 있습니다.</li>
+<li class="">파일을 추가해 올립니다. 처리가 끝나면 문서 탭의 청크 수가 Deep Docurator 청킹 노드의 청크 수와 같은지 비교합니다.</li>
 </ol>
 <p>커넥터 노출 스위치는 두 곳에 있고 적용되는 때가 다릅니다.</p>
 
@@ -180,7 +180,7 @@
 <table><thead><tr><th>위치</th><th>적용되는 때</th></tr></thead><tbody><tr><td>설정 화면 위쪽 <strong>커넥터 노출</strong></td><td>누르는 즉시 적용됩니다. 창이 좁으면 보이지 않습니다.</td></tr><tr><td><strong>일반</strong> 탭의 <strong>DeepConnect에서 이 파이프라인 사용</strong></td><td>켜면 &quot;저장 시 적용&quot;이 보이고, 그 아래 <strong>저장</strong>을 눌러야 적용됩니다.</td></tr></tbody></table>
 <p>스위치가 눌리지 않고 &quot;먼저 저장해야 커넥터에 노출할 수 있습니다.&quot;가 보이면 1번의 버전 저장을 아직 하지 않은 것입니다. 플로우의 소유자나 관리자만 바꿀 수 있으며, 권한이 없으면 소유자나 관리자만 수정할 수 있다는 안내가 표시됩니다. 노출을 끄면 Deep Connector의 파이프라인 목록에서 숨겨집니다. 예전 화면에 나오는 DeepConnect 배포는 이 커넥터 노출을 가리킵니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="공개한-뒤-플로우를-고칠-때">공개한 뒤 플로우를 고칠 때<a href="#공개한-뒤-플로우를-고칠-때" class="hash-link" aria-label="공개한 뒤 플로우를 고칠 때에 대한 직접 링크" title="공개한 뒤 플로우를 고칠 때에 대한 직접 링크" translate="no">​</a></h3>
-<p>Deep Connector는 항상 현재 버전으로 문서를 처리합니다. 노드를 고치면 임시저장은 되지만, <strong>저장</strong>을 눌러 새 버전을 만들기 전까지 Deep Connector 처리는 바뀌지 않습니다. 노출 스위치를 다시 켤 필요는 없습니다. 이미 처리된 문서는 자동으로 바뀌지 않으므로 필요하면 Deep Connector에서 다시 적재합니다. 새 버전의 결과가 나쁘면 <a class="" href="/deep-agent-platform/docs/deep-docurator/core-features/">메뉴 안내</a>의 이전 버전으로 되돌리기를 따릅니다.</p>
+<p>Deep Connector는 항상 현재 버전으로 문서를 처리합니다. 노드를 고치면 임시저장은 되지만, <strong>저장</strong>을 눌러 새 버전을 만들기 전까지 Deep Connector 처리는 바뀌지 않습니다. 노출 스위치를 다시 켤 필요는 없습니다. 이미 처리된 문서는 자동으로 바뀌지 않으므로 필요하면 Deep Connector에서 다시 적재합니다. 다시 적재하는 동안에는 그 문서가 검색에 나오지 않고, Deep Connector에서 사람이 직접 고친 청크는 새 결과로 바뀌어 사라질 수 있습니다. 새 버전의 결과가 나쁘면 <a class="" href="/deep-agent-platform/docs/deep-docurator/core-features/">메뉴 안내</a>의 이전 버전으로 되돌리기를 따릅니다.</p>
 <p>Deep Connector에서 처리 상태를 읽는 방법과 다시 적재하는 방법은 Deep Connector 매뉴얼의 시작하기와 반복 업무 페이지에 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="화면에서-가져갈-수-있는-것과-없는-것">화면에서 가져갈 수 있는 것과 없는 것<a href="#화면에서-가져갈-수-있는-것과-없는-것" class="hash-link" aria-label="화면에서 가져갈 수 있는 것과 없는 것에 대한 직접 링크" title="화면에서 가져갈 수 있는 것과 없는 것에 대한 직접 링크" translate="no">​</a></h2>
 
