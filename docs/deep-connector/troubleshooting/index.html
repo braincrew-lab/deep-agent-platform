@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 문제 해결 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 문제 해결 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 Deep Connector를 쓰다 막혔을 때 화면에 나온 문구를 기준으로 원인을 좁히는 방법을 정리합니다. 해결되지 않으면 맨 아래 &quot;문의할 때 알려 줄 것&quot;을 적어 담당자에게 알려 주세요."><meta data-rh="true" property="og:description" content="이 페이지는 Deep Connector를 쓰다 막혔을 때 화면에 나온 문구를 기준으로 원인을 좁히는 방법을 정리합니다. 해결되지 않으면 맨 아래 &quot;문의할 때 알려 줄 것&quot;을 적어 담당자에게 알려 주세요."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문제 해결","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/troubleshooting"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.4e3dd9f8.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.4a8bb060.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -143,7 +143,53 @@
 <li class="">월간 업로드가 찼다면 다음 달까지 기다리거나 관리자에게 한도 조정을 요청합니다. 관리자는 <strong>사용자</strong>와 <strong>팀스페이스</strong> 두 화면에서 모두 한도를 확인해야 합니다(<a class="" href="/deep-agent-platform/docs/deep-connector/admin-users/">관리자: 사용자와 팀스페이스</a> 참고).</li>
 <li class="">한도가 늘어나면 업로드 화면을 새로 고치고 파일을 다시 고릅니다.</li>
 </ol>
-<p>할당량 기능을 끈 배포에서는 이 안내가 나오지 않고 사이드바의 사용량 막대도 보이지 않습니다. 이때 업로드가 막힌다면 한도가 아니라 위 표의 다른 원인을 봅니다. 업로드 화면이 200 MB를 넘는 파일을 제외하는 것은 그대로입니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="올리는-도중-일부-파일만-빠졌을-때">올리는 도중 일부 파일만 빠졌을 때<a href="#올리는-도중-일부-파일만-빠졌을-때" class="hash-link" aria-label="올리는 도중 일부 파일만 빠졌을 때에 대한 직접 링크" title="올리는 도중 일부 파일만 빠졌을 때에 대한 직접 링크" translate="no">​</a></h3>
+<p>업로드를 시작할 때는 한도가 남아 있었어도, 여러 파일을 올리다 한도에 걸리면 그 파일만 빠집니다. 화면 오른쪽 아래 <strong>문서 업로드 대기열</strong>을 펼쳐 <strong>업로드 실패 (N건)</strong> 아래의 사유를 봅니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>대기열의 사유</th><th>걸린 한도</th><th>할 일</th></tr></thead><tbody><tr><td>&quot;저장공간 부족: 1020 MB / 1 GB 사용 중&quot;</td><td>내 저장공간. 이 파일까지 더하면 한도를 넘습니다.</td><td>쓰지 않는 문서를 지우거나 관리자에게 한도를 늘려 달라고 요청합니다</td></tr><tr><td>&quot;월간 업로드 한도 도달: 30 / 30회&quot;</td><td>내 월간 업로드</td><td>다음 달까지 기다리거나 관리자에게 문의합니다</td></tr><tr><td>&quot;조직 저장공간 부족&quot;으로 시작</td><td>팀스페이스 저장공간. 뒤의 숫자는 팀스페이스가 아니라 내 사용량과 한도라서 여유가 있어 보일 수 있습니다.</td><td>관리자에게 팀스페이스 한도를 문의합니다</td></tr><tr><td>&quot;조직 월간 업로드 한도 도달&quot;로 시작</td><td>팀스페이스 월간 업로드. 뒤의 숫자는 내 업로드 건수와 한도입니다.</td><td>관리자에게 팀스페이스 한도를 문의합니다</td></tr><tr><td>&quot;Workspace storage quota exceeded&quot;</td><td>컬렉션을 소유한 워크스페이스의 저장 용량</td><td>워크스페이스 Owner에게 저장 용량 한도를 늘릴 수 있는지 문의합니다(<a class="" href="/deep-agent-platform/docs/deep-connector/workspaces/">워크스페이스</a> 참고)</td></tr><tr><td>&quot;파일 크기가 1 GB 한도를 초과합니다.&quot;처럼 파일보다 큰 한도가 나옴</td><td>내 계정의 파일 하나 크기 제한. 문구의 숫자는 크기 제한이 아니라 내 저장공간 한도입니다.</td><td>파일을 나누거나, 관리자에게 내 <strong>업로드 크기 제한</strong>을 확인해 달라고 합니다</td></tr></tbody></table>
+<p>대기열의 실패 목록은 화면을 새로 고치거나 브라우저를 닫으면 사라지므로, 빠진 파일 이름을 먼저 적어 둡니다. 한도를 푼 뒤 적어 둔 파일만 다시 올립니다. 이름을 적어 두지 못했으면 처음 고른 파일을 모두 다시 고릅니다. 이미 올라간 파일은 &quot;컬렉션에 이미 있음&quot;으로 제외됩니다. 다 올렸으면 <strong>실패 목록 지우기</strong>로 대기열을 비웁니다. 올라간 건수는 한도와 꼭 맞지 않을 수 있으므로, 건수가 아니라 파일 이름으로 확인합니다.</p>
+<p><strong>이럴 때 쓰세요</strong>: 김그루 사원이 교육 자료 40개를 올렸는데 목록에 일부만 보입니다. 대기열에 &quot;월간 업로드 한도 도달: 30 / 30회&quot;가 남아 있으면 파일 문제가 아니므로 형식을 바꾸지 않습니다. 강혁신 팀장에게 월간 업로드 제한을 올려 달라고 한 뒤 빠진 파일만 다시 올립니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="할당량-기능을-끈-배포">할당량 기능을 끈 배포<a href="#할당량-기능을-끈-배포" class="hash-link" aria-label="할당량 기능을 끈 배포에 대한 직접 링크" title="할당량 기능을 끈 배포에 대한 직접 링크" translate="no">​</a></h3>
+<p>할당량 기능을 끈 배포에서는 위의 한도 안내와 사유가 나오지 않고 사이드바의 사용량 막대도 보이지 않습니다. 이때 업로드가 막힌다면 한도가 아니라 &quot;업로드가 안 될 때&quot; 표의 다른 원인을 봅니다. 업로드 화면이 200 MB를 넘는 파일을 제외하는 것은 그대로입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="처리에-실패했을-때">처리에 실패했을 때<a href="#처리에-실패했을-때" class="hash-link" aria-label="처리에 실패했을 때에 대한 직접 링크" title="처리에 실패했을 때에 대한 직접 링크" translate="no">​</a></h2>
 <p>문서 목록에서 처리 실패한 문서는 이름 옆에 빨간 표시가 붙고 청크 수가 0입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="처리 실패한 문서"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/troubleshooting-failed-4d0fd3dc5ebc5050a94a48406aab8ed9.png" target="_blank" rel="noopener"><img width="2591" height="992" src="/deep-agent-platform/assets/images/troubleshooting-failed-4d0fd3dc5ebc5050a94a48406aab8ed9.png" alt="처리에 실패한 xls 파일에 실패 표시와 재시도 버튼이 보이는 문서 목록" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">처리 실패한 문서</span></span></p>
@@ -496,6 +542,6 @@
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/getting-started/">시작하기</a> — 처리 상태 확인과 첫 검색을 처음부터 다시 해 보기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/documents-and-chunks/">문서와 청크 확인</a> — 처리 결과를 원본과 대조하는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/use-case-hr-benefits/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">사례: 인사·복리후생 안내 봇</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#업로드가-안-될-때" class="table-of-contents__link toc-highlight">업로드가 안 될 때</a><ul><li><a href="#업로드-한도에-걸렸을-때" class="table-of-contents__link toc-highlight">업로드 한도에 걸렸을 때</a></li></ul></li><li><a href="#처리에-실패했을-때" class="table-of-contents__link toc-highlight">처리에 실패했을 때</a></li><li><a href="#올린-문서가-검색되지-않을-때" class="table-of-contents__link toc-highlight">올린 문서가 검색되지 않을 때</a></li><li><a href="#새-버전-업로드나-다시-적재-뒤-결과가-잠깐-사라질-때" class="table-of-contents__link toc-highlight">새 버전 업로드나 다시 적재 뒤 결과가 잠깐 사라질 때</a></li><li><a href="#권한과-접근-문구" class="table-of-contents__link toc-highlight">권한과 접근 문구</a></li><li><a href="#검색과-실험-메뉴의-안내-문구" class="table-of-contents__link toc-highlight">검색과 실험 메뉴의 안내 문구</a></li><li><a href="#접근-제한오류-화면" class="table-of-contents__link toc-highlight">접근 제한·오류 화면</a><ul><li><a href="#회사-통합-로그인을-쓰는-배포의-오류-화면" class="table-of-contents__link toc-highlight">회사 통합 로그인을 쓰는 배포의 오류 화면</a></li></ul></li><li><a href="#문의할-때-알려-줄-것" class="table-of-contents__link toc-highlight">문의할 때 알려 줄 것</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/use-case-hr-benefits/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">사례: 인사·복리후생 안내 봇</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#업로드가-안-될-때" class="table-of-contents__link toc-highlight">업로드가 안 될 때</a><ul><li><a href="#업로드-한도에-걸렸을-때" class="table-of-contents__link toc-highlight">업로드 한도에 걸렸을 때</a></li><li><a href="#올리는-도중-일부-파일만-빠졌을-때" class="table-of-contents__link toc-highlight">올리는 도중 일부 파일만 빠졌을 때</a></li><li><a href="#할당량-기능을-끈-배포" class="table-of-contents__link toc-highlight">할당량 기능을 끈 배포</a></li></ul></li><li><a href="#처리에-실패했을-때" class="table-of-contents__link toc-highlight">처리에 실패했을 때</a></li><li><a href="#올린-문서가-검색되지-않을-때" class="table-of-contents__link toc-highlight">올린 문서가 검색되지 않을 때</a></li><li><a href="#새-버전-업로드나-다시-적재-뒤-결과가-잠깐-사라질-때" class="table-of-contents__link toc-highlight">새 버전 업로드나 다시 적재 뒤 결과가 잠깐 사라질 때</a></li><li><a href="#권한과-접근-문구" class="table-of-contents__link toc-highlight">권한과 접근 문구</a></li><li><a href="#검색과-실험-메뉴의-안내-문구" class="table-of-contents__link toc-highlight">검색과 실험 메뉴의 안내 문구</a></li><li><a href="#접근-제한오류-화면" class="table-of-contents__link toc-highlight">접근 제한·오류 화면</a><ul><li><a href="#회사-통합-로그인을-쓰는-배포의-오류-화면" class="table-of-contents__link toc-highlight">회사 통합 로그인을 쓰는 배포의 오류 화면</a></li></ul></li><li><a href="#문의할-때-알려-줄-것" class="table-of-contents__link toc-highlight">문의할 때 알려 줄 것</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

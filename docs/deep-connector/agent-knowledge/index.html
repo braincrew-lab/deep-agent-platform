@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 에이전트에서 지식 쓰기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/agent-knowledge/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 에이전트에서 지식 쓰기 | Deep Platform"><meta data-rh="true" name="description" content="Deep Connector의 컬렉션은 Deep Agent Builder 에이전트가 근거로 쓰는 지식이 됩니다. 에이전트는 질문을 받으면 연결된 컬렉션을 검색하고 문서를 읽은 뒤, 찾은 문장으로 답하고 근거 문서를 밝힙니다. 이 페이지는 김그루 사원이 &quot;사내 규정 Q\&amp;A 비서&quot; 에이전트에 Deep Connector 컬렉션을 연결하고 질문하는 순서를 설명합니다."><meta data-rh="true" property="og:description" content="Deep Connector의 컬렉션은 Deep Agent Builder 에이전트가 근거로 쓰는 지식이 됩니다. 에이전트는 질문을 받으면 연결된 컬렉션을 검색하고 문서를 읽은 뒤, 찾은 문장으로 답하고 근거 문서를 밝힙니다. 이 페이지는 김그루 사원이 &quot;사내 규정 Q\&amp;A 비서&quot; 에이전트에 Deep Connector 컬렉션을 연결하고 질문하는 순서를 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/agent-knowledge/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/agent-knowledge/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/agent-knowledge/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"에이전트에서 지식 쓰기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/agent-knowledge"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.4e3dd9f8.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.4a8bb060.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -201,12 +201,52 @@
 
 
 
-<table><thead><tr><th>증상</th><th>Deep Connector에서 볼 곳</th><th>할 일</th></tr></thead><tbody><tr><td>도구 실행 기록이 없음</td><td>–</td><td>에이전트 설정의 <strong>도구함</strong>에 연결 도구가 있는지, 지침이 검색을 하라고 되어 있는지 봅니다</td></tr><tr><td>검색은 했는데 엉뚱한 문서를 근거로 듦</td><td><strong>실험</strong> &gt; <strong>MCP 도구 테스트</strong>(<a class="" href="/deep-agent-platform/docs/deep-connector/mcp-tools-test/">MCP 도구 테스트</a>)</td><td>같은 질문으로 search_documents를 실행해 결과 순위를 봅니다. 설명이 비슷한 컬렉션이 섞여 있으면 토큰의 접근 컬렉션을 줄입니다</td></tr><tr><td>최신 개정 내용이 반영되지 않음</td><td>문서 상세 버전, 문서 상태</td><td>새 버전 처리가 완료됐는지, 옛 문서가 같은 컬렉션에 남아 있지 않은지 봅니다</td></tr><tr><td>&quot;접근 권한이 없다&quot;는 취지로 답함</td><td><strong>MCP 토큰</strong>의 접근 컬렉션</td><td>토큰에 그 컬렉션이 들어 있는지, 토큰이 만료되지 않았는지 봅니다. 토큰에 묶인 컬렉션이 모두 지워지면 토큰도 자동으로 폐기되므로 새로 만들어야 합니다</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>증상</th><th>Deep Connector에서 볼 곳</th><th>할 일</th></tr></thead><tbody><tr><td>도구 실행 기록이 없음</td><td>–</td><td>에이전트 설정의 <strong>도구함</strong>에 연결 도구가 있는지, 지침이 검색을 하라고 되어 있는지 봅니다</td></tr><tr><td>Builder 새 화면에 &quot;… 도구를 빼고 답해요&quot; 알림이 뜸</td><td>–</td><td>Builder 관리자가 이 도구의 사용을 막은 것입니다. 아래 &quot;관리자가 도구 사용을 막았을 때&quot;를 봅니다</td></tr><tr><td>검색은 했는데 엉뚱한 문서를 근거로 듦</td><td><strong>실험</strong> &gt; <strong>MCP 도구 테스트</strong>(<a class="" href="/deep-agent-platform/docs/deep-connector/mcp-tools-test/">MCP 도구 테스트</a>)</td><td>같은 질문으로 search_documents를 실행해 결과 순위를 봅니다. 설명이 비슷한 컬렉션이 섞여 있으면 토큰의 접근 컬렉션을 줄입니다</td></tr><tr><td>최신 개정 내용이 반영되지 않음</td><td>문서 상세 버전, 문서 상태</td><td>새 버전 처리가 완료됐는지, 옛 문서가 같은 컬렉션에 남아 있지 않은지 봅니다</td></tr><tr><td>&quot;접근 권한이 없다&quot;는 취지로 답함</td><td><strong>MCP 토큰</strong>의 접근 컬렉션</td><td>토큰에 그 컬렉션이 들어 있는지, 토큰이 만료되지 않았는지 봅니다. 토큰에 묶인 컬렉션이 모두 지워지면 토큰도 자동으로 폐기되므로 새로 만들어야 합니다</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="관리자가-도구-사용을-막았을-때">관리자가 도구 사용을 막았을 때<a href="#관리자가-도구-사용을-막았을-때" class="hash-link" aria-label="관리자가 도구 사용을 막았을 때에 대한 직접 링크" title="관리자가 도구 사용을 막았을 때에 대한 직접 링크" translate="no">​</a></h3>
+<p>Builder 관리자는 스페이스에서 도구의 사용을 막을 수 있습니다. 회사가 스페이스나 마켓에 올려 둔 Deep Connector 도구를 추가해 쓰고 있다면 해당될 수 있습니다. 위 3단계처럼 내가 직접 등록한 도구는 막히지 않습니다. 막힌 도구가 있어도 에이전트는 답을 하지만, 막힌 도구로는 검색하지 않은 답입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Builder 새 화면에서 보이는 곳</th><th>보이는 것</th></tr></thead><tbody><tr><td>대화 화면 알림</td><td>&quot;복리후생 자료 검색 도구를 빼고 답해요&quot;처럼 빠진 도구 이름과 &quot;관리자가 이 스페이스에서 사용을 막았어요&quot;</td></tr><tr><td>에이전트 수정 화면의 <strong>도구</strong></td><td>도구 이름 아래 &quot;관리자가 이 스페이스에서 사용을 막았어요&quot;</td></tr><tr><td>에이전트 수정 화면에서 + 버튼으로 연 <strong>도구 추가</strong> 창</td><td>같은 문구가 보이고 추가할 수 없음</td></tr><tr><td><strong>내 도구 설정</strong></td><td><strong>상태</strong>가 <strong>사용 막힘</strong></td></tr></tbody></table>
+<ol>
+<li class="">알림이 뜬 답변은 사내 문서를 확인하지 않은 답으로 보고, 규정이나 수치를 그대로 옮기지 않습니다.</li>
+<li class="">Builder 관리자에게 도구 이름을 알리고 언제 풀리는지 묻습니다. Deep Connector에서 토큰을 새로 만들거나 컬렉션 권한을 바꿔도 풀리지 않습니다.</li>
+<li class="">급하면 Deep Connector의 <strong>실험</strong> &gt; <strong>검색</strong>에서 직접 찾습니다(<a class="" href="/deep-agent-platform/docs/deep-connector/search-and-rag/">검색</a> 참고).</li>
+<li class="">관리자가 풀면 도구를 다시 붙이지 않아도 다음 질문부터 검색합니다.</li>
+</ol>
+<p><strong>이럴 때 쓰세요</strong>: 회사가 마켓에 올린 Deep Connector 도구를 추가해 만든 &quot;복리후생 안내 비서&quot;를 두고 정신입 님이 &quot;갑자기 근거 문서 없이 답해요&quot;라고 알려 오면, 김그루 사원은 대화 화면에 도구를 빼고 답한다는 알림이 떴는지 먼저 묻습니다. 떴다면 토큰이나 컬렉션을 고치지 않고 Builder 관리자에게 문의합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="다음-문서">다음 문서<a href="#다음-문서" class="hash-link" aria-label="다음 문서에 대한 직접 링크" title="다음 문서에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/use-cases/">활용사례</a> — 다섯 가지 업무 사례에서 에이전트 연결까지 해 보기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/external-integration/">MCP 토큰과 외부 연동</a> — 토큰 만들기와 관리</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/mcp-tools-test/">MCP 도구 테스트</a> — 에이전트가 쓰는 도구를 직접 실행하기</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/external-integration/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">MCP 토큰과 외부 연동</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/admin/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">관리자: 대시보드와 적재 현황</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#연결-흐름" class="table-of-contents__link toc-highlight">연결 흐름</a></li><li><a href="#에이전트-설정-확인" class="table-of-contents__link toc-highlight">에이전트 설정 확인</a></li><li><a href="#질문하고-근거-확인하기" class="table-of-contents__link toc-highlight">질문하고 근거 확인하기</a></li><li><a href="#근거를-못-찾을-때" class="table-of-contents__link toc-highlight">근거를 못 찾을 때</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/external-integration/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">MCP 토큰과 외부 연동</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/admin/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">관리자: 대시보드와 적재 현황</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#연결-흐름" class="table-of-contents__link toc-highlight">연결 흐름</a></li><li><a href="#에이전트-설정-확인" class="table-of-contents__link toc-highlight">에이전트 설정 확인</a></li><li><a href="#질문하고-근거-확인하기" class="table-of-contents__link toc-highlight">질문하고 근거 확인하기</a></li><li><a href="#근거를-못-찾을-때" class="table-of-contents__link toc-highlight">근거를 못 찾을 때</a><ul><li><a href="#관리자가-도구-사용을-막았을-때" class="table-of-contents__link toc-highlight">관리자가 도구 사용을 막았을 때</a></li></ul></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
