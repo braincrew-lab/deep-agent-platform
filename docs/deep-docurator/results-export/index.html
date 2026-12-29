@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 결과 확인과 내보내기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 결과 확인과 내보내기 | Deep Platform"><meta data-rh="true" name="description" content="플로우를 실행하면 노드마다 결과가 남습니다. 이 페이지는 파싱 결과, 청크 결과, 메타데이터 결과를 읽는 곳과 원본과 대조하는 방법, 그리고 검토를 마친 플로우를 Deep Connector로 보내 실제 지식으로 쓰는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="플로우를 실행하면 노드마다 결과가 남습니다. 이 페이지는 파싱 결과, 청크 결과, 메타데이터 결과를 읽는 곳과 원본과 대조하는 방법, 그리고 검토를 마친 플로우를 Deep Connector로 보내 실제 지식으로 쓰는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"결과 확인과 내보내기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/results-export"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.7e527045.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.039a8de4.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -109,6 +109,34 @@
 </ol>
 <p>파싱 결과에 없는 내용은 청킹이나 메타데이터에서 되살아나지 않습니다. 결과가 이상하면 앞 단계부터 거꾸로 확인하세요.</p>
 <p>원본 위치 강조는 PDF에서만 동작합니다. PDF가 아닌 파일은 &quot;원본 PDF 를 표시할 수 없습니다.&quot;가 보이므로, 원본 파일을 따로 열어 블록·청크 본문과 대조합니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="청크-결과-미리보기로-원본과-대조하기">청크 결과 미리보기로 원본과 대조하기<a href="#청크-결과-미리보기로-원본과-대조하기" class="hash-link" aria-label="청크 결과 미리보기로 원본과 대조하기에 대한 직접 링크" title="청크 결과 미리보기로 원본과 대조하기에 대한 직접 링크" translate="no">​</a></h3>
+<p>청크가 원본의 어디에서 왔는지 볼 때 씁니다. 입력 노드에 PDF를 넣고 실행한 뒤 다음 순서로 봅니다.</p>
+<ol>
+<li class="">청킹 노드가 여러 개면 볼 청킹 노드를 먼저 누릅니다. 누르지 않으면 결과가 있는 청킹 노드 가운데 하나가 열립니다.</li>
+<li class="">캔버스 왼쪽 아래의 돋보기 버튼을 누릅니다. 위쪽에 노드 식별값과 청크 수가 보입니다.</li>
+<li class="">오른쪽 목록의 청크에 마우스를 올려 왼쪽 원본에 표시되는 영역을 봅니다. 청크를 누르면 그 쪽으로 이동합니다.</li>
+<li class="">목록을 아래로 내리면 맨 위에 보이는 청크의 쪽으로 원본도 따라 움직입니다. 원본의 쪽을 넘겨도 목록은 움직이지 않습니다.</li>
+<li class="">본문이나 표가 접혀 있으면 <strong>펼치기</strong>를 누릅니다. 폭이 좁으면 가운데 경계를 좌우로 끕니다. Esc 키나 X로 닫습니다.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>보이는 것</th><th>뜻과 할 일</th></tr></thead><tbody><tr><td>청크 번호 옆에 &quot;원본 위치 미확인&quot;</td><td>이 청크가 원본의 어디에서 왔는지 위치 정보가 없습니다. 원본에 영역이 표시되지 않으므로 본문의 문장으로 원본에서 직접 찾습니다. 청크 내용이 틀렸다는 뜻은 아닙니다.</td></tr><tr><td>한 청크에 표시 영역이 여러 개</td><td>여러 문단이나 표를 묶은 청크입니다. 떨어진 영역이 함께 읽혀야 할 내용인지 봅니다.</td></tr></tbody></table>
+<p>이 창에는 청킹 노드의 결과만 보입니다. 뒤의 PII, 필터, 텍스트 치환 노드가 바꾼 내용은 반영되지 않으므로, 가려진 결과는 그 노드의 <strong>옵션 &amp; 미리보기</strong> 탭에서 확인합니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="원본-문서-보기-도구-모음">원본 문서 보기 도구 모음<a href="#원본-문서-보기-도구-모음" class="hash-link" aria-label="원본 문서 보기 도구 모음에 대한 직접 링크" title="원본 문서 보기 도구 모음에 대한 직접 링크" translate="no">​</a></h3>
 <p>파싱 노드의 <strong>원본 문서</strong>와 청크 결과 미리보기 왼쪽에는 PDF 도구 모음이 있습니다.</p>
 
@@ -243,6 +271,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/agent-chat/">에이전트로 플로우 만들기</a> — 결과를 보고 설정 변경을 에이전트에게 맡기기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/workflows/">반복 업무</a> — 같은 기준으로 여러 문서를 처리하고 비교하기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a> — 결과가 비어 있거나 원본 보기가 열리지 않을 때</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/chunk-strategies/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">청킹 전략과 옵션</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/agent-chat/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">에이전트로 플로우 만들기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#결과를-여는-곳" class="table-of-contents__link toc-highlight">결과를 여는 곳</a><ul><li><a href="#다시-열었을-때-보이는-결과" class="table-of-contents__link toc-highlight">다시 열었을 때 보이는 결과</a></li></ul></li><li><a href="#읽는-순서" class="table-of-contents__link toc-highlight">읽는 순서</a><ul><li><a href="#원본-문서-보기-도구-모음" class="table-of-contents__link toc-highlight">원본 문서 보기 도구 모음</a></li></ul></li><li><a href="#deep-connector로-보내기" class="table-of-contents__link toc-highlight">Deep Connector로 보내기</a><ul><li><a href="#공개한-뒤-플로우를-고칠-때" class="table-of-contents__link toc-highlight">공개한 뒤 플로우를 고칠 때</a></li></ul></li><li><a href="#화면에서-가져갈-수-있는-것과-없는-것" class="table-of-contents__link toc-highlight">화면에서 가져갈 수 있는 것과 없는 것</a></li><li><a href="#이럴-때-쓰세요" class="table-of-contents__link toc-highlight">이럴 때 쓰세요</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/chunk-strategies/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">청킹 전략과 옵션</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/agent-chat/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">에이전트로 플로우 만들기</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#결과를-여는-곳" class="table-of-contents__link toc-highlight">결과를 여는 곳</a><ul><li><a href="#다시-열었을-때-보이는-결과" class="table-of-contents__link toc-highlight">다시 열었을 때 보이는 결과</a></li></ul></li><li><a href="#읽는-순서" class="table-of-contents__link toc-highlight">읽는 순서</a><ul><li><a href="#청크-결과-미리보기로-원본과-대조하기" class="table-of-contents__link toc-highlight">청크 결과 미리보기로 원본과 대조하기</a></li><li><a href="#원본-문서-보기-도구-모음" class="table-of-contents__link toc-highlight">원본 문서 보기 도구 모음</a></li></ul></li><li><a href="#deep-connector로-보내기" class="table-of-contents__link toc-highlight">Deep Connector로 보내기</a><ul><li><a href="#공개한-뒤-플로우를-고칠-때" class="table-of-contents__link toc-highlight">공개한 뒤 플로우를 고칠 때</a></li></ul></li><li><a href="#화면에서-가져갈-수-있는-것과-없는-것" class="table-of-contents__link toc-highlight">화면에서 가져갈 수 있는 것과 없는 것</a></li><li><a href="#이럴-때-쓰세요" class="table-of-contents__link toc-highlight">이럴 때 쓰세요</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

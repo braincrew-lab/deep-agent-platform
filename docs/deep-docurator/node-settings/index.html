@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 노드별 설정 항목 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 노드별 설정 항목 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 노드 추가 패널의 노드 14가지를 하나씩 열어, 작업 사이드바의 설정 탭에 보이는 항목을 빠짐없이 표로 정리한 참조 페이지입니다. 노드가 하는 일과 조합은 노드 안내, 청킹 전략별 차이는 청킹 전략과 옵션에 있습니다. 화면을 직접 따라 하며 익히려면 흐름 만들기 실습부터 보세요."><meta data-rh="true" property="og:description" content="이 페이지는 노드 추가 패널의 노드 14가지를 하나씩 열어, 작업 사이드바의 설정 탭에 보이는 항목을 빠짐없이 표로 정리한 참조 페이지입니다. 노드가 하는 일과 조합은 노드 안내, 청킹 전략별 차이는 청킹 전략과 옵션에 있습니다. 화면을 직접 따라 하며 익히려면 흐름 만들기 실습부터 보세요."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"노드별 설정 항목","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/node-settings"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.7e527045.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.039a8de4.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -15,7 +15,7 @@
 <p>이 페이지는 노드 추가 패널의 노드 14가지를 하나씩 열어, 작업 사이드바의 <strong>설정</strong> 탭에 보이는 항목을 빠짐없이 표로 정리한 참조 페이지입니다. 노드가 하는 일과 조합은 <a class="" href="/deep-agent-platform/docs/deep-docurator/node-guide/">노드 안내</a>, 청킹 전략별 차이는 <a class="" href="/deep-agent-platform/docs/deep-docurator/chunk-strategies/">청킹 전략과 옵션</a>에 있습니다. 화면을 직접 따라 하며 익히려면 <a class="" href="/deep-agent-platform/docs/deep-docurator/practice/">흐름 만들기 실습</a>부터 보세요.</p>
 <p><strong>이 페이지에서 할 수 있는 일</strong></p>
 <ul>
-<li class="">작업 사이드바의 네 탭과 모든 노드에 공통인 입력 데이터 영역을 읽습니다.</li>
+<li class="">작업 사이드바의 네 탭을 구별하고, 입력 데이터에서 읽을 값을 고릅니다.</li>
 <li class="">노드마다 설정 항목의 이름, 처음 값, 고를 수 있는 값을 확인합니다.</li>
 <li class="">값을 바꿀 때 실행이 실패하거나 결과가 달라지는 조건을 미리 압니다.</li>
 </ul>
@@ -84,7 +84,45 @@
 
 <table><thead><tr><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td><strong>설정</strong> 탭</td><td>입력 데이터 연결과 처리 옵션을 바꿉니다.</td><td>노드의 동작을 바꿀 때</td></tr><tr><td><strong>입력 데이터</strong></td><td>앞 노드의 어떤 값을 이 노드가 읽을지 정합니다. 값마다 형식(예: str · 항목)과 연결된 앞 노드가 보입니다.</td><td>앞 노드가 여러 개라 읽을 값을 골라야 할 때</td></tr><tr><td><strong>처리 옵션</strong></td><td>노드의 주요 옵션입니다. 노드마다 항목이 다릅니다.</td><td>전략이나 방식을 고를 때</td></tr><tr><td><strong>고급 설정</strong></td><td>눌러서 펼치면 세부 옵션이 보입니다.</td><td>크기, 필드, 정규식 같은 세부 값을 바꿀 때</td></tr><tr><td><strong>옵션 &amp; 미리보기</strong> 탭</td><td>입력 노드는 파일 영역, 그 밖의 노드는 실행 결과를 보여 줍니다. 커스텀 노드는 코드를 만드는 곳입니다.</td><td>결과를 읽을 때</td></tr><tr><td><strong>출력 스레드</strong> 탭</td><td>이 노드가 다음 노드로 넘긴 값을 이름별로 보여 줍니다. 실행 전에는 &quot;아직 표시할 출력 스레드 결과가 없습니다.&quot;가 보입니다.</td><td>다음 노드에 무엇이 넘어갔는지 볼 때</td></tr><tr><td><strong>YAML</strong> 탭</td><td>노드 설정과 상태를 YAML과 JSON으로 보여 줍니다. 보기 전용입니다.</td><td>설정을 그대로 전달해 문의할 때</td></tr><tr><td><strong>값 보기</strong></td><td>입력 데이터의 값 옆에서 앞 노드 실행 결과의 첫 항목을 미리 봅니다.</td><td>연결된 값이 맞는지 볼 때</td></tr><tr><td><strong>변경 취소</strong>, <strong>입력 설정 적용</strong></td><td>입력 데이터에서 바꾼 연결을 버리거나 적용합니다. 모든 값을 연결하지 않음으로 바꾼 앞 노드의 연결선은 지워집니다.</td><td>입력 연결을 바꾼 뒤 확정할 때</td></tr><tr><td><strong>노드 삭제</strong></td><td>선택한 노드를 지웁니다.</td><td>잘못 놓은 노드를 없앨 때</td></tr></tbody></table>
 <p>플로우의 소유자나 관리자가 아니거나 보관한 플로우를 열었다면 입력 노드를 뺀 노드의 설정이 잠기고 <strong>노드 삭제</strong>가 보이지 않습니다. 이때는 <strong>고급 설정</strong>과 <strong>값 보기</strong>도 눌리지 않으므로, 저장된 설정값은 <strong>YAML</strong> 탭에서 읽습니다. 결과를 보는 <strong>옵션 &amp; 미리보기</strong>와 <strong>출력 스레드</strong> 탭은 그대로 쓸 수 있지만, 커스텀 노드는 <strong>옵션 &amp; 미리보기</strong> 탭의 편집과 실행도 잠깁니다. 입력 노드에는 시험할 파일을 넣을 수 있습니다. 다른 사람의 플로우에서 설정을 바꾸려면 <a class="" href="/deep-agent-platform/docs/deep-docurator/core-features/">메뉴 안내</a>의 <strong>복제</strong>로 내 플로우를 만듭니다.</p>
-<p>입력 데이터에서 별표(*)가 붙은 값은 필수입니다. 필수 값이 비어 있으면 &quot;필수 입력 또는 필드의 타입·범위를 확인해 주세요.&quot;가 표시되고 실행할 수 없습니다. 처음 연결한 노드에는 &quot;기존 전체 입력 연결입니다.&quot;라는 안내가 보이는데, 앞 노드의 값을 모두 넘겨받는다는 뜻이며 대부분 그대로 두면 됩니다. 노드를 되돌아 잇는 연결은 &quot;순환 연결은 만들 수 없습니다.&quot;로 막힙니다.</p>
+<p>노드를 되돌아 잇는 연결은 &quot;순환 연결은 만들 수 없습니다.&quot;로 막힙니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="입력-데이터에서-읽을-값-고르기">입력 데이터에서 읽을 값 고르기<a href="#입력-데이터에서-읽을-값-고르기" class="hash-link" aria-label="입력 데이터에서 읽을 값 고르기에 대한 직접 링크" title="입력 데이터에서 읽을 값 고르기에 대한 직접 링크" translate="no">​</a></h3>
+<p>입력 데이터는 입력 노드와 라우터를 뺀 노드의 <strong>설정</strong> 탭에 있습니다. 처음 연결한 노드에는 &quot;기존 전체 입력 연결입니다.&quot;라는 안내가 보입니다. 앞 노드의 값을 모두 넘겨받는다는 뜻이며, 앞 노드가 하나면 대부분 그대로 두면 됩니다. 앞 노드가 여러 개라 어느 쪽 값을 읽을지 정해야 할 때 다음 순서로 바꿉니다.</p>
+<ol>
+<li class="">노드를 누르고 <strong>설정</strong> 탭의 <strong>입력 데이터</strong>를 봅니다. 별표(*)가 붙은 값은 필수입니다.</li>
+<li class="">바꿀 값의 칸을 누릅니다. 바로 앞에 이은 노드의 값이 노드별로 묶여 보입니다. 많으면 &quot;노드 또는 필드 검색…&quot; 칸에 이름을 적어 찾습니다.</li>
+<li class="">값을 고릅니다. 연결을 지우려면 <strong>연결하지 않음</strong>을 고릅니다. 필수 값은 지우면 적용할 수 없습니다. 필수가 아닌 값은 연결을 지워도, 본문을 넘기는 앞 노드에 그 값이 있으면 함께 쓰일 수 있습니다.</li>
+<li class="">필수가 아니고 연결되지 않은 값은 아래 <strong>추가 입력</strong>에 접혀 있습니다. 옆의 숫자가 접힌 값의 수입니다. 필요하면 펼쳐서 고릅니다.</li>
+<li class=""><strong>입력 설정 적용</strong>을 누릅니다. &quot;입력 설정이 적용되었습니다.&quot;가 보이면 됩니다.</li>
+</ol>
+<p>목록에서 흐리게 보이는 값은 고를 수 없습니다. 이름 아래에 이유가 보입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>보이는 이유</th><th>뜻</th></tr></thead><tbody><tr><td>&quot;필요한 타입:&quot; 뒤에 형식</td><td>값의 형식이 다릅니다. 예를 들어 글자를 받는 칸에는 숫자 값을 넣을 수 없습니다.</td></tr><tr><td>&quot;필요한 단위:&quot; 뒤에 항목 또는 문서</td><td>항목은 블록이나 청크마다 하나씩 있는 값이고, 문서는 문서 전체에 하나인 값입니다. 둘은 서로 바꿔 넣을 수 없습니다.</td></tr><tr><td>&quot;지정된 후보 노드의 출력만 선택할 수 있습니다.&quot;</td><td>전략 선택 노드에서 칸마다 정해진 평가 노드가 아닌 다른 노드의 값입니다.</td></tr><tr><td>&quot;타입 또는 범위 불일치&quot;</td><td>전략 선택 노드에서 평가 노드는 맞지만 그 칸에 정해진 값이 아닌 다른 값입니다.</td></tr></tbody></table>
+<p>적용하기 전에는 바꾼 내용이 실행과 저장에 쓰이지 않습니다. 적용하지 않고 다른 노드를 누르면 &quot;적용하지 않은 입력 연결 변경이 있습니다. 변경을 버리고 이동할까요?&quot;가 보입니다. 남기려면 <strong>취소</strong>를 누르고 돌아가 적용하고, 버리려면 <strong>변경 버리고 이동</strong>을 누릅니다. 고치는 동안 연결선이 바뀌면 &quot;편집 중 연결 또는 필드 선언이 변경되었습니다.&quot;로 시작하는 안내가 보이고 적용할 수 없습니다. <strong>변경 취소</strong>를 누르고 다시 고릅니다.</p>
+<p>필수 값이 비어 있으면 &quot;필수 입력 또는 필드의 타입·범위를 확인해 주세요.&quot;가 보이고 <strong>입력 설정 적용</strong>이 눌리지 않습니다. 다만 목차 노드 바로 뒤에 이은 청킹이나 시맨틱 태그 노드에서는 &quot;기존 전체 입력 연결입니다.&quot;와 이 문구가 함께 보여도 고칠 필요가 없습니다. 이 칸에는 목차 노드가 새로 만든 목차만 후보로 나오지만, 실행할 때에는 파싱한 본문도 함께 넘어갑니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="입력">입력<a href="#입력" class="hash-link" aria-label="입력에 대한 직접 링크" title="입력에 대한 직접 링크" translate="no">​</a></h2>
 
 
@@ -810,6 +848,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/practice/">흐름 만들기 실습</a> — 노드를 직접 놓고 연결하는 실습 13가지</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/node-guide/">노드 안내</a> — 노드 조합과 노드 추가 패널</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a> — 실행 실패 문구와 조치</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/node-guide/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">노드 안내</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/chunk-strategies/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">청킹 전략과 옵션</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#작업-사이드바-공통-구성" class="table-of-contents__link toc-highlight">작업 사이드바 공통 구성</a></li><li><a href="#입력" class="table-of-contents__link toc-highlight">입력</a></li><li><a href="#파싱" class="table-of-contents__link toc-highlight">파싱</a></li><li><a href="#목차" class="table-of-contents__link toc-highlight">목차</a></li><li><a href="#시맨틱-태그" class="table-of-contents__link toc-highlight">시맨틱 태그</a></li><li><a href="#청킹" class="table-of-contents__link toc-highlight">청킹</a></li><li><a href="#전략-선택" class="table-of-contents__link toc-highlight">전략 선택</a></li><li><a href="#메타데이터" class="table-of-contents__link toc-highlight">메타데이터</a></li><li><a href="#라우터" class="table-of-contents__link toc-highlight">라우터</a></li><li><a href="#pii" class="table-of-contents__link toc-highlight">PII</a></li><li><a href="#필터" class="table-of-contents__link toc-highlight">필터</a></li><li><a href="#텍스트-치환" class="table-of-contents__link toc-highlight">텍스트 치환</a></li><li><a href="#커스텀" class="table-of-contents__link toc-highlight">커스텀</a></li><li><a href="#평가" class="table-of-contents__link toc-highlight">평가</a></li><li><a href="#메타데이터-평가" class="table-of-contents__link toc-highlight">메타데이터 평가</a></li><li><a href="#이럴-때-쓰세요" class="table-of-contents__link toc-highlight">이럴 때 쓰세요</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-docurator/node-guide/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">노드 안내</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-docurator/chunk-strategies/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">청킹 전략과 옵션</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#작업-사이드바-공통-구성" class="table-of-contents__link toc-highlight">작업 사이드바 공통 구성</a><ul><li><a href="#입력-데이터에서-읽을-값-고르기" class="table-of-contents__link toc-highlight">입력 데이터에서 읽을 값 고르기</a></li></ul></li><li><a href="#입력" class="table-of-contents__link toc-highlight">입력</a></li><li><a href="#파싱" class="table-of-contents__link toc-highlight">파싱</a></li><li><a href="#목차" class="table-of-contents__link toc-highlight">목차</a></li><li><a href="#시맨틱-태그" class="table-of-contents__link toc-highlight">시맨틱 태그</a></li><li><a href="#청킹" class="table-of-contents__link toc-highlight">청킹</a></li><li><a href="#전략-선택" class="table-of-contents__link toc-highlight">전략 선택</a></li><li><a href="#메타데이터" class="table-of-contents__link toc-highlight">메타데이터</a></li><li><a href="#라우터" class="table-of-contents__link toc-highlight">라우터</a></li><li><a href="#pii" class="table-of-contents__link toc-highlight">PII</a></li><li><a href="#필터" class="table-of-contents__link toc-highlight">필터</a></li><li><a href="#텍스트-치환" class="table-of-contents__link toc-highlight">텍스트 치환</a></li><li><a href="#커스텀" class="table-of-contents__link toc-highlight">커스텀</a></li><li><a href="#평가" class="table-of-contents__link toc-highlight">평가</a></li><li><a href="#메타데이터-평가" class="table-of-contents__link toc-highlight">메타데이터 평가</a></li><li><a href="#이럴-때-쓰세요" class="table-of-contents__link toc-highlight">이럴 때 쓰세요</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
