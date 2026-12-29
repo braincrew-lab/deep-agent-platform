@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">서브에이전트 할당하기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/subagent-assignment/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="서브에이전트 할당하기 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 에이전트 편집 화면에서 다른 에이전트를 서브에이전트로 붙이는 방법을 화면 순서대로 안내합니다. 예시로 브레인크루 AI혁신팀 김그루 사원이 &quot;업무 총괄 비서&quot;를 만들고 회의록 요약 도우미, 주간 업무 보고서 도우미, 판매 데이터 분석가를 서브에이전트로 붙입니다. 서브에이전트가 무엇인지 먼저 알고 싶다면 멀티에이전트 개념을 읽고 오세요."><meta data-rh="true" property="og:description" content="이 페이지는 에이전트 편집 화면에서 다른 에이전트를 서브에이전트로 붙이는 방법을 화면 순서대로 안내합니다. 예시로 브레인크루 AI혁신팀 김그루 사원이 &quot;업무 총괄 비서&quot;를 만들고 회의록 요약 도우미, 주간 업무 보고서 도우미, 판매 데이터 분석가를 서브에이전트로 붙입니다. 서브에이전트가 무엇인지 먼저 알고 싶다면 멀티에이전트 개념을 읽고 오세요."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/subagent-assignment/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/subagent-assignment/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/subagent-assignment/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"서브에이전트 할당하기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/subagent-assignment"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.8974d726.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.ceeef23e.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -50,6 +50,58 @@
 
 <table><thead><tr><th>담당 에이전트</th><th>맡는 일</th><th>만드는 방법</th></tr></thead><tbody><tr><td>회의록 요약 도우미</td><td>회의록에서 결정 사항, 담당, 기한을 뽑아 요약합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/case-meeting-minutes/">사례: 회의록 요약과 액션 아이템</a></td></tr><tr><td>주간 업무 보고서 도우미</td><td>업무 메모를 주간 보고서 형식으로 정리합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/">사례: 주간 업무 보고서 작성</a></td></tr><tr><td>판매 데이터 분석가</td><td>판매 엑셀을 집계하고 표와 차트로 정리합니다.</td><td><a class="" href="/deep-agent-platform/docs/deep-agent-builder/case-sales-excel/">사례: 엑셀 판매 데이터 분석</a></td></tr></tbody></table>
 <p>각 에이전트는 붙이기 전에 혼자서도 제대로 동작하는지 확인해 두세요. 혼자서 엉뚱한 답을 내는 에이전트는 서브에이전트로 붙여도 같은 답을 냅니다.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-서브-에이전트-붙이기">새 화면에서 서브 에이전트 붙이기<a href="#새-화면에서-서브-에이전트-붙이기" class="hash-link" aria-label="새 화면에서 서브 에이전트 붙이기에 대한 직접 링크" title="새 화면에서 서브 에이전트 붙이기에 대한 직접 링크" translate="no">​</a></h2>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있으면 새 화면입니다. 새 화면에서는 이름을 <strong>서브 에이전트</strong>로 띄어 쓰고, 담당을 하나씩 추가하는 대신 창에서 한꺼번에 체크한 뒤 저장합니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>하려는 일</th><th>이전 화면</th><th>새 화면</th></tr></thead><tbody><tr><td>창 열기</td><td><strong>서브에이전트</strong> 칸의 톱니바퀴</td><td><strong>서브 에이전트</strong> 줄 오른쪽의 + 버튼</td></tr><tr><td>붙이기</td><td>카드의 <strong>추가</strong>를 누르는 즉시 연결</td><td>담당을 체크하고 <strong>적용</strong>을 눌러야 연결</td></tr><tr><td>빼기</td><td>왼쪽 목록의 휴지통</td><td>체크를 빼고 <strong>적용</strong></td></tr><tr><td>담당 에이전트 열어 보기</td><td>카드 누르기</td><td>줄에 마우스를 올리면 오른쪽 끝에 나오는 아이콘(<strong>편집 화면 열기</strong>)</td></tr><tr><td>고를 수 있는 에이전트</td><td>내 에이전트와 워크스페이스 에이전트</td><td>내 에이전트</td></tr></tbody></table>
+<p>창에는 이미 붙인 담당이 체크된 채로 먼저 나오고, 그 아래에 붙일 수 있는 내 에이전트가 이어집니다. 검색란은 이름과 설명에서 찾습니다. 지금 고치는 에이전트 자신과, 붙이면 서로 일을 맡기게 되는 에이전트는 목록에 없습니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-따라-해-보기-담당-세-개-붙이기">새 화면에서 따라 해 보기: 담당 세 개 붙이기<a href="#새-화면에서-따라-해-보기-담당-세-개-붙이기" class="hash-link" aria-label="새 화면에서 따라 해 보기: 담당 세 개 붙이기에 대한 직접 링크" title="새 화면에서 따라 해 보기: 담당 세 개 붙이기에 대한 직접 링크" translate="no">​</a></h3>
+<ol>
+<li class="">업무 총괄 비서가 없으면 먼저 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/agent-creation/">에이전트 만들기</a>대로 만듭니다. 그 에이전트의 대화 화면 위쪽에서 연필 버튼(<strong>에이전트 수정</strong>)을 누릅니다.</li>
+<li class=""><strong>서브 에이전트</strong> 줄 오른쪽의 + 버튼을 눌러 &quot;서브 에이전트 추가&quot; 창을 엽니다.</li>
+<li class=""><strong>회의록 요약 도우미</strong>, <strong>주간 업무 보고서 도우미</strong>, <strong>판매 데이터 분석가</strong>를 체크합니다. 검색어를 바꿔도 체크한 것은 그대로 남습니다.</li>
+<li class="">창 아래의 &quot;3개 선택됨&quot;을 확인하고 <strong>적용</strong>을 누릅니다. &quot;서브 에이전트를 저장했어요&quot;가 나오면 붙은 것입니다.</li>
+<li class=""><strong>서브 에이전트</strong> 줄에 앞의 두 이름과 &quot;+1&quot;이 보이는지 확인합니다.</li>
+<li class=""><strong>지침</strong>에 누구에게 어떤 일을 맡길지 적고 화면 맨 위 <strong>저장</strong>을 누릅니다. 지침 예시는 아래 &quot;총괄 에이전트 편집 화면&quot;에 있습니다. <strong>적용</strong>은 담당만 저장하고 지침은 저장하지 않습니다.</li>
+<li class=""><strong>테스트</strong> 탭에서 담당이 필요한 요청을 보내 결과를 확인합니다.</li>
+</ol>
+<p><strong>취소</strong>를 누르거나 창에서 <strong>편집 화면 열기</strong>를 누르면 체크한 내용이 저장되지 않습니다. 담당의 지침을 확인하고 싶으면 먼저 <strong>적용</strong>을 누르거나, 확인을 마친 뒤 창을 다시 엽니다.</p>
+<p><strong>이럴 때 쓰세요</strong>: 이번 달부터 판매 실적을 다른 팀이 따로 보고하게 되면, 김그루 사원은 창에서 판매 데이터 분석가의 체크만 빼고 <strong>적용</strong>을 누릅니다. 이어서 지침에서 판매 실적 집계를 맡기는 줄도 지우고 저장합니다. 판매 데이터 분석가 자체는 지워지지 않아 혼자서 계속 쓸 수 있습니다.</p>
+<p>아래 절의 그림, 버튼 이름, 순서는 이전 화면 기준입니다. 제목에 &quot;새 화면&quot;이 있는 절만 새 화면 설명입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="총괄-에이전트-편집-화면">총괄 에이전트 편집 화면<a href="#총괄-에이전트-편집-화면" class="hash-link" aria-label="총괄 에이전트 편집 화면에 대한 직접 링크" title="총괄 에이전트 편집 화면에 대한 직접 링크" translate="no">​</a></h2>
 <p>서브에이전트는 총괄 역할을 할 에이전트의 에이전트 편집 화면에서 붙입니다. 홈 화면의 <strong>에이전트 직접 만들기</strong>로 &quot;업무 총괄 비서&quot;를 만들면 에이전트 편집 화면이 열립니다. 가운데 편집 영역은 위쪽의 <strong>폼</strong>과 <strong>비주얼</strong>로 두 보기를 바꿔 볼 수 있습니다. <strong>폼</strong> 보기에서는 <strong>지침</strong> 입력란 아래에 <strong>서브에이전트</strong> 칸이 있고, 그 아래에 <strong>모델</strong> 칸이 있습니다. <strong>비주얼</strong> 보기는 아래 &quot;비주얼 보기에서 확인하기&quot;에서 설명합니다. 아직 서브에이전트가 없으면 이 칸에 &quot;서브에이전트가 없습니다&quot;가 보입니다. 칸 오른쪽의 톱니바퀴 버튼(<strong>서브에이전트 관리</strong>)을 누르면 담당을 붙이거나 빼는 창이 열립니다. 헤더의 <strong>저장</strong>은 이름, 설명, 지침을 현재 버전에 저장하는 버튼이며, 저장할 변경이 없으면 흐리게 표시됩니다.</p>
 <p>아래 그림은 업무 총괄 비서를 만들고 지침을 적어 저장한 직후의 화면입니다.</p>
@@ -278,8 +330,7 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="대화-화면에서-연결-확인하기">대화 화면에서 연결 확인하기<a href="#대화-화면에서-연결-확인하기" class="hash-link" aria-label="대화 화면에서 연결 확인하기에 대한 직접 링크" title="대화 화면에서 연결 확인하기에 대한 직접 링크" translate="no">​</a></h3>
 <p>설정을 마치고 사이드바의 <strong>이 에이전트와 새 대화</strong>를 누르면 대화 화면이 열립니다. 입력란 아래 왼쪽의 <strong>서브에이전트</strong> 버튼을 누르면 세 담당이 펼쳐집니다. 여기서는 목록을 보기만 하고, 추가나 삭제는 에이전트 편집 화면에서 합니다. 화면 모습은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/multi-agent-concepts/">멀티에이전트 개념</a>의 &quot;대화 화면에서 서브에이전트 확인하기&quot;를 참고하세요.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-서브-에이전트의-모델이-막혔을-때">새 화면에서 서브 에이전트의 모델이 막혔을 때<a href="#새-화면에서-서브-에이전트의-모델이-막혔을-때" class="hash-link" aria-label="새 화면에서 서브 에이전트의 모델이 막혔을 때에 대한 직접 링크" title="새 화면에서 서브 에이전트의 모델이 막혔을 때에 대한 직접 링크" translate="no">​</a></h2>
-<p>사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 서브에이전트를 <strong>서브 에이전트</strong>로 띄어 씁니다. 에이전트 수정 화면의 <strong>서브 에이전트</strong> 줄 오른쪽 + 버튼으로 창을 열고, 담당을 체크한 뒤 <strong>적용</strong>을 누르면 붙습니다.</p>
-<p>관리자가 스페이스에서 담당 에이전트의 모델 사용을 막으면, 총괄 에이전트는 그 담당만 빼고 답합니다. 담당은 연결된 채로 남아 있고, 다음 자리에서 알 수 있습니다.</p>
+<p>관리자가 스페이스에서 담당 에이전트의 모델 사용을 막으면, 새 화면의 총괄 에이전트는 그 담당만 빼고 답합니다. 담당은 연결된 채로 남아 있고, 다음 자리에서 알 수 있습니다.</p>
 
 
 
@@ -501,6 +552,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/multi-agent-use-cases/">멀티에이전트 활용 사례</a> — 영업 보고, 신규 입사자 교육, 제안서 업무를 나눠 맡긴 사례</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/agent-editing/">에이전트 수정</a> — 에이전트 편집 화면에서 지침과 연결 자원을 고치고 버전을 저장하는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/community/">커뮤니티</a> — 에이전트를 워크스페이스에 배포하고 관리하는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/multi-agent-concepts/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">멀티에이전트 개념</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/multi-agent-flow/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">멀티에이전트 실행 흐름</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#시작하기-전에" class="table-of-contents__link toc-highlight">시작하기 전에</a></li><li><a href="#총괄-에이전트-편집-화면" class="table-of-contents__link toc-highlight">총괄 에이전트 편집 화면</a></li><li><a href="#서브에이전트-관리-창" class="table-of-contents__link toc-highlight">서브에이전트 관리 창</a><ul><li><a href="#세-담당을-붙인-상태" class="table-of-contents__link toc-highlight">세 담당을 붙인 상태</a></li><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#워크스페이스-에이전트-붙이기" class="table-of-contents__link toc-highlight">워크스페이스 에이전트 붙이기</a></li><li><a href="#저장하고-확인하기" class="table-of-contents__link toc-highlight">저장하고 확인하기</a><ul><li><a href="#비주얼-보기에서-확인하기" class="table-of-contents__link toc-highlight">비주얼 보기에서 확인하기</a></li><li><a href="#대화-화면에서-연결-확인하기" class="table-of-contents__link toc-highlight">대화 화면에서 연결 확인하기</a></li></ul></li><li><a href="#새-화면에서-서브-에이전트의-모델이-막혔을-때" class="table-of-contents__link toc-highlight">새 화면에서 서브 에이전트의 모델이 막혔을 때</a></li><li><a href="#대화로-만들-때-서브에이전트-추천-받기" class="table-of-contents__link toc-highlight">대화로 만들 때 서브에이전트 추천 받기</a><ul><li><a href="#따라-해-보기-1" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#워크스페이스에-등록할-때" class="table-of-contents__link toc-highlight">워크스페이스에 등록할 때</a><ul><li><a href="#따라-해-보기-2" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#붙이기-전에-확인할-것" class="table-of-contents__link toc-highlight">붙이기 전에 확인할 것</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/multi-agent-concepts/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">멀티에이전트 개념</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/multi-agent-flow/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">멀티에이전트 실행 흐름</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#시작하기-전에" class="table-of-contents__link toc-highlight">시작하기 전에</a></li><li><a href="#새-화면에서-서브-에이전트-붙이기" class="table-of-contents__link toc-highlight">새 화면에서 서브 에이전트 붙이기</a><ul><li><a href="#새-화면에서-따라-해-보기-담당-세-개-붙이기" class="table-of-contents__link toc-highlight">새 화면에서 따라 해 보기: 담당 세 개 붙이기</a></li></ul></li><li><a href="#총괄-에이전트-편집-화면" class="table-of-contents__link toc-highlight">총괄 에이전트 편집 화면</a></li><li><a href="#서브에이전트-관리-창" class="table-of-contents__link toc-highlight">서브에이전트 관리 창</a><ul><li><a href="#세-담당을-붙인-상태" class="table-of-contents__link toc-highlight">세 담당을 붙인 상태</a></li><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#워크스페이스-에이전트-붙이기" class="table-of-contents__link toc-highlight">워크스페이스 에이전트 붙이기</a></li><li><a href="#저장하고-확인하기" class="table-of-contents__link toc-highlight">저장하고 확인하기</a><ul><li><a href="#비주얼-보기에서-확인하기" class="table-of-contents__link toc-highlight">비주얼 보기에서 확인하기</a></li><li><a href="#대화-화면에서-연결-확인하기" class="table-of-contents__link toc-highlight">대화 화면에서 연결 확인하기</a></li></ul></li><li><a href="#새-화면에서-서브-에이전트의-모델이-막혔을-때" class="table-of-contents__link toc-highlight">새 화면에서 서브 에이전트의 모델이 막혔을 때</a></li><li><a href="#대화로-만들-때-서브에이전트-추천-받기" class="table-of-contents__link toc-highlight">대화로 만들 때 서브에이전트 추천 받기</a><ul><li><a href="#따라-해-보기-1" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#워크스페이스에-등록할-때" class="table-of-contents__link toc-highlight">워크스페이스에 등록할 때</a><ul><li><a href="#따라-해-보기-2" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#붙이기-전에-확인할-것" class="table-of-contents__link toc-highlight">붙이기 전에 확인할 것</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>

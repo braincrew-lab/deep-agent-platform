@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">평가 실행 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="평가 실행 | Deep Platform"><meta data-rh="true" name="description" content="평가 실행은 데이터셋의 문항을 에이전트에게 하나씩 보내 답변을 받고, 고른 평가기와 채점 모델로 채점하는 한 번의 작업입니다. 이 페이지는 이메일 초안 도우미를 &quot;이메일 초안 기본 10문항&quot;과 완전성 (Completeness) 평가기로 실행하고, 진행 상황을 지켜보고, 필요하면 멈추는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="평가 실행은 데이터셋의 문항을 에이전트에게 하나씩 보내 답변을 받고, 고른 평가기와 채점 모델로 채점하는 한 번의 작업입니다. 이 페이지는 이메일 초안 도우미를 &quot;이메일 초안 기본 10문항&quot;과 완전성 (Completeness) 평가기로 실행하고, 진행 상황을 지켜보고, 필요하면 멈추는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"평가 실행","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.8974d726.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.ceeef23e.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -20,6 +20,113 @@
 <li class="">실행이 대기 중에서 완료로 바뀌는 동안 결과가 채워지는 모습을 봅니다.</li>
 <li class="">잘못 시작한 실행을 <strong>실행 취소</strong>로 멈춥니다.</li>
 </ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-평가-실행하기">새 화면에서 평가 실행하기<a href="#새-화면에서-평가-실행하기" class="hash-link" aria-label="새 화면에서 평가 실행하기에 대한 직접 링크" title="새 화면에서 평가 실행하기에 대한 직접 링크" translate="no">​</a></h2>
+<p>사이드바에 <strong>작업 HISTORY</strong>가 있으면 새 화면입니다. 새 화면에서는 평가할 에이전트를 먼저 연 다음 그 안에서 평가합니다. 여는 자리는 두 곳이고, 어느 쪽에서 열어도 같은 평가 목록이 나옵니다.</p>
+<ul>
+<li class="">대화 화면: 대화 목록 아래의 <strong>에이전트 평가</strong></li>
+<li class="">에이전트 수정 화면: 오른쪽의 <strong>평가</strong> 탭</li>
+</ul>
+<p>이전 화면과 달라진 점은 다음과 같습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>하려는 일</th><th>이전 화면</th><th>새 화면</th></tr></thead><tbody><tr><td>에이전트 고르기</td><td><strong>평가 실행</strong> 탭의 <strong>에이전트</strong> 선택 상자</td><td>고르는 칸이 없음. 지금 연 에이전트를 평가함</td></tr><tr><td>데이터셋 만들고 고치기</td><td><strong>데이터셋</strong> 탭</td><td>평가 목록 위의 <strong>데이터셋 관리</strong></td></tr><tr><td>평가기 고르기</td><td>한 번에 하나</td><td>여러 개를 체크할 수 있음. 평가기마다 평가가 하나씩 생김</td></tr><tr><td>채점 모델 고르기</td><td><strong>모델 (선택 사항)</strong> 칸</td><td>칸이 없음. 내 기본 모델로 채점함</td></tr><tr><td>여러 번 돌리기</td><td><strong>반복 횟수</strong> 칸</td><td>칸이 없음. 끝난 뒤 다시 시작함</td></tr><tr><td>근거 추출, 실행 전 도구 점검</td><td>&quot;평가 실행 생성&quot; 창에 있음</td><td>없음</td></tr><tr><td>진행 중인 평가 멈추기</td><td><strong>실행 취소</strong></td><td>평가 결과 창의 <strong>중지</strong></td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-따라-해-보기-이메일-초안-도우미-평가">새 화면에서 따라 해 보기: 이메일 초안 도우미 평가<a href="#새-화면에서-따라-해-보기-이메일-초안-도우미-평가" class="hash-link" aria-label="새 화면에서 따라 해 보기: 이메일 초안 도우미 평가에 대한 직접 링크" title="새 화면에서 따라 해 보기: 이메일 초안 도우미 평가에 대한 직접 링크" translate="no">​</a></h3>
+<ol>
+<li class="">이메일 초안 도우미의 대화 화면을 열고, 대화 목록 아래의 <strong>에이전트 평가</strong>를 누릅니다.</li>
+<li class=""><strong>평가 시작</strong>을 누릅니다. 창에는 맨 앞의 데이터셋과 평가기가 이미 골라져 있습니다.</li>
+<li class=""><strong>데이터셋</strong>에서 &quot;이메일 초안 기본 10문항&quot;을 고릅니다. 이름과 함께 &quot;10문항&quot;처럼 문항 수가 나옵니다.</li>
+<li class=""><strong>평가기</strong>에서 Completeness만 체크하고 나머지는 체크를 뺍니다. 기본 평가기는 이 창에 영어 이름으로 나오고, 평가 목록에는 완전성처럼 한글로 나옵니다.</li>
+<li class=""><strong>평가 시작</strong>을 누릅니다. &quot;평가를 시작했습니다&quot;가 나오고 창이 닫히며, 목록에 <strong>진행 중</strong>인 평가가 생깁니다.</li>
+<li class="">목록에서 그 줄을 눌러 <strong>평가 결과</strong> 창을 엽니다. 결과를 읽는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/">평가 결과 읽기와 비교</a>에 있습니다.</li>
+</ol>
+<p>고를 데이터셋이 없으면 &quot;데이터셋이 없어요. 데이터셋 관리에서 먼저 만들어 주세요.&quot;가 나옵니다. 창을 닫고 <strong>데이터셋 관리</strong>에서 문항을 넣은 뒤 다시 시작합니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-평가를-시작하지-못했습니다가-나올-때">새 화면에서 &quot;평가를 시작하지 못했습니다.&quot;가 나올 때<a href="#새-화면에서-평가를-시작하지-못했습니다가-나올-때" class="hash-link" aria-label="새 화면에서 &quot;평가를 시작하지 못했습니다.&quot;가 나올 때에 대한 직접 링크" title="새 화면에서 &quot;평가를 시작하지 못했습니다.&quot;가 나올 때에 대한 직접 링크" translate="no">​</a></h3>
+<p>평가기를 여러 개 골랐다면 일부만 시작되었을 수 있습니다. 한 사용자가 동시에 돌릴 수 있는 평가는 기본 설정에서 2개라, 평가기를 3개 고르면 하나가 거절되고 이 안내가 나옵니다. 창은 닫히지 않습니다.</p>
+<ol>
+<li class=""><strong>평가 시작</strong>을 바로 다시 누르지 말고 <strong>취소</strong>로 창을 닫습니다. 그대로 다시 누르면 이미 시작된 평가가 한 번 더 만들어질 수 있습니다.</li>
+<li class="">목록에서 <strong>진행 중</strong>으로 새로 생긴 평가가 어느 평가기의 것인지 봅니다.</li>
+<li class="">진행 중인 평가가 끝나면, 시작되지 않은 평가기만 체크해 다시 시작합니다.</li>
+<li class="">새로 생긴 평가가 하나도 없으면 아래 &quot;실행이 시작되지 않을 때&quot;와 &quot;새 화면에서 관리자가 막은 모델이 있을 때&quot;에서 원인을 찾습니다.</li>
+</ol>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-진행-상황-보기와-중지">새 화면에서 진행 상황 보기와 중지<a href="#새-화면에서-진행-상황-보기와-중지" class="hash-link" aria-label="새 화면에서 진행 상황 보기와 중지에 대한 직접 링크" title="새 화면에서 진행 상황 보기와 중지에 대한 직접 링크" translate="no">​</a></h3>
+<p>목록의 <strong>상태</strong>는 네 가지입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>상태</th><th>뜻</th></tr></thead><tbody><tr><td><strong>진행 중</strong></td><td>시작을 기다리거나 문항을 처리하고 있습니다. 옆에 &quot;3/10&quot;처럼 처리한 문항 수가 나옵니다.</td></tr><tr><td><strong>완료</strong></td><td>평가가 끝났습니다. <strong>점수</strong>가 함께 나옵니다.</td></tr><tr><td><strong>실패</strong></td><td>오류가 나거나 시간을 넘겨 끝내지 못했습니다. 줄을 눌러 원인을 확인합니다.</td></tr><tr><td><strong>취소됨</strong></td><td>중지한 평가입니다.</td></tr></tbody></table>
+<p>목록 위의 &quot;완료된 평가 3회&quot;, &quot;평균 점수&quot;는 목록에 있는 완료된 평가만으로 계산합니다. 평가기와 데이터셋이 다른 평가도 함께 평균 내므로, 지침을 고친 효과를 볼 때는 평균 대신 같은 데이터셋과 평가기로 돌린 두 평가의 점수를 견줍니다.</p>
+<p>평가가 도는 동안 다른 화면으로 가도 됩니다. 끝나면 &quot;이메일 초안 도우미 평가 성공&quot;이나 &quot;이메일 초안 도우미 평가 실패&quot; 알림이 뜨고, <strong>보기</strong>를 누르면 결과가 열립니다. 여러 평가가 거의 동시에 끝나면 &quot;작업 2개가 끝났습니다&quot;처럼 한 번에 알리고 <strong>보기</strong>가 없으므로, 에이전트의 평가 목록에서 결과를 엽니다. 그 에이전트의 평가 목록을 보고 있을 때는 알림 없이 목록의 상태가 바뀝니다.</p>
+<ul>
+<li class=""><strong>멈추기</strong>: 평가 줄을 눌러 <strong>평가 결과</strong> 창을 열고 <strong>중지</strong>를 누릅니다. &quot;평가를 중지할까요?&quot; 창에서 다시 <strong>중지</strong>를 누르면, 지금까지 채점한 결과만 남고 남은 문항은 실행하지 않습니다.</li>
+<li class=""><strong>지우기</strong>: 목록 오른쪽의 휴지통이나 결과 창의 <strong>삭제</strong>를 누릅니다. 진행 중인 평가를 지우면 화면이 평가를 먼저 중지한 다음 기록을 지우므로, 따로 중지하지 않아도 됩니다. 지운 기록은 되돌릴 수 없습니다.</li>
+</ul>
+<p><strong>이럴 때 쓰세요</strong>: 김그루 사원은 이메일 초안 도우미의 지침을 고치고 저장한 다음, 같은 수정 화면의 <strong>평가</strong> 탭에서 바로 평가를 시작합니다. 빠진 내용이 없는지와 말투가 맞는지를 함께 보려고 평가기를 두 개 체크하고, 목록에 생긴 두 평가의 점수를 고치기 전 평가와 평가기별로 견줍니다.</p>
+<p>아래 절의 그림, 버튼 이름, 순서는 이전 화면 기준입니다. 제목에 &quot;새 화면&quot;이 있는 절만 새 화면 설명입니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="에이전트-고르기">에이전트 고르기<a href="#에이전트-고르기" class="hash-link" aria-label="에이전트 고르기에 대한 직접 링크" title="에이전트 고르기에 대한 직접 링크" translate="no">​</a></h2>
 <p>사이드바 <strong>더 보기</strong> 메뉴에서 <strong>평가</strong>를 눌러 평가 화면을 열고 <strong>평가 실행</strong> 탭을 엽니다. 오른쪽 위 <strong>에이전트</strong> 선택 상자에서 에이전트를 고르기 전에는 <strong>평가 시작</strong>이 흐리게 보이고, 가운데에 &quot;에이전트를 선택하면 대시보드가 표시됩니다&quot;가 나옵니다. 에이전트를 고르면 왼쪽에 그 에이전트의 <strong>평가 실행 목록</strong>이, 오른쪽에 실행 상세 자리가 생깁니다. 목록 제목 옆 <strong>데이터 새로고침</strong>(둥근 화살표)은 목록을 다시 불러옵니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="평가 실행 탭"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/evaluation-runs-agent-d416b669a3d58bbda14acc309fe49d7b.png" target="_blank" rel="noopener"><img width="2068" height="1200" src="/deep-agent-platform/assets/images/evaluation-runs-agent-d416b669a3d58bbda14acc309fe49d7b.png" alt="이메일 초안 도우미를 고른 평가 실행 탭" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">평가 실행 탭</span></span></p>
@@ -316,6 +423,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/">평가 결과 읽기와 비교</a> — 끝난 실행의 정답률과 문항별 채점 사유를 읽는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/evaluations/">에이전트 평가 요약</a> — 실행 목록과 대시보드로 평가 이력을 훑어보는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/monitoring/">모니터링과 실행 상태 확인</a> — 작업 화면, 대화의 토큰 사용량, 워크스페이스 에이전트 사용량을 보는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-evaluators/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">평가기 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">평가 결과 읽기와 비교</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-고르기" class="table-of-contents__link toc-highlight">에이전트 고르기</a></li><li><a href="#평가-실행-생성-창" class="table-of-contents__link toc-highlight">평가 실행 생성 창</a><ul><li><a href="#실행이-시작되지-않을-때" class="table-of-contents__link toc-highlight">실행이 시작되지 않을 때</a></li><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li><li><a href="#새-화면에서-관리자가-막은-모델이-있을-때" class="table-of-contents__link toc-highlight">새 화면에서 관리자가 막은 모델이 있을 때</a></li></ul></li><li><a href="#실행-진행-보기" class="table-of-contents__link toc-highlight">실행 진행 보기</a></li><li><a href="#실행-취소" class="table-of-contents__link toc-highlight">실행 취소</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-evaluators/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">평가기 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">평가 결과 읽기와 비교</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#새-화면에서-평가-실행하기" class="table-of-contents__link toc-highlight">새 화면에서 평가 실행하기</a><ul><li><a href="#새-화면에서-따라-해-보기-이메일-초안-도우미-평가" class="table-of-contents__link toc-highlight">새 화면에서 따라 해 보기: 이메일 초안 도우미 평가</a></li><li><a href="#새-화면에서-평가를-시작하지-못했습니다가-나올-때" class="table-of-contents__link toc-highlight">새 화면에서 &quot;평가를 시작하지 못했습니다.&quot;가 나올 때</a></li><li><a href="#새-화면에서-진행-상황-보기와-중지" class="table-of-contents__link toc-highlight">새 화면에서 진행 상황 보기와 중지</a></li></ul></li><li><a href="#에이전트-고르기" class="table-of-contents__link toc-highlight">에이전트 고르기</a></li><li><a href="#평가-실행-생성-창" class="table-of-contents__link toc-highlight">평가 실행 생성 창</a><ul><li><a href="#실행이-시작되지-않을-때" class="table-of-contents__link toc-highlight">실행이 시작되지 않을 때</a></li><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li><li><a href="#새-화면에서-관리자가-막은-모델이-있을-때" class="table-of-contents__link toc-highlight">새 화면에서 관리자가 막은 모델이 있을 때</a></li></ul></li><li><a href="#실행-진행-보기" class="table-of-contents__link toc-highlight">실행 진행 보기</a></li><li><a href="#실행-취소" class="table-of-contents__link toc-highlight">실행 취소</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
