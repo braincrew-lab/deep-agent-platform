@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Docurator 입력 노드와 지원 파일 형식 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/input-formats/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Docurator 입력 노드와 지원 파일 형식 | Deep Platform"><meta data-rh="true" name="description" content="입력 노드는 플로우가 처리할 파일을 받는 첫 단계입니다. 이 페이지는 입력 노드에 넣을 수 있는 파일 형식 22가지와 용량 한도, 형식마다 결과가 어떻게 다른지, 파일을 바꾸거나 지울 때 알아 둘 점을 정리합니다."><meta data-rh="true" property="og:description" content="입력 노드는 플로우가 처리할 파일을 받는 첫 단계입니다. 이 페이지는 입력 노드에 넣을 수 있는 파일 형식 22가지와 용량 한도, 형식마다 결과가 어떻게 다른지, 파일을 바꾸거나 지울 때 알아 둘 점을 정리합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/input-formats/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/input-formats/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/input-formats/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"입력 노드와 지원 파일 형식","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-docurator/input-formats"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.a53fc8c5.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.515f6ae8.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -100,7 +100,7 @@
 <table><thead><tr><th>가진 파일</th><th>바꾸는 방법</th></tr></thead><tbody><tr><td>ppt(파워포인트 97-2003)</td><td>파워포인트에서 pptx로 다시 저장합니다.</td></tr><tr><td>json, xml</td><td>내용을 표로 볼 수 있으면 csv로, 글이면 txt나 md로 저장합니다.</td></tr><tr><td>zip(여러 문서 묶음)</td><td>압축을 풀어 문서를 한 개씩 넣습니다.</td></tr></tbody></table>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="용량-한도">용량 한도<a href="#용량-한도" class="hash-link" aria-label="용량 한도에 대한 직접 링크" title="용량 한도에 대한 직접 링크" translate="no">​</a></h2>
 <p>파일 한 개의 최대 크기는 500MB입니다. 입력 노드의 파일 영역에 최대 500MB라고 표시되며, 넘는 파일을 고르면 &quot;파일 크기가 500MB를 초과합니다.&quot;라는 안내가 나오고 파일이 올라가지 않습니다. 실행할 때에도 같은 한도를 다시 확인합니다.</p>
-<p>운영 담당자가 서버의 최대 업로드 파일 크기를 바꿔 둔 경우 실제 한도가 다를 수 있습니다. 큰 파일이 실행 단계에서 거부되면 <a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a>의 용량 항목을 확인하세요. 용량보다 페이지 수가 처리 시간에 더 큰 영향을 줍니다. 수백 쪽짜리 문서는 연습할 때 필요한 장만 따로 저장해 넣으면 결과를 확인하기 쉽습니다.</p>
+<p>운영 담당자가 서버의 최대 업로드 파일 크기를 500MB보다 작게 바꿔 두었다면 그보다 큰 파일은 실행할 때 거부됩니다. 서버 값을 500MB보다 크게 바꿔도 입력 노드의 한도는 500MB 그대로입니다. 큰 파일이 실행 단계에서 거부되면 <a class="" href="/deep-agent-platform/docs/deep-docurator/troubleshooting/">문제 해결</a>의 용량 항목을 확인하세요. 용량보다 페이지 수가 처리 시간에 더 큰 영향을 줍니다. 수백 쪽짜리 문서는 연습할 때 필요한 장만 따로 저장해 넣으면 결과를 확인하기 쉽습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="형식마다-다른-점">형식마다 다른 점<a href="#형식마다-다른-점" class="hash-link" aria-label="형식마다 다른 점에 대한 직접 링크" title="형식마다 다른 점에 대한 직접 링크" translate="no">​</a></h2>
 <p>파일 형식에 따라 문서를 읽는 방식과 화면에 보이는 미리보기가 다릅니다. 같은 내용이라도 형식이 바뀌면 블록 구성이 달라질 수 있으니, 처음 쓰는 형식은 결과를 한 번 읽어 확인합니다.</p>
 
@@ -224,10 +224,10 @@
 <li class=""><strong>입력 파일</strong>에 형식과 용량(예: PDF / 4 KB)이 보이는지 확인합니다.</li>
 <li class="">캔버스의 입력 노드에도 파일 이름과 용량이 보이는지 확인합니다.</li>
 </ol>
-<p>입력 노드 하나에는 파일 한 개만 들어갑니다. 다른 파일을 넣으면 앞의 파일을 대신하며, 이때 &quot;새 업로드로 이전 Input 파일 연결을 교체했습니다.&quot;라는 안내가 나올 수 있습니다. 파일을 빼려면 파일 영역의 파일 제거 버튼을 누릅니다.</p>
+<p>입력 노드 하나에는 파일 한 개만 들어갑니다. 다른 파일을 넣으면 앞의 파일을 대신하며, 이때 &quot;새 업로드로 이전 Input 파일 연결을 교체했습니다.&quot;라는 안내가 나올 수 있습니다. 파일 영역의 <strong>파일 제거</strong> 버튼으로는 이미 넣은 파일을 실행에서 뺄 수 없습니다. 마우스로 누르면 파일 선택 창이 열리고, 키보드로 눌러 파일 이름 표시가 지워져도 넣은 파일은 그대로 실행에 쓰입니다. 다른 문서를 처리하려면 새 파일을 넣어 바꾸고, 파일을 아예 비우려면 브라우저를 새로 고칩니다. 실행하기 전에 <strong>입력 파일</strong> 미리보기나 캔버스의 입력 노드에서 지금 들어 있는 파일을 확인합니다.</p>
 <p>여러 문서를 같은 기준으로 처리하려면 문서마다 플로우를 따로 만들거나, 한 플로우에서 파일을 바꿔 가며 다시 실행합니다. 같은 구성을 여러 플로우에 쓰는 방법은 <a class="" href="/deep-agent-platform/docs/deep-docurator/presets/">프리셋과 템플릿 플로우</a>와 <a class="" href="/deep-agent-platform/docs/deep-docurator/workflows/">반복 업무</a>에 있습니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="출력-스레드와-입력값">출력 스레드와 입력값<a href="#출력-스레드와-입력값" class="hash-link" aria-label="출력 스레드와 입력값에 대한 직접 링크" title="출력 스레드와 입력값에 대한 직접 링크" translate="no">​</a></h2>
-<p>입력 노드의 <strong>옵션 &amp; 미리보기</strong> 탭 파일 영역 아래 **출력 스레드 (코드가 쓰는 것)**에서는 파일 말고도 이름 붙인 값을 선언할 수 있습니다. 출력 스레드는 뒤에 오는 커스텀 노드의 코드가 읽는 값이고, 값은 이름 옆의 입력값 (JSON) 칸에 적습니다. 일반적인 문서 정리 작업에서는 이 값을 바꾸지 않아도 됩니다. 커스텀 노드에서 쓸 기준값(예: 부서 이름)을 넘길 때만 사용합니다.</p>
+<p>입력 노드의 <strong>옵션 &amp; 미리보기</strong> 탭 파일 영역 아래 <strong>출력 스레드 (코드가 쓰는 것)</strong> 영역에서는 파일 말고도 이름 붙인 값을 선언할 수 있습니다. 출력 스레드는 뒤에 오는 커스텀 노드의 코드가 읽는 값이고, 값은 이름 옆의 입력값 (JSON) 칸에 적습니다. 일반적인 문서 정리 작업에서는 이 값을 바꾸지 않아도 됩니다. 커스텀 노드에서 쓸 기준값(예: 부서 이름)을 넘길 때만 사용합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="형식을-고르는-요령">형식을 고르는 요령<a href="#형식을-고르는-요령" class="hash-link" aria-label="형식을 고르는 요령에 대한 직접 링크" title="형식을 고르는 요령에 대한 직접 링크" translate="no">​</a></h2>
 
 
