@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 관리자: 검색과 AI | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-search-ai/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 관리자: 검색과 AI | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 검색 품질과 AI 기능을 회사 단위로 맞추는 관리자 화면을 설명합니다. 용어 사전, 메타데이터 관리, 컬렉션 태그, 모델 관리, MCP 도구, 도구 호출을 살펴보는 도구 평가 화면입니다. AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 사내 용어를 검색에 반영하고, 언어 모델을 연결하고, 에이전트가 쓰는 검색 도구를 점검하는 순서로 이어집니다."><meta data-rh="true" property="og:description" content="이 페이지는 검색 품질과 AI 기능을 회사 단위로 맞추는 관리자 화면을 설명합니다. 용어 사전, 메타데이터 관리, 컬렉션 태그, 모델 관리, MCP 도구, 도구 호출을 살펴보는 도구 평가 화면입니다. AI혁신팀 강혁신 팀장(Deep Connector 관리자)이 사내 용어를 검색에 반영하고, 언어 모델을 연결하고, 에이전트가 쓰는 검색 도구를 점검하는 순서로 이어집니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-search-ai/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-search-ai/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-search-ai/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"관리자: 검색과 AI","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/admin-search-ai"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.43cc3aa4.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.3aa1db35.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -643,8 +643,39 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>DAB 연동 상태</td><td>Deep Agent Builder 도구함과의 동기화 상태(설정 안 됨, 동기화 필요, 동기화 완료, 동기화 실패)입니다.</td><td>도구 변경이 Builder에 반영됐는지 볼 때</td></tr><tr><td>2</td><td><strong>DAB 설정</strong></td><td>DAB 지식 도구 목록에만 보일 표시 설명을 편집합니다.</td><td>Builder 사용자에게 보일 안내 문구를 바꿀 때</td></tr><tr><td>3</td><td><strong>DAB 등록</strong></td><td>스위치를 켠 읽기 도구만 Builder 지식 도구로 등록됩니다. 쓰기 도구에는 &quot;쓰기 도구, DAB 등록 대상 아님&quot;이 보이고, 등록 도구는 1개 이상이어야 해서 마지막 하나는 끌 수 없습니다. Builder 도구함과 연결되지 않은 환경에서는 등록과 DAB 표시 설명을 바꿀 수 없습니다.</td><td>에이전트에 꼭 필요한 도구만 보여 줄 때</td></tr><tr><td>4</td><td>설명</td><td>도구 설명입니다. 행을 누르면 오른쪽 창에서 고칠 수 있고, 바꾼 설명은 모든 MCP 클라이언트의 도구 목록에 적용됩니다. 아래 <strong>수정 반영</strong>을 눌러야 저장됩니다.</td><td>에이전트가 도구를 잘못 고를 때 설명을 다듬을 때</td></tr></tbody></table>
-<p>이 시연 환경은 Builder 도구함과 연결하지 않아 &quot;설정 안 됨&quot;으로 보이고, Builder 에이전트는 MCP 토큰으로 연결했습니다(<a class="" href="/deep-agent-platform/docs/deep-connector/agent-knowledge/">에이전트에서 지식 쓰기</a> 참고).</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>DAB 연동 상태</td><td>Deep Agent Builder의 지식 도구 목록과 맞춰져 있는지 보여 줍니다. 상태마다 할 일은 아래 표에 있습니다.</td><td>도구 변경이 Builder에 반영됐는지 볼 때</td></tr><tr><td>2</td><td><strong>DAB 설정</strong></td><td>톱니바퀴 버튼입니다. 마지막으로 동기화한 시각을 보고, 제목 옆 <strong>DAB 동기화</strong> 버튼으로 다시 맞춥니다. DAB 지식 도구 목록에만 보일 <strong>DAB 표시 설명</strong>도 여기서 고치고, 창 안의 <strong>저장</strong>을 누릅니다.</td><td>Builder 사용자에게 보일 안내 문구를 바꿀 때</td></tr><tr><td>3</td><td><strong>DAB 등록</strong></td><td>목록의 <strong>DAB</strong> 열에 있는 스위치입니다. 도구 행을 누르면 나오는 오른쪽 창에서도 같은 스위치를 켜고 끌 수 있습니다. 스위치를 켠 읽기 도구만 Builder 지식 도구로 등록되고, 바꾼 뒤 아래 <strong>수정 반영</strong>을 눌러야 적용됩니다. 쓰기 도구에는 &quot;쓰기 도구, DAB 등록 대상 아님&quot;이 보이고, 등록 도구는 1개 이상이어야 해서 마지막 하나는 끌 수 없습니다. Builder와 연결되지 않은 환경에서는 등록과 DAB 표시 설명을 바꿀 수 없습니다.</td><td>에이전트에 꼭 필요한 도구만 보여 줄 때</td></tr><tr><td>4</td><td>설명</td><td>도구 설명입니다. 행을 누르면 오른쪽 창에서 고칠 수 있고, 바꾼 설명은 모든 MCP 클라이언트의 도구 목록에 적용됩니다. 아래 <strong>수정 반영</strong>을 눌러야 저장됩니다.</td><td>에이전트가 도구를 잘못 고를 때 설명을 다듬을 때</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>DAB 연동 상태</th><th>뜻</th><th>할 일</th></tr></thead><tbody><tr><td>설정 안 됨</td><td>이 배포에 Builder와 잇는 설정이 없습니다.</td><td><strong>DAB 설정</strong> 창의 &quot;설정 누락&quot; 안내를 Deep Connector를 설치한 담당자에게 전달합니다</td></tr><tr><td>동기화 필요</td><td>아직 Builder에 반영되지 않은 변경이 있습니다.</td><td><strong>DAB 설정</strong>을 열어 <strong>DAB 동기화</strong>를 누릅니다</td></tr><tr><td>동기화 완료</td><td>두 쪽이 같습니다.</td><td>–</td></tr><tr><td>동기화 실패</td><td>마지막 동기화가 실패했습니다.</td><td><strong>DAB 설정</strong> 창의 &quot;동기화 오류&quot; 내용을 확인하고 다시 동기화합니다. DAB 등록을 바꾸다 실패했다면 화면 아래 <strong>수정 반영</strong>을 다시 누릅니다. 계속되면 오류 내용을 설치 담당자에게 전달합니다</td></tr></tbody></table>
+<p>이 시연 환경은 Builder와 연결하지 않아 &quot;설정 안 됨&quot;으로 보이고, Builder 에이전트는 MCP 토큰으로 연결했습니다(<a class="" href="/deep-agent-platform/docs/deep-connector/agent-knowledge/">에이전트에서 지식 쓰기</a> 참고).</p>
 <p><strong>이럴 때 쓰세요</strong>: Builder의 &quot;사내 규정 Q&amp;A 비서&quot;가 search_documents 대신 grep_documents를 자주 고른다면, 두 도구 설명에 &quot;문장 질문은 search_documents, 정확한 문구는 grep_documents&quot;처럼 쓰임새를 분명히 적고 <strong>수정 반영</strong>을 누릅니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="도구-평가">도구 평가<a href="#도구-평가" class="hash-link" aria-label="도구 평가에 대한 직접 링크" title="도구 평가에 대한 직접 링크" translate="no">​</a></h2>
 <p>도구 평가는 에이전트와 외부 도구가 Deep Connector 검색 도구를 어떻게 부르고 있는지 모아 보는 운영 화면입니다. 실패율, 응답 시간, 빈 결과, 중복 호출을 보고 도구 설명이나 컬렉션 구성을 고칠 곳을 찾습니다. 화면은 사이드바 <strong>MCP 도구</strong>의 하위 메뉴로 나뉩니다. <strong>도구 점검</strong>은 도구 묶음에, 나머지 여섯 화면은 호출 묶음에 있습니다.</p>
