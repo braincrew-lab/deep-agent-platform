@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">평가 실행 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="평가 실행 | Deep Platform"><meta data-rh="true" name="description" content="평가 실행은 데이터셋의 문항을 에이전트에게 하나씩 보내 답변을 받고, 고른 평가기와 채점 모델로 채점하는 한 번의 작업입니다. 이 페이지는 이메일 초안 도우미를 &quot;이메일 초안 기본 10문항&quot;과 완전성 (Completeness) 평가기로 실행하고, 진행 상황을 지켜보고, 필요하면 멈추는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="평가 실행은 데이터셋의 문항을 에이전트에게 하나씩 보내 답변을 받고, 고른 평가기와 채점 모델로 채점하는 한 번의 작업입니다. 이 페이지는 이메일 초안 도우미를 &quot;이메일 초안 기본 10문항&quot;과 완전성 (Completeness) 평가기로 실행하고, 진행 상황을 지켜보고, 필요하면 멈추는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"평가 실행","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/evaluation-runs"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.f0c17279.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.4e3dd9f8.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -98,7 +98,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>데이터셋</strong></td><td>실행할 데이터셋을 고릅니다. 위쪽 검색란으로 이름을 찾을 수 있습니다. 이름 옆에 문항 수가 괄호로 나옵니다. 문항이 없는 데이터셋은 &quot;(케이스 없음)&quot;이 붙고 고를 수 없습니다. 데이터셋이 하나도 없으면 &quot;선택할 수 있는 데이터셋이 없습니다. 데이터셋 탭에서 먼저 만들어 주세요.&quot;가 나옵니다.</td><td>&quot;이메일 초안 기본 10문항&quot;을 고를 때</td></tr><tr><td>2</td><td><strong>평가기</strong></td><td>채점에 쓸 평가기를 고릅니다. 기본 평가기에는 &quot;(기본)&quot;, 사용자 평가기에는 &quot;(워크스페이스)&quot;가 붙어 함께 나옵니다.</td><td>요청 내용이 빠짐없이 들어갔는지 볼 때 **완전성 (Completeness)**을 고릅니다</td></tr><tr><td>3</td><td><strong>모델 (선택 사항)</strong></td><td>채점 모델을 고릅니다. 비워 두면 <strong>사용자 기본값 사용</strong>으로 내 기본 모델이 채점합니다. 목록에서 모델 이름 앞 점은 API 키가 등록되어 쓸 수 있는 모델(<strong>사용 가능</strong>)인지 보여 줍니다. 키가 없는 모델은 &quot;API 키가 등록되지 않았습니다&quot;와 함께 흐리게 보이고 고를 수 없습니다.</td><td>평소와 다른 모델로 채점해 보고 싶을 때</td></tr><tr><td>4</td><td><strong>실행 시작</strong></td><td>평가를 시작합니다. 데이터셋과 평가기를 고르기 전에는 누를 수 없습니다. 왼쪽 <strong>취소</strong>는 실행하지 않고 창을 닫습니다.</td><td>설정을 확인한 뒤 실행할 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>데이터셋</strong></td><td>실행할 데이터셋을 고릅니다. 위쪽 검색란으로 이름을 찾을 수 있습니다. 이름 옆에 문항 수가 괄호로 나옵니다. 문항이 없는 데이터셋은 &quot;(케이스 없음)&quot;이 붙고 고를 수 없습니다. 데이터셋이 하나도 없으면 &quot;선택할 수 있는 데이터셋이 없습니다. 데이터셋 탭에서 먼저 만들어 주세요.&quot;가 나옵니다.</td><td>&quot;이메일 초안 기본 10문항&quot;을 고를 때</td></tr><tr><td>2</td><td><strong>평가기</strong></td><td>채점에 쓸 평가기를 고릅니다. 기본 평가기에는 &quot;(기본)&quot;, 사용자 평가기에는 &quot;(워크스페이스)&quot;가 붙어 함께 나옵니다.</td><td>요청 내용이 빠짐없이 들어갔는지 볼 때 <strong>완전성 (Completeness)</strong> 평가기를 고릅니다</td></tr><tr><td>3</td><td><strong>모델 (선택 사항)</strong></td><td>채점 모델을 고릅니다. 비워 두면 <strong>사용자 기본값 사용</strong>으로 내 기본 모델이 채점합니다. 목록에서 모델 이름 앞 점은 API 키가 등록되어 쓸 수 있는 모델(<strong>사용 가능</strong>)인지 보여 줍니다. 키가 없는 모델은 &quot;API 키가 등록되지 않았습니다&quot;와 함께 흐리게 보이고 고를 수 없습니다.</td><td>평소와 다른 모델로 채점해 보고 싶을 때</td></tr><tr><td>4</td><td><strong>실행 시작</strong></td><td>평가를 시작합니다. 데이터셋과 평가기를 고르기 전에는 누를 수 없습니다. 왼쪽 <strong>취소</strong>는 실행하지 않고 창을 닫습니다.</td><td>설정을 확인한 뒤 실행할 때</td></tr></tbody></table>
 <p><span class="manual-shot" role="figure" aria-label="평가 실행 생성 창: 실행 방식"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/evaluation-runs-create-dialog-2-93cf1f5c35ada2f23199d7ee1f80607b.png" target="_blank" rel="noopener"><img width="1200" height="1260" src="/deep-agent-platform/assets/images/evaluation-runs-create-dialog-2-93cf1f5c35ada2f23199d7ee1f80607b.png" alt="근거 추출, 반복 횟수, 도구 점검 칸이 보이는 평가 실행 생성 창" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">평가 실행 생성 창: 실행 방식</span></span></p>
 
 
@@ -131,7 +131,7 @@
 
 <table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>근거 추출 실행</strong></td><td>채점하지 않고, 질문별 근거 문서에서 원문 문장을 찾아 데이터셋에 저장하는 실행으로 바꿉니다. 근거 문서나 근거 설명이 적힌 문항이 하나도 없으면 실행되지 않습니다.</td><td>지식을 찾아 답하는 에이전트의 데이터셋에 근거 문장을 채울 때(이메일 초안 점검에서는 끕니다)</td></tr><tr><td>2</td><td><strong>반복 횟수</strong></td><td>같은 설정으로 입력한 횟수만큼 연속 실행합니다. 1~10회이고 기본값은 1입니다. 5회 이상이면 반복별 정답률을 함께 보여 줍니다.</td><td>같은 질문에도 답이 흔들리는지 보려고 여러 번 돌릴 때</td></tr><tr><td>3</td><td><strong>실행 전 도구 점검</strong> 결과</td><td>에이전트에 연결된 지식의 문서 도구를 미리 시험 호출한 결과입니다. 지식 도구가 없는 에이전트는 &quot;에이전트에 지식 도구가 없어 점검하지 않았습니다.&quot;라고만 나옵니다. 오른쪽 <strong>다시 점검</strong>으로 다시 시험합니다.</td><td>지식을 찾아 답하는 에이전트를 실행하기 전에 문서 도구가 응답하는지 볼 때</td></tr></tbody></table>
 <p><strong>이럴 때 쓰세요</strong>: 지침을 고친 뒤 정답률이 90%에서 100%로 올랐을 때, 김그루 사원은 바로 동료에게 알리지 않고 반복 횟수를 5로 두고 한 번 더 실행합니다. 반복별 정답률이 고르게 높아야 우연이 아니라 지침 덕분이라고 판단하고, 들쭉날쭉하면 흔들린 문항의 채점 사유부터 읽습니다.</p>
-<p>**모델 (선택 사항)**을 비워 두었는데 기본 모델이 정해져 있지 않으면 &quot;기본 채점 모델이 설정되지 않았습니다. 평가를 실행할 모델을 선택하세요.&quot;가 나옵니다. 이때는 목록에서 <strong>사용 가능</strong>인 모델을 고릅니다. 기본 모델을 정하는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/models/">모델 구성</a>, API 키를 등록하는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/secrets-permissions/">시크릿과 권한</a>에 있습니다.</p>
+<p><strong>모델 (선택 사항)</strong> 칸을 비워 두었는데 기본 모델이 정해져 있지 않으면 &quot;기본 채점 모델이 설정되지 않았습니다. 평가를 실행할 모델을 선택하세요.&quot;가 나옵니다. 이때는 목록에서 <strong>사용 가능</strong>인 모델을 고릅니다. 기본 모델을 정하는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/models/">모델 구성</a>, API 키를 등록하는 방법은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/secrets-permissions/">시크릿과 권한</a>에 있습니다.</p>
 <p>지식이 연결된 에이전트에서 <strong>실행 전 도구 점검</strong>이 실패하면 &quot;문서 도구가 환경 문제로 실패합니다. 이대로 실행하면 결과가 무효가 됩니다. 원인을 고친 뒤 다시 점검해 주세요.&quot;가 나오고 <strong>실행 시작</strong>이 막힙니다. 원인을 고친 뒤 <strong>다시 점검</strong>을 누릅니다. <strong>점검 없이 시작</strong>은 문서 도구와 상관없는 문제를 보려고 일부러 돌릴 때만 누릅니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="실행이-시작되지-않을-때">실행이 시작되지 않을 때<a href="#실행이-시작되지-않을-때" class="hash-link" aria-label="실행이 시작되지 않을 때에 대한 직접 링크" title="실행이 시작되지 않을 때에 대한 직접 링크" translate="no">​</a></h3>
 <p><strong>실행 시작</strong>을 눌렀는데 창 안에 빨간 안내가 뜨면 아래를 확인합니다.</p>
@@ -171,10 +171,40 @@
 <li class="">사이드바 <strong>더 보기</strong> 메뉴에서 <strong>평가</strong>를 누르고 <strong>평가 실행</strong> 탭을 엽니다.</li>
 <li class=""><strong>에이전트</strong>를 누르고 검색란에 &quot;이메일&quot;을 입력해 &quot;이메일 초안 도우미&quot;를 고릅니다.</li>
 <li class=""><strong>평가 시작</strong>을 누릅니다.</li>
-<li class=""><strong>데이터셋</strong>에서 &quot;이메일 초안 기본 10문항&quot;, <strong>평가기</strong>에서 **완전성 (Completeness)**을 고릅니다.</li>
-<li class="">**모델 (선택 사항)**은 <strong>사용자 기본값 사용</strong> 그대로, <strong>근거 추출 실행</strong>은 끈 채로, <strong>반복 횟수</strong>는 1로 둡니다.</li>
+<li class=""><strong>데이터셋</strong>에서 &quot;이메일 초안 기본 10문항&quot;, <strong>평가기</strong>에서 <strong>완전성 (Completeness)</strong> 평가기를 고릅니다.</li>
+<li class=""><strong>모델 (선택 사항)</strong> 칸은 <strong>사용자 기본값 사용</strong> 그대로, <strong>근거 추출 실행</strong>은 끈 채로, <strong>반복 횟수</strong>는 1로 둡니다.</li>
 <li class=""><strong>실행 시작</strong>을 누릅니다. &quot;평가를 시작했습니다.&quot; 안내가 뜨고 창이 닫히며, 방금 만든 실행이 목록 맨 위에 선택된 상태로 나타납니다.</li>
 </ol>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-관리자가-막은-모델이-있을-때">새 화면에서 관리자가 막은 모델이 있을 때<a href="#새-화면에서-관리자가-막은-모델이-있을-때" class="hash-link" aria-label="새 화면에서 관리자가 막은 모델이 있을 때에 대한 직접 링크" title="새 화면에서 관리자가 막은 모델이 있을 때에 대한 직접 링크" translate="no">​</a></h3>
+<p>관리자가 스페이스에서 모델 사용을 막으면 평가에도 영향이 있습니다. 채점하는 모델이 막혔는지, 평가받는 에이전트의 모델이 막혔는지에 따라 보이는 모습이 다릅니다. 이 절은 사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면 기준입니다. 새 화면에서 평가는 대화 화면의 <strong>에이전트 평가</strong>나 에이전트 수정 화면의 <strong>평가</strong> 탭에서 시작합니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>막힌 것</th><th>보이는 모습</th><th>할 일</th></tr></thead><tbody><tr><td>채점 모델</td><td>&quot;평가 시작&quot; 창에는 모델을 고르는 칸이 없고 내 기본 모델로 채점합니다. 기본 모델이 막혔으면 &quot;평가를 시작하지 못했습니다.&quot;가 나옵니다.</td><td><strong>내 에셋 설정</strong>의 <strong>내 모델 설정</strong>에서 <strong>기본 모델</strong>을 막히지 않은 모델로 바꾸고 다시 시작합니다.</td></tr><tr><td>평가받는 에이전트의 모델</td><td>평가는 시작되지만 문항마다 답변을 받지 못합니다. 결과에는 <strong>실행 오류</strong>로 보입니다.</td><td>에이전트의 모델을 바꾸고 저장한 뒤 다시 평가합니다.</td></tr><tr><td>에이전트에 붙은 도구</td><td>그 도구 없이 답한 내용으로 채점합니다.</td><td>도구가 필요한 문항의 점수가 떨어졌다면 지침 탓으로 보지 말고, 막힌 도구가 있는지 먼저 확인합니다.</td></tr></tbody></table>
+<p>&quot;평가를 시작하지 못했습니다.&quot;에는 이유가 함께 나오지 않습니다. <strong>내 모델 설정</strong>에서 기본 모델에 <strong>사용 막힘</strong>이 보이지 않으면 다른 원인이므로 위의 &quot;실행이 시작되지 않을 때&quot; 표를 확인합니다. 고른 평가기마다 평가가 하나씩 시작되므로, 평가기를 여러 개 고르면 동시에 돌릴 수 있는 수를 넘을 수도 있습니다.</p>
+<p><strong>이럴 때 쓰세요</strong>: 김그루 사원이 지난주와 같은 데이터셋으로 이메일 초안 도우미를 다시 평가했더니 모든 문항이 <strong>실행 오류</strong>입니다. 문항을 고치기 전에 에이전트 수정 화면의 <strong>모델</strong> 줄 아래에서 사용을 막았다는 문구를 확인하고, 모델을 바꾼 뒤 다시 평가합니다. 모델이 달라졌으므로 지난주 점수와 비교할 때는 지침이 아니라 모델이 바뀐 결과일 수 있다고 함께 적어 둡니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="실행-진행-보기">실행 진행 보기<a href="#실행-진행-보기" class="hash-link" aria-label="실행 진행 보기에 대한 직접 링크" title="실행 진행 보기에 대한 직접 링크" translate="no">​</a></h2>
 <p>실행을 만든 직후에는 목록의 상태가 <strong>대기 중</strong>이고, 문항 처리가 시작되면 <strong>실행 중</strong>으로 바뀝니다. 실행 상세 아래쪽 <strong>결과</strong> 옆에는 처리한 문항 수가 &quot;(6 / 10)&quot;처럼 나옵니다. <strong>Excel 내보내기</strong>는 실행이 끝난 뒤에 나옵니다. 결과 표에는 아직 채점되지 않은 문항도 질문과 참조 답변이 먼저 보이고, 채점이 끝나는 대로 에이전트 답변과 결과가 채워집니다. 화면은 자동으로 새로 고쳐지며, 다른 화면에 다녀와도 실행은 계속됩니다. 그림은 지침을 고친 뒤 다시 돌린 세 번째 실행이 진행 중인 모습입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="실행 중인 평가"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/evaluation-runs-running-ff84fa7ae98a0943e9d3ed5daf923cde.png" target="_blank" rel="noopener"><img width="2068" height="940" src="/deep-agent-platform/assets/images/evaluation-runs-running-ff84fa7ae98a0943e9d3ed5daf923cde.png" alt="실행 중인 평가 실행 상세" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">실행 중인 평가</span></span></p>
@@ -286,6 +316,6 @@
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/">평가 결과 읽기와 비교</a> — 끝난 실행의 정답률과 문항별 채점 사유를 읽는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/evaluations/">에이전트 평가 요약</a> — 실행 목록과 대시보드로 평가 이력을 훑어보는 방법</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-agent-builder/monitoring/">모니터링과 실행 상태 확인</a> — 작업 화면, 대화의 토큰 사용량, 워크스페이스 에이전트 사용량을 보는 방법</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-evaluators/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">평가기 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">평가 결과 읽기와 비교</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-고르기" class="table-of-contents__link toc-highlight">에이전트 고르기</a></li><li><a href="#평가-실행-생성-창" class="table-of-contents__link toc-highlight">평가 실행 생성 창</a><ul><li><a href="#실행이-시작되지-않을-때" class="table-of-contents__link toc-highlight">실행이 시작되지 않을 때</a></li><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li></ul></li><li><a href="#실행-진행-보기" class="table-of-contents__link toc-highlight">실행 진행 보기</a></li><li><a href="#실행-취소" class="table-of-contents__link toc-highlight">실행 취소</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-evaluators/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">평가기 구성</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-agent-builder/evaluation-results/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">평가 결과 읽기와 비교</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#에이전트-고르기" class="table-of-contents__link toc-highlight">에이전트 고르기</a></li><li><a href="#평가-실행-생성-창" class="table-of-contents__link toc-highlight">평가 실행 생성 창</a><ul><li><a href="#실행이-시작되지-않을-때" class="table-of-contents__link toc-highlight">실행이 시작되지 않을 때</a></li><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li><li><a href="#새-화면에서-관리자가-막은-모델이-있을-때" class="table-of-contents__link toc-highlight">새 화면에서 관리자가 막은 모델이 있을 때</a></li></ul></li><li><a href="#실행-진행-보기" class="table-of-contents__link toc-highlight">실행 진행 보기</a></li><li><a href="#실행-취소" class="table-of-contents__link toc-highlight">실행 취소</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
