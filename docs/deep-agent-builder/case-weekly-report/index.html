@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: 주간 업무 보고서 작성 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: 주간 업무 보고서 작성 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 김그루 사원이 한 주 동안 적어 둔 업무 메모를 주간 업무 보고서 도우미에 올려, &quot;제목, 이번 주 핵심 성과 3줄, 업무별 진행 표, 이슈와 조치, 다음 주 계획, 확인 필요&quot; 양식의 주간 보고서로 받는 과정을 따라 합니다. 매주 같은 요청을 짧게 보내는 커맨드와, 매주 금요일 오후에 보고서 초안을 자동으로 만드는 스케줄까지 설정합니다."><meta data-rh="true" property="og:description" content="이 페이지는 김그루 사원이 한 주 동안 적어 둔 업무 메모를 주간 업무 보고서 도우미에 올려, &quot;제목, 이번 주 핵심 성과 3줄, 업무별 진행 표, 이슈와 조치, 다음 주 계획, 확인 필요&quot; 양식의 주간 보고서로 받는 과정을 따라 합니다. 매주 같은 요청을 짧게 보내는 커맨드와, 매주 금요일 오후에 보고서 초안을 자동으로 만드는 스케줄까지 설정합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 주간 업무 보고서 작성","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-weekly-report"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.f64c287d.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.bdcf1175.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -486,10 +486,11 @@
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="응용-팁">응용 팁<a href="#응용-팁" class="hash-link" aria-label="응용 팁에 대한 직접 링크" title="응용 팁에 대한 직접 링크" translate="no">​</a></h2>
 <ul>
 <li class="">
-<p>보고서를 Word 파일로 받고 싶다면 새 화면에서는 같은 대화에서 입력란 아래 <strong>문서 작성</strong> 스위치를 켜고 아래처럼 보냅니다. 작업이 끝나면 캔버스가 열리고, <strong>내보내기</strong>로 파일을 받습니다. 커맨드와 스케줄은 스위치와 관계없이 일반 대화로 실행되므로, 문서 요청은 입력란에 직접 적습니다.</p>
+<p>보고서를 Word 파일로 받고 싶다면 새 화면에서는 같은 대화에서 아래처럼 받을 파일 형식을 적어 보냅니다. 따로 켤 설정은 없습니다. 입력란 아래에 <strong>문서 작성</strong> 스위치가 아직 보이는 설치 환경에서만 스위치를 켜고 보냅니다. 작업이 끝나 캔버스가 열리면 <strong>내보내기</strong>로 파일을 받습니다. 이미 나온 보고서를 옮기는 요청이라 캔버스 대신 답변에 다운로드 링크가 붙을 수도 있습니다.</p>
 <blockquote>
 <p>프롬프트: 방금 작성한 주간 업무 보고서를 같은 순서와 표 그대로 Word 문서로 만들어 캔버스에 올려 주세요. 내용은 바꾸지 말고 &quot;확인 필요&quot; 항목도 그대로 남겨 주세요.</p>
 </blockquote>
+<p>새 화면에서는 커맨드와 스케줄로도 Word 파일을 받을 수 있습니다. 저장해 둔 프롬프트를 복사해 &quot;보고서 초안을 작성해 주세요&quot;를 &quot;보고서를 Word 파일로 만들어 주세요&quot;로 바꾸고, 끝에 &quot;질문 없이 바로 만들어 주세요&quot;를 덧붙입니다. 커맨드는 고칠 수 없으므로 새 커맨드로 추가하고, 스케줄은 <strong>스케줄 수정</strong>에서 바꿉니다. 스케줄로 만든 파일은 <strong>결과 보기</strong>로 연 대화에서 확인합니다. 커맨드 예시는 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/commands-reuse/">커맨드와 재사용</a>의 &quot;커맨드로 문서 받기&quot;에 있습니다.</p>
 <p>이전 화면에서는 에이전트 모드를 <strong>문서작성 에이전트</strong>로 둔 에이전트를 따로 만들어 보고서 내용을 넘깁니다. 자세한 내용은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/document-agent/">PPT·문서 만들기</a>에 있습니다.</p>
 </li>
 <li class="">
