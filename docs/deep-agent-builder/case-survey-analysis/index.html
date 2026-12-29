@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">사례: 설문 결과 분석 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="사례: 설문 결과 분석 | Deep Platform"><meta data-rh="true" name="description" content="이 페이지는 브레인크루 AI혁신팀 김그루 사원이 &quot;설문 결과 분석가&quot;에게 사내교육 만족도 설문 CSV를 맡겨 과정별 평균, NPS, 부서별 차이, 자유의견 주제 분류, 차트, 개선안을 차례로 받는 과정을 보여 줍니다. 에이전트가 코드를 실행해 계산하므로, 답변의 숫자를 아래 기준값과 대조해 검증하는 방법도 함께 다룹니다."><meta data-rh="true" property="og:description" content="이 페이지는 브레인크루 AI혁신팀 김그루 사원이 &quot;설문 결과 분석가&quot;에게 사내교육 만족도 설문 CSV를 맡겨 과정별 평균, NPS, 부서별 차이, 자유의견 주제 분류, 차트, 개선안을 차례로 받는 과정을 보여 줍니다. 에이전트가 코드를 실행해 계산하므로, 답변의 숫자를 아래 기준값과 대조해 검증하는 방법도 함께 다룹니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"사례: 설문 결과 분석","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/case-survey-analysis"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.53a59811.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.1497fe80.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -113,7 +113,14 @@
 <p>팁: 만들기 대화가 &quot;도구 재시도&quot; 미들웨어나 이미 있는 다른 에이전트를 도우미(서브에이전트)로 추천할 수 있습니다. 필요 없으면 완성 뒤 <strong>에이전트 설정</strong>에서 <strong>서브에이전트 관리</strong>를 열어 <strong>삭제</strong>로 빼고, 지침에 남은 서브에이전트 위임 문장도 지운 뒤 <strong>저장</strong>합니다. 이 사례에서는 도우미 에이전트를 빼고 썼습니다.</p>
 </blockquote>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="단계별-실행">단계별 실행<a href="#단계별-실행" class="hash-link" aria-label="단계별 실행에 대한 직접 링크" title="단계별 실행에 대한 직접 링크" translate="no">​</a></h2>
-<p>이 절의 그림과 버튼 이름은 이전 화면 기준입니다. 사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 <strong>이 에이전트와 새 대화</strong>가 <strong>새 스레드</strong>, <strong>파일 업로드</strong>가 <strong>파일 첨부</strong>(입력란의 + 버튼), 대화 입력창의 <strong>전송</strong>이 <strong>보내기</strong>로 바뀌었습니다. 표를 내보내는 순서도 달라졌으며, 6단계에 따로 적었습니다.</p>
+<p>이 절의 그림과 버튼 이름은 이전 화면 기준입니다. 사이드바에 <strong>작업 HISTORY</strong>가 있는 새 화면에서는 <strong>이 에이전트와 새 대화</strong>가 <strong>새 스레드</strong>, <strong>파일 업로드</strong>가 <strong>파일 첨부</strong>(입력란의 + 버튼), 대화 입력창의 <strong>전송</strong>이 <strong>보내기</strong>로 바뀌었습니다. 프롬프트와 기준값은 그대로 씁니다.</p>
+<p>새 화면에서는 CSV나 엑셀 파일을 분석해 달라고 하면 에이전트가 문서 모드로 바꿔 작업합니다. 그래서 아래 단계와 다음이 다릅니다.</p>
+<ul>
+<li class="">결과가 <strong>데이터 표</strong> 대신 답변의 글이나 캔버스의 엑셀 파일로 나옵니다. 답변에서 바로 보려면 요청 끝에 &quot;파일 없이 답변에 표로 적어 주세요.&quot;를 덧붙입니다.</li>
+<li class="">작업 기록에는 <strong>코드 실행</strong> 같은 단계 이름만 보이고 실행한 코드는 보이지 않습니다. 계산 방법은 &quot;NPS를 어떤 순서로 계산하고 반올림했는지 적어 주세요.&quot;처럼 물어 확인합니다.</li>
+<li class="">5단계의 차트를 대화에서 보려면 이미지 파일 대신 &quot;차트는 답변에 그림으로 보여 주세요.&quot;라고 적습니다. 보고서에 넣을 차트는 엑셀 파일이나 PPT 안에 만들어 달라고 요청합니다.</li>
+<li class="">표를 파일로 받는 순서는 6단계 끝에 따로 적었습니다.</li>
+</ul>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1단계-파일-첨부와-과정별-평균">1단계: 파일 첨부와 과정별 평균<a href="#1단계-파일-첨부와-과정별-평균" class="hash-link" aria-label="1단계: 파일 첨부와 과정별 평균에 대한 직접 링크" title="1단계: 파일 첨부와 과정별 평균에 대한 직접 링크" translate="no">​</a></h3>
 <p>설문 CSV를 첨부하고 파일 구조와 교육과정별 문항 평균을 먼저 받습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="과정별 평균의 코드 실행 기록"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/case-survey-analysis-average-cbd1c73e7c901b3bf21cd21c8dc09975.png" target="_blank" rel="noopener"><img width="1992" height="660" src="/deep-agent-platform/assets/images/case-survey-analysis-average-cbd1c73e7c901b3bf21cd21c8dc09975.png" alt="설문 CSV를 첨부해 받은 답변 위의 데이터 분석 기록과 데이터 표, 표 오른쪽 위 버튼에 번호를 붙인 그림" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">과정별 평균의 코드 실행 기록</span></span></p>
@@ -478,7 +485,12 @@
 <p>다른 프로그램에 바로 불러올 파일이 필요하면 같은 표에서 <strong>내보내기</strong>를 다시 눌러 <strong>CSV로 내보내기</strong>를 누릅니다.</p>
 </li>
 </ol>
-<p>새 화면에서는 입력란 아래의 <strong>아티팩트</strong>가 이 에이전트의 모든 대화에서 최근 1개월 동안 나온 결과물을 모아 보여 줍니다. 이 대화의 표를 내보내려면 코드 실행 결과로 나온 <strong>출력</strong> 표의 오른쪽 위에서 <strong>내보내기</strong> 아이콘을 누릅니다. 답변 본문에 적힌 표에는 이 아이콘이 없습니다. 표가 골라진 창이 열리면 그 창의 <strong>내보내기</strong>에서 <strong>Excel로 내보내기</strong>나 <strong>CSV로 내보내기</strong>를 고릅니다.</p>
+<p>새 화면에서는 결과 표를 엑셀 파일로 만들어 달라고 요청합니다.</p>
+<blockquote>
+<p>프롬프트: 지금까지 계산한 결과를 시트 4개짜리 엑셀 파일로 만들어 주세요. 시트 이름은 &quot;과정별_평균&quot;, &quot;NPS&quot;, &quot;부서별_비교&quot;, &quot;자유의견_주제&quot;로 하고, 모든 표에 응답 수(n)를 넣어 주세요. NPS 시트에는 과정별 막대 차트도 넣어 주세요.</p>
+</blockquote>
+<p>작업이 끝나 캔버스가 열리면 시트마다 아래 기준값과 비교하고, <strong>내보내기</strong> &gt; <strong>원본 다운로드</strong>로 받습니다. CSV가 필요하면 받은 파일을 엑셀에서 CSV로 저장합니다. 입력란 아래의 <strong>아티팩트</strong>는 이 에이전트의 모든 대화에서 최근 1개월 동안 나온 결과물을 모아 보여 줍니다.</p>
+<p>문서 모드로 바뀌지 않은 대화에서는 코드 실행 결과가 <strong>출력</strong> 표로 나올 수 있습니다. 이때는 <strong>출력</strong> 표의 오른쪽 위에서 <strong>내보내기</strong> 아이콘을 누릅니다. 답변 본문에 적힌 표에는 이 아이콘이 없습니다. 표가 골라진 창이 열리면 그 창의 <strong>내보내기</strong>에서 <strong>Excel로 내보내기</strong>나 <strong>CSV로 내보내기</strong>를 고릅니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="결과물-예시">결과물 예시<a href="#결과물-예시" class="hash-link" aria-label="결과물 예시에 대한 직접 링크" title="결과물 예시에 대한 직접 링크" translate="no">​</a></h2>
 <p>아래 값은 예시 CSV를 직접 계산한 기준값입니다. 에이전트 답변이 이 값과 같은지 대조합니다. 평균은 소수 셋째 자리에서 반올림해 둘째 자리까지, NPS는 소수 둘째 자리에서 반올림해 첫째 자리까지 적었습니다. 반올림은 5 이상을 올리는 방식입니다. 예를 들어 생성형 AI 기초의 4개 문항 평균은 4.185이므로 4.19, 전체 추천의향 평균은 7.925이므로 7.93입니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="파일-구조">파일 구조<a href="#파일-구조" class="hash-link" aria-label="파일 구조에 대한 직접 링크" title="파일 구조에 대한 직접 링크" translate="no">​</a></h3>
@@ -711,7 +723,7 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="결과를-이렇게-확인하세요">결과를 이렇게 확인하세요<a href="#결과를-이렇게-확인하세요" class="hash-link" aria-label="결과를 이렇게 확인하세요에 대한 직접 링크" title="결과를 이렇게 확인하세요에 대한 직접 링크" translate="no">​</a></h3>
 <ul>
 <li class="">데이터 분석 실무만 NPS가 음수(-18.4)이고 비추천이 17명으로 추천(10명)보다 많습니다. 이 과정에서 &quot;자료를 미리 받고 싶습니다&quot;가 7건으로 가장 많은 의견입니다. 개선안에 사전 자료 배포가 들어갔는지 봅니다.</li>
-<li class="">NPS 계산에서 7~8점을 추천으로 넣으면 값이 크게 달라집니다. <strong>데이터 분석</strong>의 코드에서 기준을 확인합니다.</li>
+<li class="">NPS 계산에서 7~8점을 추천으로 넣으면 값이 크게 달라집니다. <strong>데이터 분석</strong>의 코드에서 기준을 확인합니다. 새 화면에서는 어떤 점수를 추천으로 셌는지 물어 확인합니다.</li>
 <li class="">답변의 평균이 기준값과 0.01만 다르면 반올림 방식 차이일 수 있습니다. 예를 들어 생성형 AI 기초의 4개 문항 평균이 4.18, 전체 추천의향 평균이 7.92로 나오면 끝자리 5를 버린 결과입니다. &quot;소수 셋째 자리에서 반올림해 5 이상은 올려 주세요&quot;라고 다시 요청합니다.</li>
 <li class="">부서별 응답 수가 모두 30명 미만입니다. 부서 순위를 그대로 성과 평가에 쓰지 않습니다.</li>
 <li class="">개선안의 원인 설명은 가설입니다. 운영 담당자와 강사 의견을 함께 받아 확정합니다.</li>

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">PPT·문서 만들기 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/document-agent/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="PPT·문서 만들기 | Deep Platform"><meta data-rh="true" name="description" content="보고 자료를 PPT로 옮기고 같은 내용을 Word 요약본으로 다시 쓰는 일은 자주 반복되지만 손이 많이 갑니다. Deep Agent Builder에서는 두 가지 방법으로 PPT·Word·Excel 결과물을 받을 수 있습니다. 하나는 에이전트가 실제 파일을 만들어 캔버스에 올리는 방법이고, 다른 하나는 답변을 아티팩트로 보여 주고 내보내는 방법입니다. 새 화면에서는 요청에 적은 파일 형식을 보고 에이전트가 파일을 만들지 정하고, 이전 화면에서는 문서작성 에이전트와 일반 에이전트라는 에이전트 모드로 둘을 나눕니다. 이 페이지는 두 방법의 차이를 비교하고, 브레인크루 AI혁신팀 김그루 사원이 보고서 초안 도우미에 &quot;3분기 사내 AI 활용 현황 보고서&quot; PDF를 붙여 경영진 보고 PPT와 1쪽 요약 Word를 만드는 과정을 따라 하며, 문서 양식을 스킬로 붙이는 방법까지 설명합니다."><meta data-rh="true" property="og:description" content="보고 자료를 PPT로 옮기고 같은 내용을 Word 요약본으로 다시 쓰는 일은 자주 반복되지만 손이 많이 갑니다. Deep Agent Builder에서는 두 가지 방법으로 PPT·Word·Excel 결과물을 받을 수 있습니다. 하나는 에이전트가 실제 파일을 만들어 캔버스에 올리는 방법이고, 다른 하나는 답변을 아티팩트로 보여 주고 내보내는 방법입니다. 새 화면에서는 요청에 적은 파일 형식을 보고 에이전트가 파일을 만들지 정하고, 이전 화면에서는 문서작성 에이전트와 일반 에이전트라는 에이전트 모드로 둘을 나눕니다. 이 페이지는 두 방법의 차이를 비교하고, 브레인크루 AI혁신팀 김그루 사원이 보고서 초안 도우미에 &quot;3분기 사내 AI 활용 현황 보고서&quot; PDF를 붙여 경영진 보고 PPT와 1쪽 요약 Word를 만드는 과정을 따라 하며, 문서 양식을 스킬로 붙이는 방법까지 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/document-agent/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/document-agent/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/document-agent/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"PPT·문서 만들기","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-agent-builder/document-agent"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.53a59811.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.1497fe80.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -58,20 +58,39 @@
 
 
 
-<table><thead><tr><th>받고 싶은 것</th><th>요청에 적을 말의 예</th><th>결과가 나오는 곳</th></tr></thead><tbody><tr><td>새로 만든 PowerPoint, Word, Excel 파일</td><td>&quot;PPT 6장으로 만들어 주세요&quot;</td><td>캔버스와 답변 아래 카드</td></tr><tr><td>올린 PPT·Word·엑셀 원본을 고친 파일</td><td>&quot;첨부한 엑셀에 합계 열을 추가해 주세요&quot;</td><td>캔버스와 답변 아래 카드</td></tr><tr><td>대화에 이미 나온 내용을 옮긴 Word 파일</td><td>&quot;방금 정리한 내용을 Word로 저장해 주세요&quot;</td><td>답변의 다운로드 링크. 이미 문서 모드로 바뀐 대화에서는 캔버스로 나올 수 있음</td></tr><tr><td>웹 페이지(HTML)</td><td>&quot;웹 페이지로 만들어 주세요&quot;</td><td>캔버스</td></tr><tr><td>대화에 바로 보이는 차트</td><td>&quot;답변에 차트로 보여 주세요&quot;</td><td>답변 안</td></tr></tbody></table>
+
+
+
+
+
+<table><thead><tr><th>받고 싶은 것</th><th>요청에 적을 말의 예</th><th>결과가 나오는 곳</th></tr></thead><tbody><tr><td>새로 만든 PowerPoint, Word, Excel 파일</td><td>&quot;PPT 6장으로 만들어 주세요&quot;</td><td>캔버스와 답변 아래 카드</td></tr><tr><td>올린 PPT·Word·엑셀 원본을 고친 파일</td><td>&quot;첨부한 엑셀에 합계 열을 추가해 주세요&quot;</td><td>캔버스와 답변 아래 카드</td></tr><tr><td>대화에 이미 나온 내용을 옮긴 Word 파일</td><td>&quot;방금 정리한 내용을 Word로 저장해 주세요&quot;</td><td>답변의 다운로드 링크. 이미 문서 모드로 바뀐 대화에서는 캔버스로 나올 수 있음</td></tr><tr><td>엑셀·CSV 파일을 분석한 결과</td><td>&quot;첨부한 판매실적을 지역별로 비교 분석해 주세요&quot;</td><td>요약 시트와 차트가 든 엑셀 파일이 캔버스에 올라오고, 답변에는 핵심 숫자. 합계 하나처럼 답이 짧은 질문은 답변 안</td></tr><tr><td>웹 페이지(HTML)</td><td>&quot;웹 페이지로 만들어 주세요&quot;</td><td>캔버스</td></tr><tr><td>대화에 바로 보이는 차트</td><td>&quot;답변에 차트로 보여 주세요&quot;</td><td>답변 안</td></tr></tbody></table>
 <p>한 번 문서 모드로 바뀐 대화는 그 뒤로도 문서 모드로 이어지며, 같은 대화에서 차트나 웹 페이지도 요청할 수 있습니다. 파일 대신 &quot;문서 작성 모드에서 만들 수 있는 결과물입니다.&quot;라는 답이 나오면 답변 아래 <strong>문서 모드로 다시 요청</strong>을 누릅니다. 같은 요청이 첨부 파일과 함께 다시 전송됩니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-따라-해-보기">새 화면에서 따라 해 보기<a href="#새-화면에서-따라-해-보기" class="hash-link" aria-label="새 화면에서 따라 해 보기에 대한 직접 링크" title="새 화면에서 따라 해 보기에 대한 직접 링크" translate="no">​</a></h3>
 <ol>
-<li class="">보고서 초안 도우미의 대화 화면에서 <strong>새 스레드</strong>를 누르고, 입력란의 + 버튼(<strong>파일 첨부</strong>)으로 보고서-3분기-AI활용현황.pdf를 붙입니다.</li>
-<li class="">아래 &quot;1단계: PPT 요청&quot;의 프롬프트를 붙여 넣은 뒤 <strong>보내기</strong>를 누릅니다.</li>
-<li class="">작업이 끝나 캔버스가 열리면 &quot;2단계: 캔버스에서 PPT 확인&quot;의 확인 항목대로 숫자를 대조합니다. 고칠 곳은 <strong>문서 요소 선택</strong> 대신 &quot;3장 표의 영업본부 행&quot;처럼 위치를 글로 적어 요청합니다.</li>
-<li class="">같은 대화에서 &quot;3단계: 같은 채팅에서 요약 Word 받기&quot;의 프롬프트를 보냅니다. 캔버스 위쪽에 PPT와 Word가 탭으로 놓입니다.</li>
-<li class="">탭마다 <strong>내보내기</strong>에서 필요한 형식으로 받습니다.</li>
+<li class="">
+<p>보고서 초안 도우미의 대화 화면에서 <strong>새 스레드</strong>를 누르고, 입력란의 + 버튼(<strong>파일 첨부</strong>)으로 보고서-3분기-AI활용현황.pdf를 붙입니다.</p>
+</li>
+<li class="">
+<p>아래 &quot;1단계: PPT 요청&quot;의 프롬프트를 붙여 넣은 뒤 <strong>보내기</strong>를 누릅니다.</p>
+</li>
+<li class="">
+<p>작업이 끝나 캔버스가 열리면 &quot;2단계: 캔버스에서 PPT 확인&quot;의 확인 항목대로 숫자를 대조합니다. 고칠 곳이 있으면 캔버스 위쪽의 <strong>댓글</strong>을 켜고 슬라이드에서 그 글이나 표의 칸을 눌러 요청을 남긴 뒤, <strong>댓글 1개 보내기</strong>처럼 개수가 적힌 버튼을 누릅니다. 댓글은 누른 글상자나 표 칸 전체에 붙으므로, 예를 들어 보고서에 없는 숫자가 든 글을 누르고 어떤 숫자인지 아래처럼 적습니다. 따옴표 안은 받은 PPT의 문구로 바꿉니다. <strong>댓글</strong> 버튼이 없으면 &quot;3장 표의 영업본부 행&quot;처럼 위치를 글로 적어 요청합니다.</p>
+<blockquote>
+<p>프롬프트: &quot;업무 시간 30% 절감&quot;의 30%는 보고서에 없는 숫자입니다. 이 숫자를 빼고 문장을 다듬어 주세요. 나머지 글은 그대로 둡니다.</p>
+</blockquote>
+</li>
+<li class="">
+<p>같은 대화에서 &quot;3단계: 같은 채팅에서 요약 Word 받기&quot;의 프롬프트를 보냅니다. 캔버스 위쪽에 PPT와 Word가 탭으로 놓입니다.</p>
+</li>
+<li class="">
+<p>탭마다 <strong>내보내기</strong>에서 필요한 형식으로 받습니다.</p>
+</li>
 </ol>
-<p>캔버스의 버튼 이름과 동작이 어떻게 바뀌었는지는 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/canvas/">캔버스로 문서·PPT·표 만들기</a>의 &quot;새 화면에서 캔버스 쓰기&quot;에 있습니다.</p>
+<p>표에 행을 더하거나 장을 새로 넣는 일은 댓글로 할 수 없으므로 입력란에 글로 요청합니다. Word와 엑셀에는 <strong>댓글</strong>이 없습니다. 댓글마다 나오는 결과의 뜻과 바뀐 버튼 이름은 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/canvas/">캔버스로 문서·PPT·표 만들기</a>의 &quot;새 화면에서 캔버스 쓰기&quot;에 있습니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면의-아티팩트">새 화면의 아티팩트<a href="#새-화면의-아티팩트" class="hash-link" aria-label="새 화면의 아티팩트에 대한 직접 링크" title="새 화면의 아티팩트에 대한 직접 링크" translate="no">​</a></h3>
 <p>답변에 생긴 아티팩트 카드의 <strong>열기</strong>를 누르면 이 대화의 아티팩트 창이 열립니다. 이전 화면의 <strong>미리보기</strong>는 <strong>보기</strong>로 이름이 바뀌었고, <strong>코드</strong>, <strong>간단하게 보기</strong>, <strong>전체 데이터 보기</strong>, <strong>내보내기</strong>는 그대로 있습니다.</p>
 <p>입력란 아래의 <strong>아티팩트</strong> 버튼은 하는 일이 달라졌습니다. 이 대화만이 아니라 이 에이전트의 모든 대화에서 최근 1개월 동안 나온 결과물을 <strong>이미지</strong>, <strong>문서</strong>, <strong>프레젠테이션</strong>, <strong>스프레드시트</strong>, <strong>HTML</strong> 탭으로 나눠 보여 줍니다. 결과물을 눌러 자세히 보거나 내려받습니다. 더 오래된 결과물은 만든 대화에서 찾습니다.</p>
+<p>엑셀이나 CSV 파일을 분석해 달라고 하면 새 화면에서는 문서 모드로 작업하므로, 결과가 <strong>데이터 표</strong> 아티팩트 대신 캔버스의 엑셀 파일이나 답변의 글로 나올 수 있습니다. 순서는 <a class="" href="/deep-agent-platform/docs/deep-agent-builder/data-analysis/">데이터 분석</a>의 &quot;새 화면에서 달라진 점&quot;에 있습니다.</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-화면에서-스킬로-양식-붙이기">새 화면에서 스킬로 양식 붙이기<a href="#새-화면에서-스킬로-양식-붙이기" class="hash-link" aria-label="새 화면에서 스킬로 양식 붙이기에 대한 직접 링크" title="새 화면에서 스킬로 양식 붙이기에 대한 직접 링크" translate="no">​</a></h3>
 <p>새 화면의 스킬 탭에는 <strong>문서 작성 스킬</strong>과 <strong>일반 스킬</strong> 구분이 없고 ZIP도 여기서 올리지 않습니다. 스킬은 <strong>내 에셋 설정</strong>에서 올리고, 에이전트에서는 켜고 끄기만 합니다.</p>
 <ol>
