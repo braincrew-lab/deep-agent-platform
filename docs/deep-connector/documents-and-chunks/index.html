@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Deep Connector 문서와 청크 확인 | Deep Platform</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/"><meta data-rh="true" property="og:locale" content="ko"><meta data-rh="true" name="docusaurus_locale" content="ko"><meta data-rh="true" name="docsearch:language" content="ko"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Deep Connector 문서와 청크 확인 | Deep Platform"><meta data-rh="true" name="description" content="문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다."><meta data-rh="true" property="og:description" content="문서를 올리고 처리가 끝났다고 해서 원하는 문장이 제대로 나뉘었다는 뜻은 아닙니다. 이 페이지는 문서 미리보기, 청크 탭, 문서 상세, 변경 이력에서 처리 결과를 원본과 대조하는 방법을 설명합니다."><link data-rh="true" rel="icon" href="/deep-agent-platform/img/manual-mark.svg"><link data-rh="true" rel="canonical" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/" hreflang="ko"><link data-rh="true" rel="alternate" href="https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks/" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"문서와 청크 확인","item":"https://braincrew-lab.github.io/deep-agent-platform/docs/deep-connector/documents-and-chunks"}]}</script><link rel="stylesheet" href="/deep-agent-platform/assets/css/styles.f9b12e4f.css">
-<script src="/deep-agent-platform/assets/js/runtime~main.288f0649.js" defer="defer"></script>
+<script src="/deep-agent-platform/assets/js/runtime~main.5b895538.js" defer="defer"></script>
 <script src="/deep-agent-platform/assets/js/main.33843191.js" defer="defer"></script>
 </head>
 <body>
@@ -22,12 +22,13 @@
 <li class="">컬렉션의 모든 청크를 훑고 너무 짧거나 긴 청크를 찾습니다.</li>
 <li class="">조건에 맞는 여러 청크의 메타데이터나 내용을 한꺼번에 바꿉니다.</li>
 <li class="">문서 상세에서 원본과 청크를 나란히 보고, 필요하면 청크 본문을 고칩니다.</li>
+<li class="">옆으로 누운 스캔본을 돌려 보고, 원본만 새 창에 띄웁니다.</li>
 <li class="">문서의 목차를 추출해 저장하고, 목차에서 원하는 쪽으로 이동합니다.</li>
 <li class="">여러 조각으로 나눠 처리한 문서의 분산 처리 진단을 보고, 실패한 범위만 다시 처리합니다.</li>
 <li class="">변경 이력으로 누가 언제 문서를 교체하거나 다시 처리했는지 확인합니다.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="문서-목록-좁히기">문서 목록 좁히기<a href="#문서-목록-좁히기" class="hash-link" aria-label="문서 목록 좁히기에 대한 직접 링크" title="문서 목록 좁히기에 대한 직접 링크" translate="no">​</a></h2>
-<p>컬렉션의 <strong>문서</strong> 탭 위쪽 도구로 문서가 많을 때 목록을 좁힙니다. 이 페이지의 캡처는 <strong>문서 목록 지정</strong>, 사용 상태 필터, <strong>목차</strong>와 <strong>일괄 업데이트</strong> 버튼이 생기기 전 모습입니다.</p>
+<p>컬렉션의 <strong>문서</strong> 탭 위쪽 도구로 문서가 많을 때 목록을 좁힙니다. 이 페이지의 캡처는 <strong>문서 목록 지정</strong>, 사용 상태 필터, <strong>목차</strong>와 <strong>일괄 업데이트</strong> 버튼, 원본 회전 버튼이 생기기 전 모습입니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="문서 목록 필터"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/documents-filter-83c27b72093522a67923002d87bd7bc2.png" target="_blank" rel="noopener"><img width="2079" height="1508" src="/deep-agent-platform/assets/images/documents-filter-83c27b72093522a67923002d87bd7bc2.png" alt="필터 메뉴와 문서명 검색, 쪽당 개수 선택에 번호를 붙인 문서 탭" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">문서 목록 필터</span></span></p>
 
 
@@ -292,7 +293,30 @@
 <p>설정이 어려우면 오른쪽 아래 말풍선 버튼으로 <strong>에이전트</strong>를 열고 하고 싶은 처리를 문장으로 적습니다. 에이전트는 설정을 대신 채우고 미리보기로 시험하지만 실행하지는 않습니다. 바뀐 곳을 확인하고, 마음에 들지 않으면 답변 아래 <strong>되돌리기</strong>로 그 요청 전 설정으로 돌립니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 규정 문서 40건의 청크에 &quot;주제&quot; 메타데이터를 붙여 검색 필터로 쓰려는 김그루 사원은 한 건으로 먼저 시험한 뒤, 같은 화면에서 문서 조건을 넓혀 나머지에 실행합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="문서-상세">문서 상세<a href="#문서-상세" class="hash-link" aria-label="문서 상세에 대한 직접 링크" title="문서 상세에 대한 직접 링크" translate="no">​</a></h2>
-<p>문서 이름을 누르면 문서 상세가 열립니다. 왼쪽은 원본 미리보기, 오른쪽 위는 청크 목록, 오른쪽 아래는 고른 청크의 본문과 정보입니다.</p>
+<p>문서 이름을 누르면 문서 상세가 열립니다. 원본 미리보기, 청크 목록, 고른 청크의 본문과 정보가 한 화면에 나옵니다. 놓이는 자리는 화면 폭에 따라 다릅니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>화면 폭</th><th>배치</th></tr></thead><tbody><tr><td>넓은 화면</td><td>처음에는 왼쪽부터 원본, 고른 청크, 청크 목록이 세 칸으로 놓입니다. 위쪽 <strong>위아래 배치로 전환</strong> 아이콘을 누르면 아래 캡처처럼 오른쪽 칸이 위(목록)와 아래(본문)로 나뉘고, <strong>좌우 배치로 전환</strong>을 누르면 세 칸으로 돌아갑니다.</td></tr><tr><td>보통 화면</td><td>왼쪽은 원본, 오른쪽 위는 청크 목록, 오른쪽 아래는 고른 청크입니다. 배치 전환 아이콘은 보이지 않습니다.</td></tr><tr><td>좁은 화면</td><td>청크 목록이 숨습니다. 위쪽 <strong>목록</strong>을 눌러 열거나, 청크 본문 위의 왼쪽·오른쪽 화살표(<strong>이전 항목</strong>, <strong>다음 항목</strong>)로 넘깁니다. 화살표는 쪽 범위 안의 청크만 넘기므로, 문서 전체를 넘기려면 <strong>목록</strong>에서 쪽 범위를 <strong>전체 페이지</strong>로 바꿉니다.</td></tr></tbody></table>
+<p>원본과 청크 사이의 경계선을 끌면 폭이 바뀝니다. 휴대폰처럼 아주 좁은 화면에서는 원본이 위, 청크가 아래에 놓이고 이 경계선이 없습니다.</p>
 <p><span class="manual-shot" role="figure" aria-label="문서 상세 화면"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/documents-detail-f21c4205779457d5f8f5384923e1e436.png" target="_blank" rel="noopener"><img width="2591" height="804" src="/deep-agent-platform/assets/images/documents-detail-f21c4205779457d5f8f5384923e1e436.png" alt="문서 목록으로, 처리 상태, 개요, 변경 이력에 번호를 붙인 문서 상세 위쪽" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">문서 상세 화면</span></span></p>
 
 
@@ -366,7 +390,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>다시 적재</strong></td><td>이 문서만 다시 처리합니다.</td><td>문서 하나의 결과만 다시 만들 때</td></tr><tr><td>2</td><td><strong>새 버전 업로드</strong></td><td>같은 문서를 새 파일로 바꿉니다. 이전 파일은 버전으로 남습니다.</td><td>개정본으로 교체할 때(<a class="" href="/deep-agent-platform/docs/deep-connector/workflows/">반복 업무</a> 참고)</td></tr><tr><td>3</td><td><strong>새 창으로 보기</strong></td><td>원본을 새 창에서 엽니다.</td><td>원본을 크게 띄워 놓고 대조할 때</td></tr><tr><td>4</td><td><strong>원본 다운로드</strong></td><td>원본 파일을 내려받습니다.</td><td>원본을 다른 사람에게 전달할 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td><strong>다시 적재</strong></td><td>이 문서만 다시 처리합니다.</td><td>문서 하나의 결과만 다시 만들 때</td></tr><tr><td>2</td><td><strong>새 버전 업로드</strong></td><td>같은 문서를 새 파일로 바꿉니다. 이전 파일은 버전으로 남습니다.</td><td>개정본으로 교체할 때(<a class="" href="/deep-agent-platform/docs/deep-connector/workflows/">반복 업무</a> 참고)</td></tr><tr><td>3</td><td><strong>새 창으로 보기</strong></td><td>보고 있던 쪽부터 원본을 새 창에서 엽니다. 자세한 내용은 아래 &quot;새 창으로 보기&quot;에 있습니다.</td><td>원본을 크게 띄워 놓고 대조할 때</td></tr><tr><td>4</td><td><strong>원본 다운로드</strong></td><td>원본 파일을 내려받습니다.</td><td>원본을 다른 사람에게 전달할 때</td></tr></tbody></table>
 <p><span class="manual-shot" role="figure" aria-label="원본 보기와 목록 도구"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/documents-detail-3-7330de5a4f85b9023b9bdaa718cd272a.png" target="_blank" rel="noopener"><img width="2591" height="752" src="/deep-agent-platform/assets/images/documents-detail-3-7330de5a4f85b9023b9bdaa718cd272a.png" alt="쪽 이동·확대, 구성 단위, 본문에서 검색, 쪽 범위에 번호를 붙인 화면" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">원본 보기와 목록 도구</span></span></p>
 
 
@@ -403,7 +427,7 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>쪽 이동·확대</td><td>쪽 번호를 바꾸고 축소·확대·화면 맞춤을 합니다.</td><td>표가 있는 쪽을 크게 볼 때</td></tr><tr><td>2</td><td>구성 단위</td><td><strong>Chunk</strong>(청크)와 <strong>Element</strong>(문단·표 같은 원본 요소) 중에서 목록 단위를 고릅니다.</td><td>원본 요소가 청크로 어떻게 묶였는지 볼 때</td></tr><tr><td>3</td><td><strong>본문에서 검색</strong></td><td>이 문서 안에서 낱말을 찾습니다.</td><td>&quot;120,000원&quot;이 어느 청크에 있는지 찾을 때</td></tr><tr><td>4</td><td>쪽 범위</td><td>오른쪽 목록을 현재 쪽 것만 볼지 전체 쪽을 볼지 고릅니다.</td><td>쪽이 많은 문서에서 한 쪽만 볼 때</td></tr></tbody></table>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>쪽 이동·확대</td><td>화살표를 누르거나 쪽 번호를 적고 Enter를 눌러 이동합니다. <strong>축소</strong>, <strong>확대</strong>, <strong>화면 너비에 맞춤</strong>으로 크기를 바꿉니다. 처음에는 너비에 맞춰 보입니다. PDF와 이미지에서는 오른쪽에 회전 버튼 두 개가 더 있습니다.</td><td>표가 있는 쪽을 크게 볼 때</td></tr><tr><td>2</td><td>구성 단위</td><td><strong>Chunk</strong>(청크)와 <strong>Element</strong>(문단·표 같은 원본 요소) 중에서 목록 단위를 고릅니다.</td><td>원본 요소가 청크로 어떻게 묶였는지 볼 때</td></tr><tr><td>3</td><td><strong>본문에서 검색</strong></td><td>적은 글자가 그대로 이어진 청크를 찾습니다. 영문 대소문자는 가리지 않습니다. 옆의 쪽 범위 안에서만 찾습니다.</td><td>&quot;120,000원&quot;이 어느 청크에 있는지 찾을 때</td></tr><tr><td>4</td><td>쪽 범위</td><td>목록과 검색이 다루는 범위입니다. 처음에는 <strong>현재 페이지</strong>라서 보고 있는 쪽(예: p.1)의 청크만 나옵니다. 문서 전체에서 찾으려면 <strong>전체 페이지</strong>로 바꿉니다. 쪽 정보가 없는 청크도 <strong>전체 페이지</strong>에서만 나옵니다. 엑셀이나 HTML처럼 쪽 구분이 없는 문서에는 이 칸이 없고 늘 전체에서 찾습니다.</td><td>문서 전체에서 낱말을 찾거나, 한 쪽의 청크만 볼 때</td></tr></tbody></table>
 <p><span class="manual-shot" role="figure" aria-label="청크 목록과 본문"><span class="manual-shot__chrome" aria-hidden="true"><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span><span class="manual-shot__dot"></span></span><a class="manual-shot__link" href="/deep-agent-platform/assets/images/documents-detail-4-8902e68945e94a3ae0da0063cb5258f0.png" target="_blank" rel="noopener"><img width="2614" height="1620" src="/deep-agent-platform/assets/images/documents-detail-4-8902e68945e94a3ae0da0063cb5258f0.png" alt="청크 목록과 편집 버튼에 번호를 붙인 문서 상세" class="manual-shot__image" decoding="async" loading="lazy"></a><span class="manual-shot__caption">청크 목록과 본문</span></span></p>
 
 
@@ -428,9 +452,72 @@
 
 
 
-<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>청크 목록</td><td>번호, 앞부분, 쪽이 보입니다. 누르면 아래에 본문이 열리고 왼쪽 원본에서 해당 위치가 표시됩니다.</td><td>원본과 청크를 한 줄씩 대조할 때</td></tr><tr><td>2</td><td><strong>편집</strong></td><td>고른 청크 본문을 직접 고칩니다. 저장하면 그 청크를 다시 임베딩해 검색에 바로 반영합니다. 같은 내용이 다른 청크에도 있으면 &quot;같은 내용이 있는 다른 항목&quot; 창에서 함께 고칠 항목을 고를 수 있습니다. 문서 수정 권한(Level2 이상)이 없으면 이 버튼이 없고 &quot;조회 전용 권한입니다. 편집하려면 문서 편집 권한이 필요합니다.&quot;가 보입니다.</td><td>처리 중 깨진 글자를 바로잡을 때</td></tr></tbody></table>
-<p>청크 본문 아래에는 청크 기본 정보와 메타데이터가 있습니다. 쪽 번호, 글자 위치, 제목 경로, 업로드 때 붙인 메타데이터(예: 분류, source)가 보입니다. 다시 적재하거나 새 버전을 올리면 직접 고친 청크 내용은 새 처리 결과로 바뀝니다.</p>
+<table><thead><tr><th>번호</th><th>메뉴</th><th>기능</th><th>이런 때 사용하세요</th></tr></thead><tbody><tr><td>1</td><td>청크 목록</td><td>번호, 앞부분, 쪽이 보입니다. 누르면 본문이 열리고, 쪽 정보가 있는 청크면 원본이 그 청크가 있는 쪽으로 넘어갑니다. 쪽 안의 위치까지 표시하지는 않으므로 원본에서 문장을 눈으로 찾습니다.</td><td>원본과 청크를 한 줄씩 대조할 때</td></tr><tr><td>2</td><td><strong>편집</strong></td><td>고른 청크 본문을 직접 고칩니다. 저장하면 그 청크를 다시 임베딩해 검색에 바로 반영합니다. 같은 내용이 다른 청크에도 있으면 &quot;같은 내용이 있는 다른 항목&quot; 창에서 함께 고칠 항목을 고를 수 있습니다. 문서 수정 권한(Level2 이상)이 없으면 이 버튼이 없고 &quot;조회 전용 권한입니다. 편집하려면 문서 편집 권한이 필요합니다.&quot;가 보입니다.</td><td>처리 중 깨진 글자를 바로잡을 때</td></tr></tbody></table>
+<p>청크 하나가 여러 쪽에 걸쳐 있으면, 쪽 범위가 <strong>현재 페이지</strong>일 때 지금 쪽에 있는 부분만 보일 수 있습니다. 이때 본문 위에 &quot;p.2 부분 · 청크 p.2~3&quot; 같은 표시가 붙고, 편집 버튼 옆 <strong>청크 전체 보기</strong>를 누르면 전체가 보입니다. 문장이 중간에 끊겨 보인다고 바로 고치지 말고 이 표시부터 확인하세요.</p>
+<p>청크 본문 아래에는 청크 기본 정보와 메타데이터가 있습니다. 좁은 화면에서는 접혀 있을 수 있으며, <strong>기본 정보 · 메타데이터</strong>를 누르면 펼쳐집니다. 쪽 번호, 글자 위치, 제목 경로, 업로드 때 붙인 메타데이터(예: 분류, source)가 보입니다. 다시 적재하거나 새 버전을 올리면 직접 고친 청크 내용은 새 처리 결과로 바뀝니다.</p>
 <p><strong>이럴 때 쓰세요</strong>: 에이전트가 숙박비 상한을 틀리게 답했다면, 근거로 든 청크를 문서 상세에서 열어 원본 쪽과 나란히 봅니다. 표가 깨져 금액이 다른 칸에 붙었다면 청크 <strong>편집</strong>으로 바로잡습니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="형식별-원본-보기">형식별 원본 보기<a href="#형식별-원본-보기" class="hash-link" aria-label="형식별 원본 보기에 대한 직접 링크" title="형식별 원본 보기에 대한 직접 링크" translate="no">​</a></h3>
+<p>원본 미리보기에서 할 수 있는 일은 파일 형식에 따라 다릅니다. 화면에 보이는 모습만 바뀌고 원본 파일은 바뀌지 않습니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>형식</th><th>쪽 이동</th><th>회전</th><th>알아둘 점</th></tr></thead><tbody><tr><td>PDF(.pdf)</td><td>됨</td><td>됨</td><td>–</td></tr><tr><td>이미지(.jpg, .jpeg, .png, .webp, .bmp, .tif, .tiff)</td><td>여러 쪽짜리 TIFF만 됨</td><td>됨</td><td>TIFF가 아닌 이미지는 한 쪽으로 봅니다.</td></tr><tr><td>워드(.docx), 파워포인트(.pptx)</td><td>됨</td><td>안 됨</td><td>브라우저에서 다시 그리므로 원래 프로그램에서 본 모습과 다를 수 있습니다.</td></tr><tr><td>한글(.hwp, .hwpx)</td><td>됨</td><td>안 됨</td><td>그리지 못하면 &quot;HWP 미리보기를 사용할 수 없습니다&quot;가 나옵니다. <strong>원본 다운로드</strong>로 받아 확인합니다.</td></tr><tr><td>마크다운(.md), HTML(.html, .htm)</td><td>없음</td><td>안 됨</td><td>문서 전체를 이어서 보여 줍니다. 마크다운의 그림은 나오지 않고, HTML이 다른 사이트에서 불러오는 그림은 서버 운영 담당자가 허용한 곳의 것만 나옵니다.</td></tr><tr><td>엑셀(.xlsx, .xls, .xlsm, .xlsb), 옛 워드(.doc)</td><td>없음</td><td>안 됨</td><td>&quot;미리보기를 제공하지 않습니다.&quot;가 나옵니다. 청크 목록으로 내용을 확인합니다.</td></tr></tbody></table>
+<p>옆으로 누운 스캔본은 다음과 같이 봅니다.</p>
+<ol>
+<li class="">원본 위 도구 줄 오른쪽 끝의 <strong>반시계 방향으로 회전</strong>이나 <strong>시계 방향으로 회전</strong>을 누릅니다. 한 번에 90도씩 돌아갑니다.</li>
+<li class="">돌린 방향은 그 파일의 모든 쪽에 적용됩니다. 쪽마다 방향이 다르면 쪽을 넘긴 뒤 다시 돌립니다.</li>
+<li class="">돌린 방향은 저장되지 않습니다. 문서를 다시 열거나 새 창에서 열면 원래 방향으로 보입니다.</li>
+</ol>
+<p>회전은 보는 방향만 바꾸므로 청크의 글자는 달라지지 않습니다. 스캔이 누워 있어 글자가 잘못 읽혔다면, 바로 세운 파일을 만들어 <strong>새 버전 업로드</strong>로 올립니다.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="새-창으로-보기">새 창으로 보기<a href="#새-창으로-보기" class="hash-link" aria-label="새 창으로 보기에 대한 직접 링크" title="새 창으로 보기에 대한 직접 링크" translate="no">​</a></h3>
+<p><strong>새 창으로 보기</strong>를 누르면 메뉴와 청크 없이 원본만 보이는 창이 열립니다. 엑셀이나 옛 워드(.doc)처럼 미리보기를 지원하지 않는 형식은 새 창에서도 내용이 보이지 않으므로 <strong>원본 다운로드</strong>로 받습니다. 쪽은 화살표로 넘기고, 확대와 회전은 문서 상세와 같습니다. 이전 버전을 보는 동안에는 이 버튼이 보이지 않습니다.</p>
+<p>이 창의 주소는 로그인하지 않은 사람도 유효시간(기본 8시간, 관리자가 바꿀 수 있음) 동안 열 수 있습니다. 주소를 받은 사람은 컬렉션 권한이 없어도 원본을 보게 되므로, 원본을 보여 줘도 되는 사람에게만 보내세요.</p>
+<p>권한이 있는 동료와 특정 청크를 함께 볼 때는 문서 상세 화면의 주소를 복사해 보냅니다. 고른 청크와 쪽이 주소에 담겨 있어 같은 청크가 열리고, 권한이 없는 사람에게는 문서가 열리지 않습니다.</p>
+<p><strong>이럴 때 쓰세요</strong>: 옆으로 스캔된 계약서를 검토하는 김그루 사원은 원본을 시계 방향으로 한 번 돌려 청크와 대조합니다. 틀리게 읽힌 청크를 찾으면 문서 상세 주소를 복사해 같은 컬렉션을 쓰는 팀 동료에게 확인을 부탁합니다.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="문서-목차">문서 목차<a href="#문서-목차" class="hash-link" aria-label="문서 목차에 대한 직접 링크" title="문서 목차에 대한 직접 링크" translate="no">​</a></h2>
 <p>문서 상세 위쪽 <strong>개요</strong> 왼쪽의 목차 아이콘(<strong>목차</strong>)을 누르면 <strong>문서 목차</strong> 창이 열립니다. 왼쪽에 저장된 목차, 오른쪽에 원문 미리보기가 나오고, 목차 항목을 누르면 미리보기가 그 쪽으로 이동합니다. 원문 미리보기를 지원하지 않는 문서는 오른쪽에 &quot;미리보기를 제공하지 않습니다.&quot;가 나오고, 목차 항목을 눌러도 이동하지 않습니다. 원본을 불러오지 못하면 목차만 보입니다. 저장한 목차는 에이전트가 쓰는 목차 검색 도구(<a class="" href="/deep-agent-platform/docs/deep-connector/mcp-tools-test/">MCP 도구 테스트</a>의 search_frontmatter)의 재료가 됩니다.</p>
 <p>목차를 새로 뽑으려면 문서 수정 권한(Level2 이상)이 있어야 하고, 적재가 끝난 문서여야 합니다. 목차는 원본 PDF와 적재된 내용으로 뽑습니다.</p>
@@ -547,6 +634,6 @@
 <ul>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/search-and-rag/">실험: 검색</a> — 처리된 문서가 질문에 맞게 검색되는지 확인하기</li>
 <li class=""><a class="" href="/deep-agent-platform/docs/deep-connector/workflows/">반복 업무</a> — 새 버전 업로드와 다시 적재</li>
-</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/upload-documents/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">문서 올리기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/search-and-rag/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">실험: 검색</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#문서-목록-좁히기" class="table-of-contents__link toc-highlight">문서 목록 좁히기</a><ul><li><a href="#문서-목록-지정" class="table-of-contents__link toc-highlight">문서 목록 지정</a></li></ul></li><li><a href="#모든-컬렉션의-문서-한꺼번에-보기" class="table-of-contents__link toc-highlight">모든 컬렉션의 문서 한꺼번에 보기</a></li><li><a href="#문서-미사용으로-바꾸기" class="table-of-contents__link toc-highlight">문서 미사용으로 바꾸기</a></li><li><a href="#문서-미리보기" class="table-of-contents__link toc-highlight">문서 미리보기</a></li><li><a href="#청크-탭" class="table-of-contents__link toc-highlight">청크 탭</a></li><li><a href="#청크-일괄-업데이트" class="table-of-contents__link toc-highlight">청크 일괄 업데이트</a><ul><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li><li><a href="#실행하기-전에-알아-둘-것" class="table-of-contents__link toc-highlight">실행하기 전에 알아 둘 것</a></li></ul></li><li><a href="#문서-상세" class="table-of-contents__link toc-highlight">문서 상세</a></li><li><a href="#문서-목차" class="table-of-contents__link toc-highlight">문서 목차</a></li><li><a href="#분산-처리-진단" class="table-of-contents__link toc-highlight">분산 처리 진단</a></li><li><a href="#변경-이력" class="table-of-contents__link toc-highlight">변경 이력</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="문서 페이지"><a class="pagination-nav__link pagination-nav__link--prev" href="/deep-agent-platform/docs/deep-connector/upload-documents/"><div class="pagination-nav__sublabel">이전</div><div class="pagination-nav__label">문서 올리기</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/deep-agent-platform/docs/deep-connector/search-and-rag/"><div class="pagination-nav__sublabel">다음</div><div class="pagination-nav__label">실험: 검색</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#문서-목록-좁히기" class="table-of-contents__link toc-highlight">문서 목록 좁히기</a><ul><li><a href="#문서-목록-지정" class="table-of-contents__link toc-highlight">문서 목록 지정</a></li></ul></li><li><a href="#모든-컬렉션의-문서-한꺼번에-보기" class="table-of-contents__link toc-highlight">모든 컬렉션의 문서 한꺼번에 보기</a></li><li><a href="#문서-미사용으로-바꾸기" class="table-of-contents__link toc-highlight">문서 미사용으로 바꾸기</a></li><li><a href="#문서-미리보기" class="table-of-contents__link toc-highlight">문서 미리보기</a></li><li><a href="#청크-탭" class="table-of-contents__link toc-highlight">청크 탭</a></li><li><a href="#청크-일괄-업데이트" class="table-of-contents__link toc-highlight">청크 일괄 업데이트</a><ul><li><a href="#따라-해-보기" class="table-of-contents__link toc-highlight">따라 해 보기</a></li><li><a href="#실행하기-전에-알아-둘-것" class="table-of-contents__link toc-highlight">실행하기 전에 알아 둘 것</a></li></ul></li><li><a href="#문서-상세" class="table-of-contents__link toc-highlight">문서 상세</a><ul><li><a href="#형식별-원본-보기" class="table-of-contents__link toc-highlight">형식별 원본 보기</a></li><li><a href="#새-창으로-보기" class="table-of-contents__link toc-highlight">새 창으로 보기</a></li></ul></li><li><a href="#문서-목차" class="table-of-contents__link toc-highlight">문서 목차</a></li><li><a href="#분산-처리-진단" class="table-of-contents__link toc-highlight">분산 처리 진단</a></li><li><a href="#변경-이력" class="table-of-contents__link toc-highlight">변경 이력</a></li><li><a href="#다음-문서" class="table-of-contents__link toc-highlight">다음 문서</a></li></ul></div></div></div></div></main></div></div></div></div>
 </body>
 </html>
